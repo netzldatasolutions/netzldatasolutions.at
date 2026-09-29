@@ -92,6 +92,7 @@ test('check metadata and refreshed quotations alone do not create content commit
   const p=copy();p.verified_at='2026-09-30T06:30:00+02:00';p.last_changed=p.verified_at;p.evidence=[];
   assert.equal(meaningfulChange(original,p),false);
   p.funding_rate=21;assert.equal(meaningfulChange(original,p),true);
+  assert.equal(meaningfulChange(original,Object.fromEntries(Object.entries(original).reverse())),false);
 });
 test('new relevant program integrates without manual approval; stable IDs cannot be replaced',()=>{
   const p=copy();p.id='new-program';p.sources=['https://www.noe.gv.at/new'];

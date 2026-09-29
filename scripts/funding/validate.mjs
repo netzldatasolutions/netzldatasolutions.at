@@ -88,5 +88,7 @@ export function publicContent(program) {
   return content;
 }
 export function meaningfulChange(a, b) {
-  return JSON.stringify(publicContent(a)) !== JSON.stringify(publicContent(b));
+  const canonical = value => Array.isArray(value) ? value.map(canonical)
+    : value && typeof value === 'object' ? Object.fromEntries(Object.keys(value).sort().map(key=>[key,canonical(value[key])])) : value;
+  return JSON.stringify(canonical(publicContent(a))) !== JSON.stringify(canonical(publicContent(b)));
 }
