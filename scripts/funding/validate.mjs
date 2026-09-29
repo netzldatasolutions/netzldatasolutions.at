@@ -78,9 +78,13 @@ export function validateDataset(data, domains, previous = null) {
   return data;
 }
 export function validateEvidence(program, snapshots) {
+  // PDF extraction and model transcription can differ in wrapping and quotation typography.
+  // Numbers, words and their order still have to match exactly.
+  const comparable = value => normalize(String(value).replace(/(\p{L})\s*-\s*\n\s*(?=\p{L})/gu,'$1'))
+    .replace(/[„“”]/g,'"').replace(/[‘’]/g,"'");
   for (const evidence of program.evidence) {
     const source = snapshots.get(evidence.source);
-    assert(source && normalize(source.text).includes(normalize(evidence.quote)), `${program.id}: evidence not found in fetched source ${evidence.source}`);
+    assert(source && comparable(source.text).includes(comparable(evidence.quote)), `${program.id}: evidence not found for ${evidence.fields.join(', ')} in ${evidence.source}: ${evidence.quote.slice(0,240)}`);
   }
 }
 export function publicContent(program) {

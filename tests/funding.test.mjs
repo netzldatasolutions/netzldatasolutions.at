@@ -44,6 +44,13 @@ test('model evidence must actually occur in the fetched official source',()=>{
   snapshots.get(original.sources[0]).text='An unrelated website';
   assert.throws(()=>validateEvidence(original,snapshots),/evidence not found/);
 });
+test('PDF line wraps and typographic quotation marks do not invent a different fact',()=>{
+  const program={id:'pdf-example',evidence:[{fields:['conditions'],source:'https://www.noe.gv.at/test.pdf',quote:'„Unternehmen“ vor Antragstellung'}]};
+  const snapshots=new Map([['https://www.noe.gv.at/test.pdf',{text:'"Unter-\nnehmen" vor Antragstellung'}]]);
+  assert.doesNotThrow(()=>validateEvidence(program,snapshots));
+  snapshots.values().next().value.text='"Unternehmen" nach Antragstellung';
+  assert.throws(()=>validateEvidence(program,snapshots));
+});
 test('primary source allowlist rejects lookalikes, credentials and local URLs',()=>{
   for(const u of ['http://www.noe.gv.at/a','https://noe.gv.at.evil.test','https://127.0.0.1','https://user:secret@www.noe.gv.at','https://www.noe.gv.at:8787']) assert.equal(officialUrl(u,config.official_domains),false,u);
   assert.equal(officialUrl('https://fdoc.ffg.at/a',config.official_domains),true);
