@@ -5,7 +5,7 @@ import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { validateDataset, validateProgram, validateEvidence, meaningfulChange } from '../scripts/funding/validate.mjs';
 import { officialUrl, extract, normalize, run } from '../scripts/funding/sources.mjs';
-import { evaluateProgram, mergeProgram, historyEntry } from '../scripts/check-funding.mjs';
+import { evaluateProgram, mergeProgram, historyEntry, newGuidelines } from '../scripts/check-funding.mjs';
 import { estimate, matchPrograms, effectiveStatus, selectRadar, boundary } from '../assets/js/funding-core.js';
 import { build, root, serialize } from '../scripts/funding/build.mjs';
 import { deploy } from '../scripts/funding/publish.mjs';
@@ -106,6 +106,13 @@ test('new relevant program integrates without manual approval; stable IDs cannot
   assert.equal(mergeProgram(data,p,null).programs.length,data.programs.length+1);
   assert.throws(()=>mergeProgram(data,p,original),/ID/);
   assert.throws(()=>mergeProgram(data,copy(),null),/duplicates/);
+});
+test('guideline discovery follows the programme document area without crawling unrelated archives',()=>{
+  const program={sources:['https://www.ffg.at/program']};
+  const sources=[{url:program.sources[0],links:[{url:'https://www.ffg.at/downloads/program',text:'Downloads'}]},
+    {url:'https://www.ffg.at/downloads/program',links:[{url:'https://www.ffg.at/new.pdf',text:'Richtlinie'}]},
+    {url:'https://www.ffg.at/general-archive',links:[{url:'https://www.ffg.at/unrelated.pdf',text:'Richtlinie'}]}];
+  assert.deepEqual(newGuidelines(program,sources).map(l=>l.url),['https://www.ffg.at/new.pdf']);
 });
 test('semantic evaluator obtains more official evidence and retries invalid extraction',async()=>{
   let calls=0;const sources=evidenceSources(original);const p=copy();p.funding_rate=99;

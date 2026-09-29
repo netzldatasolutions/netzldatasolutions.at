@@ -24,6 +24,15 @@ export function mergeProgram(data, program, current) {
   if (!current && data.programs.some(p => p.id === program.id || p.sources.some(s => program.sources.includes(s)))) throw new Error('Candidate duplicates an existing program; update that program instead');
   return { schema_version: 1, programs: current ? data.programs.map(p => p.id === current.id ? program : p) : [...data.programs, program] };
 }
+export function newGuidelines(program, sources) {
+  // Follow the programme's own document area, not an unbounded graph of general rules/archives.
+  const primary=sources.find(s=>s.url===program.sources[0]);
+  if (!primary) return [];
+  const direct=primary.links.filter(guidelineLink);
+  const documentPages=sources.filter(s=>direct.some(l=>l.url===s.url));
+  return [...new Map([...direct,...documentPages.flatMap(s=>s.links.filter(guidelineLink))].map(l=>[l.url,l])).values()]
+    .filter(l=>!sources.some(s=>s.url===l.url));
+}
 export async function evaluateProgram({ current, sources, example, domains, fetcher = fetchSource, reviewer = assess, consume = () => {}, audit = () => {}, attempts = 5 }) {
   const snapshots = new Map(sources.map(s => [s.url, s]));
   let feedback = '';
@@ -132,15 +141,15 @@ export async function main(args = process.argv.slice(2)) {
         const hashes = Object.fromEntries(sources.map(s => [s.url,s.hash]));
         const sourceChanged = JSON.stringify(Object.entries(hashes).sort()) !== JSON.stringify(Object.entries(prior.accepted_hashes || {}).sort());
         const timeReview = (p.status === 'upcoming' && p.valid_from && Date.now() >= boundary(p.valid_from)) || (p.status === 'open' && p.valid_until && Date.now() > boundary(p.valid_until,true));
-        const newGuidelines = [...new Map(sources.flatMap(s => s.links.filter(guidelineLink)).map(l=>[l.url,l])).values()].filter(l => !sources.some(s => s.url === l.url));
+        const linkedGuidelines = newGuidelines(p,sources);
         let result = { program: null, sources, reason: 'Unveränderte Quellen' };
         if (seed) {
           validateEvidence(p, new Map(sources.map(s => [s.url,s])));
-        } else if (sourceChanged || newGuidelines.length || timeReview) {
+        } else if (sourceChanged || linkedGuidelines.length || timeReview) {
           if (noModel || modelCalls>=maxCalls) throw new Error('Semantic budget exhausted; queued for next run');
           attemptedReview=true;
           const extra = [];
-          for (const l of newGuidelines.slice(0,3)) extra.push(await getSource(l.url));
+          for (const l of linkedGuidelines.slice(0,3)) extra.push(await getSource(l.url));
           result = await evaluateProgram({ current:p, sources:[...sources,...extra], example:previous.programs[0], domains:config.official_domains, fetcher:getSource, consume, audit:audit(p.id) });
         }
         if (result.program && meaningfulChange(p,result.program)) {

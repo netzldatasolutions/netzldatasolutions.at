@@ -55,6 +55,8 @@ Die Homepage wählt bis zu drei offene oder bevorstehende Programme deterministi
 - [FFG Öko-Scheck 2026](https://www.ffg.at/ausschreibung/oekoscheck2026), einschließlich Ausschreibungsleitfaden; bedingt relevant, externe Leistungen begrenzt.
 - [Energiemanagement für Betriebe, KPC](https://www.umweltfoerderung.at/betriebe/energiemanagement-fuer-betriebe) und [Klima- und Energiefonds](https://www.klimafonds.gv.at/foerderung/energiemanagement-betriebe-2026/), einschließlich Leitfaden. Die erste Darstellung ist ausdrücklich auf KMU beschränkt.
 
+Der erste autonome Entdeckungslauf hat zusätzlich [Innovation, Wirtschaftsagentur Wien](https://wirtschaftsagentur.at/aktuelle-foerderungen-der-wirtschaftsagentur-wien/foerderung-innovation/) aufgenommen und veröffentlicht. Die spätere Richtlinienprüfung ergänzte Bedingungen und gestaffelte Quoten automatisch. Die Darstellung bleibt wegen der unterschiedlichen Quoten und Boni ohne pauschale Berechnung.
+
 FFG-Innovationsscheck wurde geprüft, aber nicht als normale NDS-Umsetzungsförderung aufgenommen: Die geförderte Leistung muss von einer Forschungseinrichtung kommen. Allgemeine aws-Finanzierungen und reine Energie-Hardware-Förderungen gehören nicht automatisch in die Auswahl.
 
 ## Täglicher Ablauf und Entdeckung
@@ -90,6 +92,8 @@ Optionale Konfiguration: `deploy/funding.env.example` nach `.env.funding` kopier
 ## systemd und Zeitzone
 
 Der Server läuft in `Etc/UTC`. Der Benutzer `deploy` verfügt bereits über `Linger=yes`. Deshalb werden **systemd-Benutzereinheiten** verwendet; sie laufen auch ohne aktive SSH-Sitzung. Der Timer nennt `Europe/Vienna` ausdrücklich und berücksichtigt Sommer-/Winterzeit. Zielzeit 06:30 Uhr mit bis zu 90 Sekunden Streuung; `Persistent=true` holt einen verpassten Lauf nach.
+
+Auf diesem Server sind Service und Timer bereits installiert und der Timer aktiviert. Ein vollständiger Service-Lauf einschließlich autonomer Entdeckung und Veröffentlichung war erfolgreich. Die folgenden Befehle dienen einer erneuten Installation beziehungsweise späteren Unit-Änderungen.
 
 ```bash
 mkdir -p /home/deploy/.config/systemd/user

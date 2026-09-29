@@ -21,6 +21,9 @@
 .funding-fit { font-weight: 700; }
 .funding-conditions { padding-left: 20px; font-size: .85rem; }
 .funding-conditions li { padding-left: 3px; margin: 9px 0; }
+.funding-requirements { margin: 18px 0; font-size: .85rem; }
+.funding-requirements summary { cursor: pointer; padding: 8px 0; font-weight: 700; }
+.funding-requirements summary:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; border-radius: 3px; }
 .funding-example { padding: 12px 14px; border-radius: 12px; background: var(--paper); }
 .funding-card-links { display: flex; flex-wrap: wrap; gap: 12px 20px; margin-top: 20px; font-size: .8rem; font-weight: 800; }
 .funding-card a, .funding-results a { text-decoration: underline; text-underline-offset: 4px; overflow-wrap: anywhere; }
