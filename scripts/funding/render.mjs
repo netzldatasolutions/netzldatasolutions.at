@@ -4,7 +4,8 @@ export const disclaimer = 'Die Angaben dienen als erste Orientierung. Förderbed
 export function renderCarousel(programs, { id, label, compact = false, now } = {}) {
   if (!programs.length) return '<p>Derzeit ist kein offenes Programm bestätigt. Alle erfassten Förderungen finden Sie in der Übersicht.</p>';
   return `<div class="funding-carousel${compact ? ' funding-carousel-compact' : ''}" data-funding-carousel role="region" aria-roledescription="Karussell" aria-label="${h(label)}">
-    <div class="funding-carousel-track" id="${h(id)}" tabindex="0" aria-label="${h(label)}, seitlich blättern">${programs.map(p => renderCard(p, { compact, now })).join('')}</div>
+    <div class="funding-carousel-viewport"><div class="funding-carousel-track" id="${h(id)}" tabindex="0" aria-label="${h(label)}, seitlich blättern">${programs.map(p => renderCard(p, { compact, now })).join('')}</div></div>
+    <div class="funding-carousel-progress" aria-hidden="true" hidden><span></span></div>
   </div>`;
 }
 export function renderCard(p, { compact = false, now = new Date() } = {}) {

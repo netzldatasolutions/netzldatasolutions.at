@@ -3,9 +3,17 @@
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
 .funding-carousel { --funding-card-width: calc((100% - 24px) / 2); width: 100%; max-width: 100%; min-width: 0; margin-top: 36px; contain: inline-size; overflow-anchor: none; }
 .funding-carousel-compact { --funding-card-width: calc((100% - 48px) / 3); }
+.funding-carousel-viewport { width: 100%; min-width: 0; overflow: clip; }
+.funding-carousel[data-carousel-ready] .funding-carousel-viewport { transition: height 180ms ease-out; }
+.funding-carousel[data-carousel-ready] .funding-carousel-track { padding-bottom: 0; scrollbar-width: none; }
+.funding-carousel[data-carousel-ready] .funding-carousel-track::-webkit-scrollbar { display: none; }
+.funding-carousel-progress { position: relative; height: 4px; margin-top: 16px; overflow: hidden; border-radius: 999px; background: var(--line); pointer-events: none; }
+.funding-carousel-progress[hidden] { display: none; }
+.funding-carousel-progress span { position: absolute; inset-block: 0; left: 0; border-radius: inherit; background: var(--brand); }
 .funding-carousel-track { position: relative; display: flex; width: 100%; max-width: 100%; min-width: 0; align-items: flex-start; gap: 24px; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory; overscroll-behavior-x: none; overflow-anchor: none; padding-bottom: 14px; scrollbar-width: thin; scrollbar-color: var(--brand) var(--paper); }
 .funding-carousel-track > .funding-card { flex: 0 0 var(--funding-card-width); max-width: 100%; scroll-snap-align: start; scroll-snap-stop: always; overflow-wrap: anywhere; }
-.funding-carousel-track:focus-visible { outline: 2px solid var(--brand); outline-offset: 5px; border-radius: var(--radius); }
+.funding-carousel-track:focus-visible { outline: none; }
+.funding-carousel:has(.funding-carousel-track:focus-visible) .funding-carousel-viewport { outline: 2px solid var(--brand); outline-offset: 5px; border-radius: var(--radius); }
 .funding-card { min-width: 0; padding: 28px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--white); scroll-margin-top: 110px; }
 .funding-card-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
 .funding-region { font-size: .75rem; font-weight: 700; }
@@ -64,4 +72,7 @@
   .funding-card { padding: 22px; }
   .funding-project-form { grid-template-columns: 1fr; }
 }
-@media (prefers-reduced-motion: reduce) { .funding-carousel-track { scroll-behavior: auto; } }
+@media (prefers-reduced-motion: reduce) {
+  .funding-carousel-track { scroll-behavior: auto; }
+  .funding-carousel[data-carousel-ready] .funding-carousel-viewport { transition: none; }
+}

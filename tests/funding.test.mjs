@@ -4,7 +4,7 @@ import { readFile, mkdtemp, cp, mkdir, writeFile, rm } from 'node:fs/promises';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { validateDataset, validateProgram, validateEvidence, meaningfulChange, validateEditorialCopy } from '../scripts/funding/validate.mjs';
-import { carouselStep } from '../assets/js/funding-carousel.js';
+import { carouselStep, carouselLayout } from '../assets/js/funding-carousel.js';
 import { officialUrl, extract, normalize, run } from '../scripts/funding/sources.mjs';
 import { evaluateProgram, mergeProgram, historyEntry, newGuidelines } from '../scripts/check-funding.mjs';
 import { estimate, matchPrograms, effectiveStatus, selectRadar, boundary } from '../assets/js/funding-core.js';
@@ -19,6 +19,31 @@ test('carousel navigation returns to the preceding stop despite fractional or el
   assert.equal(carouselStep(stops, 770, 1), 718);
   assert.equal(carouselStep(stops, 359.3, 1), 718);
   assert.equal(carouselStep([0], 0, 1), 0);
+});
+
+test('carousel height follows visible cards without reserving height for a taller off-screen card', () => {
+  const cards = [{left:0,width:320,height:680.4},{left:336,width:320,height:1140},{left:672,width:320,height:590}];
+  assert.equal(carouselLayout(cards,0,320,992).height,683);
+  assert.equal(carouselLayout(cards,336,320,992).height,1142);
+  assert.equal(carouselLayout(cards,672,320,992).height,592);
+  const expanded = cards.map((card,index) => index === 1 ? {...card,height:2300} : card);
+  assert.equal(carouselLayout(expanded,0,320,992).height,683);
+  assert.equal(carouselLayout(expanded,336,320,992).height,2302);
+  assert.equal(carouselLayout(expanded,672,320,992).height,592);
+  assert.equal(carouselLayout(cards,0,656,992).height,1142);
+  assert.ok(carouselLayout(cards,168,320,992).height > 0);
+});
+
+test('separate carousel indicator stays inside its rail including elastic overscroll', () => {
+  const cards = [{left:0,width:320,height:680},{left:336,width:320,height:1140},{left:672,width:320,height:590}];
+  const start = carouselLayout(cards,-60,320,992);
+  const middle = carouselLayout(cards,336,320,992);
+  const end = carouselLayout(cards,760,320,992);
+  assert.equal(start.thumbLeft,0);
+  assert.ok(middle.thumbLeft > 0 && middle.thumbLeft < end.thumbLeft);
+  assert.ok(Math.abs(end.thumbLeft + end.thumbWidth - 100) < 0.00001);
+  assert.equal(carouselLayout(cards,0,992,992).scrollable,false);
+  assert.equal(carouselLayout([],0,0,0).scrollable,false);
 });
 
 test('automatic funding copy describes services without self-promotion or semicolons', () => {

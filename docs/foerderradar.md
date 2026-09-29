@@ -28,7 +28,7 @@ offizielle Webseiten und PDF-Richtlinien
 | `data/promotions-history.json` | Interne fachliche Historie mit Vorher-/Nachher-Werten und Quellen, ohne Abschnitt auf der Website |
 | `assets/js/funding-core.js` | Gemeinsame Regeln, Auswahl und Förderberechnungen |
 | `assets/js/funding.js` | Lokaler Projektcheck und sichtbare Prüfzeitpunkte |
-| `assets/js/funding-carousel.js` | Horizontale Förderkarten, Tastatur und Höhenanpassung nach dem Scrollen |
+| `assets/js/funding-carousel.js` | Horizontale Förderkarten, Tastatur, separater Positionsstreifen und adaptive Höhe |
 | `assets/css/funding.css` | Ergänzung des bestehenden Designs |
 | `templates/foerderungen.html` | Vorlage für die Detailseite |
 | `scripts/funding/build.mjs` | Statische Generierung von Homepage-Section, Detailseite und Datenpaket |
@@ -47,7 +47,9 @@ Programme haben dauerhafte IDs. Status ist ausschließlich `upcoming`, `open`, `
 
 Die Homepage wählt bis zu drei offene oder bevorstehende Programme deterministisch nach Status, direkter NDS-Relevanz, Themenbreite, Niederösterreich-Bezug und Quote. Es gibt keine Obergrenze für die vollständige Programmliste.
 
-Die Förderkarten auf Homepage und Detailseite stehen in horizontalen Karussells mit nativem Scroll-Snap. Auf dem Smartphone füllt eine Karte den sichtbaren Bereich und rastet mittig ein, auch am Anfang und Ende. Die Breite ist auf den Container begrenzt. Inline-Containment und Clipping am Abschnitt verhindern, dass die Karten die Dokumentbreite vergrößern. Es gibt keine Pfeile, Zähler oder automatischen Wechsel. Wischen, Scrollen und Tastatursteuerung bleiben möglich. Die Höhe wird erst nach Ende der Wischbewegung und einer kurzen Scrollpause angepasst. Direkte Links zu einem Programm zeigen die passende Karte innerhalb des Karussells. Ohne JavaScript bleiben alle Karten seitlich scrollbar. Die Bedienung hängt nicht vom erfolgreichen Laden der Förderdaten ab.
+Die Förderkarten auf Homepage und Detailseite stehen in horizontalen Karussells mit nativem Scroll-Snap. Auf dem Smartphone füllt eine Karte den sichtbaren Bereich und rastet mittig ein, auch am Anfang und Ende. Die Breite ist auf den Container begrenzt. Inline-Containment und Clipping am Abschnitt verhindern, dass die Karten die Dokumentbreite vergrößern. Es gibt keine Pfeile, Zähler oder automatischen Wechsel. Wischen, Scrollen und Tastatursteuerung bleiben möglich.
+
+Der innere Scrollbereich behält seine natürliche Höhe. Ein äußerer, geclippter Ausschnitt bestimmt den Platzbedarf der Seite und passt sich nur den sichtbaren Karten an. Nach `scrollend` oder einer kurzen Scrollpause wird diese äußere Höhe sanft angepasst, bei `prefers-reduced-motion` ohne Animation. Aufgeklappte Bedingungen und nachgeladene Schriften werden mit `ResizeObserver` berücksichtigt. Der native Scrollbalken wird erst bei aktiver JavaScript-Erweiterung ausgeblendet. Ein separater, rein visueller grüner Positionsstreifen liegt außerhalb des Ausschnitts mit festem Abstand darunter. Er kann dadurch nicht in den Kartentext hineinragen. Direkte Links zu einem Programm zeigen die passende Karte innerhalb des Karussells. Ohne JavaScript bleiben alle Karten mit natürlicher Höhe und nativem Scrollbalken erreichbar. Die Bedienung hängt nicht vom erfolgreichen Laden der Förderdaten ab.
 
 Öffentliche Fördertexte beschreiben die möglicherweise förderbare Leistung direkt, ohne NDS-Selbstbezug und ohne Semikolons. Bedingungen werden als kurze Absätze dargestellt. Die semantische Auswertung prüft diese Schreibregeln vor der Übernahme. Wörtliche Quellenbelege werden dabei nicht umgeschrieben.
 
