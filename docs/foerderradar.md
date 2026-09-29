@@ -28,7 +28,7 @@ offizielle Webseiten und PDF-Richtlinien
 | `data/promotions-history.json` | Fachliche Historie mit Vorher-/Nachher-Werten und Quellen |
 | `assets/js/funding-core.js` | Gemeinsame Regeln, Auswahl und Förderberechnungen |
 | `assets/js/funding.js` | Lokaler Projektcheck und sichtbare Prüfzeitpunkte |
-| `assets/js/funding-carousel.js` | Horizontale Förderkarten, Pfeile, Tastatur und Positionsanzeige |
+| `assets/js/funding-carousel.js` | Horizontale Förderkarten, Tastatur und Höhenanpassung nach dem Scrollen |
 | `assets/css/funding.css` | Ergänzung des bestehenden Designs |
 | `templates/foerderungen.html` | Vorlage für die Detailseite |
 | `scripts/funding/build.mjs` | Statische Generierung von Homepage-Section, Detailseite und Datenpaket |
@@ -47,7 +47,9 @@ Programme haben dauerhafte IDs. Status ist ausschließlich `upcoming`, `open`, `
 
 Die Homepage wählt bis zu drei offene oder bevorstehende Programme deterministisch nach Status, direkter NDS-Relevanz, Themenbreite, Niederösterreich-Bezug und Quote. Es gibt keine Obergrenze für die vollständige Programmliste.
 
-Die Förderkarten auf Homepage und Detailseite stehen in horizontalen Karussells mit nativem Scroll-Snap. Auf dem Smartphone ist eine Karte mit einem Teil der nächsten sichtbar. Pfeile, Positionsanzeige und Tastatursteuerung ergänzen das Wischen; es gibt keinen automatischen Wechsel. Aufgeklappte Bedingungen passen die Höhe der sichtbaren Karten an. Direkte Links zu einem Programm zeigen auch die passende Karte. Ohne JavaScript bleiben alle Karten seitlich scrollbar, und die Bedienung hängt nicht vom erfolgreichen Laden der Förderdaten ab.
+Die Förderkarten auf Homepage und Detailseite stehen in horizontalen Karussells mit nativem Scroll-Snap. Auf dem Smartphone füllt eine Karte den sichtbaren Bereich und rastet mittig ein, auch am Anfang und Ende. Die Breite ist auf den Container begrenzt. Inline-Containment und Clipping am Abschnitt verhindern, dass die Karten die Dokumentbreite vergrößern. Es gibt keine Pfeile, Zähler oder automatischen Wechsel. Wischen, Scrollen und Tastatursteuerung bleiben möglich. Die Höhe wird erst nach Ende der Wischbewegung und einer kurzen Scrollpause angepasst. Direkte Links zu einem Programm zeigen die passende Karte innerhalb des Karussells. Ohne JavaScript bleiben alle Karten seitlich scrollbar. Die Bedienung hängt nicht vom erfolgreichen Laden der Förderdaten ab.
+
+Öffentliche Fördertexte beschreiben die möglicherweise förderbare Leistung direkt, ohne NDS-Selbstbezug und ohne Semikolons. Bedingungen werden als kurze Absätze dargestellt. Die semantische Auswertung prüft diese Schreibregeln vor der Übernahme. Wörtliche Quellenbelege werden dabei nicht umgeschrieben.
 
 ## Initiale Auswahl und Quellen
 

@@ -3,12 +3,31 @@ import assert from 'node:assert/strict';
 import { readFile, mkdtemp, cp, mkdir, writeFile, rm } from 'node:fs/promises';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
-import { validateDataset, validateProgram, validateEvidence, meaningfulChange } from '../scripts/funding/validate.mjs';
+import { validateDataset, validateProgram, validateEvidence, meaningfulChange, validateEditorialCopy } from '../scripts/funding/validate.mjs';
+import { carouselStep } from '../assets/js/funding-carousel.js';
 import { officialUrl, extract, normalize, run } from '../scripts/funding/sources.mjs';
 import { evaluateProgram, mergeProgram, historyEntry, newGuidelines } from '../scripts/check-funding.mjs';
 import { estimate, matchPrograms, effectiveStatus, selectRadar, boundary } from '../assets/js/funding-core.js';
 import { build, root, serialize } from '../scripts/funding/build.mjs';
 import { deploy } from '../scripts/funding/publish.mjs';
+
+test('carousel navigation returns to the preceding stop despite fractional or elastic scroll offsets', () => {
+  const stops = [0, 359, 718];
+  assert.equal(carouselStep(stops, 717.6, -1), 359);
+  assert.equal(carouselStep(stops, 359.3, -1), 0);
+  assert.equal(carouselStep(stops, -45, -1), 0);
+  assert.equal(carouselStep(stops, 770, 1), 718);
+  assert.equal(carouselStep(stops, 359.3, 1), 718);
+  assert.equal(carouselStep([0], 0, 1), 0);
+});
+
+test('automatic funding copy describes services without self-promotion or semicolons', () => {
+  const program = { summary: 'Software entwickeln.', relevance_reason: 'Datenintegration und Reporting.', cost_basis: 'Anerkannte Kosten.', conditions: ['Antrag vor Projektbeginn.'], evidence: [{ quote: 'Originalquelle; bleibt unverändert.' }] };
+  assert.doesNotThrow(() => validateEditorialCopy(program));
+  for (const reason of ['NDS kann helfen.', 'NDS-Datenanbindung', 'Software; Schnittstellen', 'Netzl Data Solutions unterstützt Sie.']) {
+    assert.throws(() => validateEditorialCopy({ ...program, relevance_reason: reason }), /public funding copy/);
+  }
+});
 
 // Fixed historical fixtures: future autonomous changes must not invalidate expected examples.
 const data = JSON.parse(await readFile(new URL('./fixtures/funding-programs.json',import.meta.url)));

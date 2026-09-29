@@ -71,6 +71,7 @@ Do not publish an ordinary local edit just because this automation has deploymen
 - Core colors are defined as CSS custom properties. The main dark green is `#14231f`, the brand green is `#70b646`, the light accent is `#a7df61`, and the warm paper background is `#f4f3ed`.
 - Prefer strong typography, whitespace, simple UI mockups, CSS shapes, existing icon assets, and useful charts. Do not make the site look like a PDF or a generic template.
 - Keep copy short. A visitor should understand the subject from headings and visuals without reading every paragraph.
+- Describe eligible services directly in funding copy, without “NDS kann” or “NDS-Leistungen”. Avoid semicolons in visible prose. Use short paragraphs without bullet markers for funding conditions.
 - Use Austrian German and formal `Sie` language consistently.
 - Preserve the exact main headline wording `Mehr Zeit für's Wesentliche.` unless the user requests a change.
 - Preserve the footer statement `Daten, die Sinn machen. Mehr Zeit für's Wesentliche.`

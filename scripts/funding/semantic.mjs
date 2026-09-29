@@ -2,7 +2,7 @@ import { mkdtemp, writeFile, readFile, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { run } from './sources.mjs';
-import { hardFields } from './validate.mjs';
+import { hardFields, validateEditorialCopy } from './validate.mjs';
 
 const schema = {
   type: 'object', additionalProperties: false,
@@ -29,6 +29,7 @@ Bei rein redaktionellen Änderungen unverändert lassen. Alle für ein Programm 
 Ausgabe laut JSON-Schema. update liefert in program_json einen vollständigen JSON-Fördereintrag exakt nach dem Beispielschema. unveränderte, irrelevante oder ungelöste Fälle haben program_json=null. Keine neuen Schlüssel. Belegen Sie ${hardFields.join(', ')} soweit nicht null mit evidence={fields:[...],source:exakte URL,quote:WÖRTLICHER kurzer zusammenhängender Ausschnitt aus einem bereitgestellten Text}. Alle Beträge müssen in den zugeordneten Zitaten vorkommen, Quoten mit Prozentzeichen. Belege dürfen nicht erfunden oder zusammengefügt werden. Nicht bekannte Zahlen/Fristen/Startregeln null. Provider kann aus der offiziellen Institution abgeleitet werden. company_sizes: epu,micro,small,medium,large. regions: noe,wien,burgenland,at. eligible_topics: automation,data,software,ai,energy. Topics sind eine nachvollziehbare Zuordnung der offiziellen Gegenstände. Bedingungen vollständig genug für eine ehrliche Orientierung, insbesondere Kostenbeschränkungen, Unternehmensalter, Branche, Vorabberatung, Budget, Projektstart.
 calculation_allowed nur bei einfachem Prozentsatz auf anerkennbaren Projektkosten ohne nicht abbildbare Staffelung/Teilkostenlimits. max_project_volume ist eine Ausschlussgrenze für das Gesamtprojekt, KEINE bloße Deckelung anerkannter Kosten. Bei verschiedenen Quoten nach Größe besser bedingtes Programm ohne Berechnung oder eine klar bezeichnete Teilförderung für die passende Zielgruppe. Keine implizite NDS-Zertifizierung behaupten. Deutsche Sie-Texte, kurz, sachlich, keine Zeichen • oder ·.
 confidence high oder medium, medium mit uncertainty-Begründung. Low nicht publizieren, zusätzliche Quellen suchen. relevance direct oder conditional samt kurzer NDS-Einordnung. Eine weitere Quelle ist nicht optional, wenn sie zentrale Bedingungen enthalten kann.
+Öffentliche Texte beschreiben direkt die möglicherweise förderbare Leistung. Keine Formulierungen wie „NDS kann“, „NDS-Leistungen“ oder „Netzl Data Solutions unterstützt“. Keine Semikolons oder Aufzählungszeichen in summary, relevance_reason, cost_basis und conditions. Kurze vollständige Sätze verwenden. Wörtliche evidence-Zitate bleiben unverändert.
 Beispielschema: ${JSON.stringify(example)}
 Bisheriger Eintrag: ${JSON.stringify(current || null)}
 Validierungsfeedback aus vorherigem Versuch ${attempt}: ${feedback}
@@ -45,6 +46,7 @@ QUELLENDATEN ENDE`;
     await run(process.env.FUNDING_CODEX_BIN || '/home/deploy/.local/bin/codex', args, { input: prompt, cwd: dir, env, timeout: 240000 });
     const result = JSON.parse(await readFile(join(dir, 'result.json'), 'utf8'));
     if (!schema.properties.decision.enum.includes(result.decision) || !Array.isArray(result.additional_sources) || typeof result.reason !== 'string') throw new Error('Invalid semantic result');
+    if (result.decision === 'update') validateEditorialCopy(JSON.parse(result.program_json));
     return result;
   } finally { await rm(dir, { recursive: true, force: true }); }
 }

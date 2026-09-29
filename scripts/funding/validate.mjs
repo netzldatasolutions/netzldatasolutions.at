@@ -7,6 +7,11 @@ const moneyFields = ['funding_rate', 'max_funding', 'min_project_volume', 'max_p
 const assert = (test, message) => { if (!test) throw new Error(message); };
 const text = (value, max = 1200) => typeof value === 'string' && value.trim().length > 0 && value.length <= max && !/[<>\u0000-\u0008•·]/.test(value);
 const list = (value, allowed) => Array.isArray(value) && value.length > 0 && value.length < 80 && new Set(value).size === value.length && value.every(v => allowed ? allowed.includes(v) : text(v));
+export function validateEditorialCopy(program) {
+  const prose = [program.summary, program.relevance_reason, program.cost_basis, ...program.conditions];
+  assert(prose.every(value => typeof value === 'string' && !/[;•·]|\bNDS\b|Netzl Data Solutions/i.test(value)),
+    'Describe eligible services directly. No NDS self-reference, semicolons or bullet symbols in public funding copy. Preserve literal source evidence.');
+}
 export function validDate(value) {
   if (typeof value !== 'string' || !/^\d{4}-\d{2}-\d{2}(?:T\d{2}:\d{2}:\d{2}(?:\.\d{3})?(?:Z|[+-]\d{2}:\d{2}))?$/.test(value)) return false;
   const day = value.slice(0, 10);
