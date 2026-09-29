@@ -355,7 +355,8 @@
     <!-- funding:radar:start -->
 <section class="section funding-radar" id="foerderradar" aria-labelledby="funding-title"><div class="shell">
     <div class="section-heading"><p class="eyebrow">Förderungen für Ihr Vorhaben</p><h2 id="funding-title">Förder<em>radar.</em></h2><p>Welche Unterstützung zu Ihrem Projekt passen könnte. Ausgewählte Programme für Digitalisierung, Daten und Automatisierung.</p></div>
-    <div class="funding-grid funding-grid-compact"><article class="funding-card" id="radar-wien-digitalisierung">
+    <div class="funding-carousel funding-carousel-compact" data-funding-carousel role="region" aria-roledescription="Karussell" aria-label="Ausgewählte Förderprogramme">
+    <div class="funding-carousel-track" id="radar-programme" tabindex="0" aria-label="Ausgewählte Förderprogramme, seitlich blättern"><article class="funding-card" id="radar-wien-digitalisierung">
     <div class="funding-card-top"><span class="funding-region">Wien</span><span class="funding-status funding-status-open" data-funding-status="wien-digitalisierung">Offen</span></div>
     <h3>Digitalisierung</h3><p class="funding-provider">Wirtschaftsagentur Wien</p>
     <p class="funding-amount">Bis zu 50 % Förderung, maximal € 50.000</p>
@@ -392,6 +393,11 @@
     <p class="funding-checked" data-funding-checked="ffg-oekoscheck-2026">Zuletzt geprüft: 29.09.2026</p>
 
   </article></div>
+    <div class="funding-carousel-controls" data-carousel-controls hidden>
+      <p class="funding-carousel-position" data-carousel-position aria-live="polite" aria-atomic="true"></p>
+      <div class="funding-carousel-buttons"><button type="button" data-carousel-prev aria-label="Vorherige Förderung" aria-controls="radar-programme"><span aria-hidden="true">←</span></button><button type="button" data-carousel-next aria-label="Nächste Förderung" aria-controls="radar-programme"><span aria-hidden="true">→</span></button></div>
+    </div>
+  </div>
     <div class="funding-actions"><a class="button button-dark" href="/foerderungen#projektcheck">Projektcheck starten <span aria-hidden="true">↗</span></a><a class="text-link" href="/foerderungen">Alle Förderungen ansehen →</a></div>
     <p class="funding-note">Regelmäßige Prüfung anhand offizieller Quellen. Die Angaben dienen als erste Orientierung. Förderbedingungen können sich ändern. Über die tatsächliche Förderfähigkeit entscheidet die jeweilige Förderstelle. Prüfen Sie die offiziellen Bedingungen vor Projektstart.</p>
   </div></section>
