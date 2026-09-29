@@ -57,6 +57,10 @@ test('HTML-looking chatbot templates inside scripts cannot replace source conten
   const extracted=await extract(Buffer.from('<html><head><script>const template="<html><style>body{}</style><body><main>Chatbot</main></body></html>";</script></head><body><h1>Förderung</h1><p>20 % der Kosten</p></body></html>'));
   assert.ok(extracted.text.includes('20 %'));assert.ok(!extracted.text.includes('Chatbot'));
 });
+test('ASP.NET form wrappers retain public guideline download links',async()=>{
+  const extracted=await extract(Buffer.from('<body><form id="form1"><input type="hidden" value="viewstate"><h1>Förderdownloads</h1><a href="/guideline.pdf">Richtlinie</a></form></body>'));
+  assert.ok(extracted.text.includes('Förderdownloads'));assert.equal(extracted.links[0].url,'/guideline.pdf');assert.ok(!extracted.text.includes('viewstate'));
+});
 test('examples respect percentage, cap and project cost boundaries',()=>{
   assert.equal(estimate(original,15000),3000);assert.equal(estimate(original,40000),8000);assert.equal(estimate(original,500000),25000);assert.equal(estimate(original,4999),null);
   assert.equal(estimate({...original,max_project_volume:30000},40000),null);

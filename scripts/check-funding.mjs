@@ -98,6 +98,8 @@ export async function main(args = process.argv.slice(2)) {
     const now = new Date().toISOString();
     let modelCalls = 0, checked = 0, changed = 0;
     const maxCalls = Number(process.env.FUNDING_MAX_MODEL_CALLS || 18);
+    const discoveryLimit = Number(process.env.FUNDING_DISCOVERY_PER_RUN || 4);
+    if (!Number.isSafeInteger(maxCalls) || maxCalls<0 || maxCalls>100 || !Number.isSafeInteger(discoveryLimit) || discoveryLimit<0 || discoveryLimit>100) throw new Error('Invalid semantic/discovery work limits');
     const consume = () => { if (noModel || modelCalls >= maxCalls) throw new Error('Semantic budget exhausted; queued for next run'); modelCalls++; };
     const issues = new Set();
     const issue = (id,message) => {
@@ -130,7 +132,7 @@ export async function main(args = process.argv.slice(2)) {
         const hashes = Object.fromEntries(sources.map(s => [s.url,s.hash]));
         const sourceChanged = JSON.stringify(Object.entries(hashes).sort()) !== JSON.stringify(Object.entries(prior.accepted_hashes || {}).sort());
         const timeReview = (p.status === 'upcoming' && p.valid_from && Date.now() >= boundary(p.valid_from)) || (p.status === 'open' && p.valid_until && Date.now() > boundary(p.valid_until,true));
-        const newGuidelines = [...new Map(sources.flatMap(s => s.links.filter(guidelineLink)).map(l=>[l.url,l])).values()].filter(l => !sources.some(s => s.url === l.url) && !prior.known_links?.includes(l.url));
+        const newGuidelines = [...new Map(sources.flatMap(s => s.links.filter(guidelineLink)).map(l=>[l.url,l])).values()].filter(l => !sources.some(s => s.url === l.url));
         let result = { program: null, sources, reason: 'Unveränderte Quellen' };
         if (seed) {
           validateEvidence(p, new Map(sources.map(s => [s.url,s])));
@@ -175,7 +177,7 @@ export async function main(args = process.argv.slice(2)) {
       const queue = Object.values(state.queue).filter(c=>!c.next_attempt || Date.parse(c.next_attempt)<=Date.now()).sort((a,b) => (a.last_attempt || '').localeCompare(b.last_attempt || '') || Number(/digital|daten|automat|energiemanagement/i.test(b.text+b.url))-Number(/digital|daten|automat|energiemanagement/i.test(a.text+a.url)) || a.discovered_at.localeCompare(b.discovered_at));
       let attempted = 0;
       for (const candidate of queue) {
-        if (noModel || modelCalls >= maxCalls || attempted >= Number(process.env.FUNDING_DISCOVERY_PER_RUN || 4)) break;
+        if (noModel || modelCalls >= maxCalls || attempted >= discoveryLimit) break;
         if (known.has(candidate.url)) { delete state.queue[candidate.url]; continue; }
         attempted++;
         state.queue[candidate.url].last_attempt = now;

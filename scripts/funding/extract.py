@@ -16,7 +16,8 @@ class Extractor(HTMLParser):
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
-        ignored = tag in {"script", "style", "nav", "footer", "noscript", "svg", "form"}
+        # ASP.NET providers wrap their entire public page in <form>; keep its text.
+        ignored = tag in {"script", "style", "nav", "footer", "noscript", "svg"}
         ignored |= bool(re.search(r"cookie|consent|breadcrumb|navigation|newsletter|elementor-location-header|elementor-location-footer|main-menu|primary-menu|region-header|menu-item", attrs.get("id", "") + " " + attrs.get("class", ""), re.I))
         ignored |= bool(self.stack and self.stack[-1][1])
         if tag not in {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}:
