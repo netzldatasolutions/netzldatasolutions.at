@@ -55,9 +55,6 @@
 .funding-result p, .funding-result li { font-size: .86rem; }
 .funding-result ul { padding-left: 20px; }
 .funding-inactive-title { margin-top: 70px; }
-.funding-history { padding: 0 0 70px; }
-.funding-history summary { cursor: pointer; font-weight: 800; }
-.funding-history li { margin: 10px 0; font-size: .85rem; }
 @media (max-width: 1050px) { .funding-carousel-compact { --funding-card-width: calc((100% - 24px) / 2); } .funding-project-layout { gap: 34px; } }
 @media (max-width: 760px) {
   .funding-carousel, .funding-carousel-compact { --funding-card-width: 100%; }

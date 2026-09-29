@@ -25,7 +25,7 @@ offizielle Webseiten und PDF-Richtlinien
 | --- | --- |
 | `data/promotions.json` | Zentrale, versionierte Programmdaten |
 | `data/funding-sources.json` | Offizielle Domains und täglich geprüfte Förderübersichten |
-| `data/promotions-history.json` | Fachliche Historie mit Vorher-/Nachher-Werten und Quellen |
+| `data/promotions-history.json` | Interne fachliche Historie mit Vorher-/Nachher-Werten und Quellen, ohne Abschnitt auf der Website |
 | `assets/js/funding-core.js` | Gemeinsame Regeln, Auswahl und Förderberechnungen |
 | `assets/js/funding.js` | Lokaler Projektcheck und sichtbare Prüfzeitpunkte |
 | `assets/js/funding-carousel.js` | Horizontale Förderkarten, Tastatur und Höhenanpassung nach dem Scrollen |
