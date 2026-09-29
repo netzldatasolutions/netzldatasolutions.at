@@ -152,32 +152,36 @@
       "eligible_topics": [
         "automation",
         "data",
-        "software",
-        "ai"
+        "software"
       ],
       "conditions": [
-        "Seit mindestens einem Jahr mit Betriebsstätte in Wien tätig, KMU nach EU-Definition.",
-        "Vollständigen Antrag vor der Umsetzung einreichen.",
-        "Digitalisierungsplan erforderlich; Einzelmaßnahmen ohne Prozessbezug, Standard-IT und reine Webseiten sind ausgeschlossen.",
-        "Jury bewertet quartalsweise. Weitere Stichtage 2026: 30. September und 31. Dezember."
+        "KMU aller Branchen mit mindestens einem Jahr Betriebsstätte in Wien; wertschöpfende Tätigkeiten müssen überwiegend dort erbracht werden.",
+        "Reichen Sie den vollständigen Antrag vor Projektbeginn ein. Kosten sind erst nach Antragstellung und Projektstart anerkennbar; maximale Projektlaufzeit zwei Jahre.",
+        "Nachvollziehbarer Digitalisierungsplan mit Prozessbezug erforderlich; Einzelmaßnahmen sind ausgeschlossen.",
+        "Keine internen Personalkosten, aktivierten Eigenleistungen, laufenden Betriebskosten, Standard-IT, reinen Ersatzinvestitionen oder Webseiten-Erstellung bzw. -Erneuerung. Rechnungen mit förderbaren Kosten unter 200 Euro netto sind ausgeschlossen; bei Schulungen zählen nur Kurskosten.",
+        "Mindestens 10.000 Euro anerkannte Projektkosten; De-minimis- und Kumulierungsregeln beachten. Förderung abhängig vom verfügbaren Budget, ohne Rechtsanspruch.",
+        "Quartalsweise Juryentscheidung im Wettbewerb; nächste Stichtage: 30. September und 31. Dezember 2026."
       ],
-      "cost_basis": "Anerkannte externe Entwicklungs-, Beratungs-, Schulungs- und Investitionskosten; keine internen Personalkosten.",
+      "cost_basis": "Anerkannte projektbezogene externe Entwicklungs-, Implementierungs- und Beratungskosten, Schulungskurskosten sowie notwendige aktivierbare Sachinvestitionen, Software und Lizenzen. Keine internen Personalkosten.",
       "summary": "Interne Abläufe mit digitalen Lösungen und Schnittstellen verbessern.",
       "calculation_allowed": true,
       "relevance": "direct",
-      "relevance_reason": "Für individuelle Software, Schnittstellen und durchgängige digitale Arbeitsabläufe.",
+      "relevance_reason": "Für individuelle Software, Schnittstellen und durchgängige digitale Arbeitsabläufe mit nachvollziehbarem Digitalisierungsplan.",
       "confidence": "high",
       "uncertainty": [],
       "sources": [
-        "https://wirtschaftsagentur.at/aktuelle-foerderungen-der-wirtschaftsagentur-wien/foerderung-digitalisierung/"
+        "https://wirtschaftsagentur.at/aktuelle-foerderungen-der-wirtschaftsagentur-wien/foerderung-digitalisierung/",
+        "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={f5274183-3f0f-4a3e-b4cc-9a19e1edbec6}",
+        "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={c61e17cd-c4c3-40a1-9a30-9506b988b838}"
       ],
       "evidence": [
         {
           "fields": [
-            "name"
+            "name",
+            "provider"
           ],
-          "source": "https://wirtschaftsagentur.at/aktuelle-foerderungen-der-wirtschaftsagentur-wien/foerderung-digitalisierung/",
-          "quote": "Digitalisierung"
+          "source": "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={f5274183-3f0f-4a3e-b4cc-9a19e1edbec6}",
+          "quote": "Förderprogramm der Wirtschaftsagentur Wien\nDigitalisierung"
         },
         {
           "fields": [
@@ -185,8 +189,8 @@
             "company_sizes",
             "conditions"
           ],
-          "source": "https://wirtschaftsagentur.at/aktuelle-foerderungen-der-wirtschaftsagentur-wien/foerderung-digitalisierung/",
-          "quote": "Bestehende Klein- und Mittelunternehmen (KMU), die zum Zeitpunkt der Antragstellung seit zumindest einem Jahr in Wien tätig sind.\nBranchen:\nAlle "
+          "source": "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={f5274183-3f0f-4a3e-b4cc-9a19e1edbec6}",
+          "quote": "Dieses Förderprogramm richtet sich an bestehende Klein e und mittlere Unternehmen (KMU) sämtlicher Bran-\nchen, die zum Zeitpunkt der Antragstellung seit zumindest einem Jahr über eine Betriebsstätte in Wien verfügen.\nAntragsberechtigte Unternehmen müssen ihre wertschöpfenden Tätigkeiten überwiegend in ihrer Wiener Be-\ntriebsstätte erbringen."
         },
         {
           "fields": [
@@ -195,56 +199,137 @@
             "min_project_volume"
           ],
           "source": "https://wirtschaftsagentur.at/aktuelle-foerderungen-der-wirtschaftsagentur-wien/foerderung-digitalisierung/",
-          "quote": "Maximale Fördersumme pro Projekt:\n50.000 Euro pro Projekt\nFörderquote:\n50 %\nMindestprojektgröße:\n10.000 Euro\nWer?\nBestehende Klein- und Mittelunternehmen ("
+          "quote": "Maximale Fördersumme pro Projekt:\n50.000 Euro pro Projekt\nFörderquote:\n50 %\nMindestprojektgröße:\n10.000 Euro"
         },
         {
           "fields": [
+            "status",
             "valid_from",
-            "valid_until",
-            "status"
+            "valid_until"
           ],
-          "source": "https://wirtschaftsagentur.at/aktuelle-foerderungen-der-wirtschaftsagentur-wien/foerderung-digitalisierung/",
-          "quote": "Einreichzeitraum:1. Jänner 2024 bis 31. Dezember 2026\nNächste Einreichstichtage:30. Septem"
+          "source": "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={f5274183-3f0f-4a3e-b4cc-9a19e1edbec6}",
+          "quote": "Eine Antragstellung ist von 01.01.2024 – 31.12.2026 laufend möglich."
         },
         {
           "fields": [
-            "application_before_project_start"
+            "application_before_project_start",
+            "conditions"
           ],
-          "source": "https://wirtschaftsagentur.at/aktuelle-foerderungen-der-wirtschaftsagentur-wien/foerderung-digitalisierung/",
-          "quote": "Grundsätzlich können ausschließlich Projekte gefördert werden, die erst nach der Einreichung zur Förderung umgesetzt werden. Investieren Sie also erst, nachdem "
-        },
-        {
-          "fields": [
-            "eligible_topics",
-            "cost_basis"
-          ],
-          "source": "https://wirtschaftsagentur.at/aktuelle-foerderungen-der-wirtschaftsagentur-wien/foerderung-digitalisierung/",
-          "quote": "Sie wollen in Ihrem Unternehmen bestehende Arbeitsabläufe digitalisieren und dafür digitale Schnittstellen und einen neuen Workflow einrichten oder den Kundensupport digitalisieren? Mit der Förderung Digitalisierung unterstützen wir KMUs aller Branchen in Wien, die seit mindestens einem Jahr bestehen, bei der Entwicklung und Implementierung Ihres Digitalisierungsvorha"
+          "source": "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={f5274183-3f0f-4a3e-b4cc-9a19e1edbec6}",
+          "quote": "Die maximale Projektlaufzeit beträgt 2 Jahre. Mit dem Projekt darf nicht vor\nAntragstellung begonnen werden."
         },
         {
           "fields": [
             "conditions"
           ],
           "source": "https://wirtschaftsagentur.at/aktuelle-foerderungen-der-wirtschaftsagentur-wien/foerderung-digitalisierung/",
-          "quote": "Was wird nicht gefördert?\nWebseiten-Erstellung oder Erneuerung, Webshops als Einzelmaßnahme\nInterne Personalkosten\nAnschaffung von Standard-Hardware (PCs, Zubehör, Telefone oder ähnliches), Standard-Software (Office-Anwendungen bzw. Betriebssysteme)\nReine Maschinenanschaffungen\nKosten für Anschaffungen unter 200 Euro können Sie bei der Endabrechnung Ihres Projekts nicht geltend machen.\nW"
+          "quote": "Investieren Sie also erst, nachdem Sie den vollständigen Projektantrag bei uns eingereicht haben."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={f5274183-3f0f-4a3e-b4cc-9a19e1edbec6}",
+          "quote": "Es sind jedenfalls ausschließ-\nlich Kosten förderbar, die nach\nAntragstellung und Projektstart\nangefallen sind!"
+        },
+        {
+          "fields": [
+            "eligible_topics"
+          ],
+          "source": "https://wirtschaftsagentur.at/aktuelle-foerderungen-der-wirtschaftsagentur-wien/foerderung-digitalisierung/",
+          "quote": "Sie wollen in Ihrem Unternehmen bestehende Arbeitsabläufe digitalisieren und dafür digitale Schnittstellen und einen neuen Workflow einrichten oder den Kundensupport digitalisieren?"
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={f5274183-3f0f-4a3e-b4cc-9a19e1edbec6}",
+          "quote": "Förderbar sind Digitalisierungsprojekte, die auf einem nachvollziehbaren Digitalisierungsplan aufbauen."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={f5274183-3f0f-4a3e-b4cc-9a19e1edbec6}",
+          "quote": "Einzelmaßnahmen\nkönnen nicht gefördert werden."
+        },
+        {
+          "fields": [
+            "cost_basis",
+            "conditions"
+          ],
+          "source": "https://wirtschaftsagentur.at/aktuelle-foerderungen-der-wirtschaftsagentur-wien/foerderung-digitalisierung/",
+          "quote": "Was wird nicht gefördert?\nWebseiten-Erstellung oder Erneuerung, Webshops als Einzelmaßnahme\nInterne Personalkosten\nAnschaffung von Standard-Hardware (PCs, Zubehör, Telefone oder ähnliches), Standard-Software (Office-Anwendungen bzw. Betriebssysteme)\nReine Maschinenanschaffungen"
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={f5274183-3f0f-4a3e-b4cc-9a19e1edbec6}",
+          "quote": "aktivierte Eigenleistung\n● Kosten des laufenden Geschäftsbetriebs\n● Steuern, öffentliche Gebühren und Finanzierungskosten\n● Anschaffung von Grundstücken und Gebäuden\n● Rechnungen mit förderbaren Kosten unter EUR 200 netto\n● Anschaffung von Standard-Software und -Hardware sowie Webshops\nals Einzelmaßnahme\n● reine Ersatzinvestitionen"
+        },
+        {
+          "fields": [
+            "cost_basis",
+            "conditions"
+          ],
+          "source": "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={f5274183-3f0f-4a3e-b4cc-9a19e1edbec6}",
+          "quote": "Kosten für die Entwicklung und Implementierung digitaler Lösungen\n● Kosten für Schulungs- und Qualifizierungsmaßnahmen (förderbar sind\nnur die Kurskosten)\n● Beratungskosten im Zuge der Umsetzung und Implementierung des\nDigitalisierungsprojekts"
+        },
+        {
+          "fields": [
+            "cost_basis",
+            "eligible_topics"
+          ],
+          "source": "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={f5274183-3f0f-4a3e-b4cc-9a19e1edbec6}",
+          "quote": "aktivierbare Investitionen in materielle Anlagewerte, die zur Umset-\nzung des Digitalisierungsprojekts notwendige(n) Hardware, digitalen\nKommunikationseinrichtungen, Maschinen, Geräte, Anlagen und Sys-\nteme\n● Software und Lizenzen"
+        },
+        {
+          "fields": [
+            "min_project_volume",
+            "conditions"
+          ],
+          "source": "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={f5274183-3f0f-4a3e-b4cc-9a19e1edbec6}",
+          "quote": "Die Bemessungsgrundlage für die Förderung wird von der Summe aller\nanerkannten Projektkosten gebildet.\nMindestbemessungsgrundlage: EUR 10.000"
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={f5274183-3f0f-4a3e-b4cc-9a19e1edbec6}",
+          "quote": "Die europäische beihilferechtliche Grundlage ist:\nDe-minimis"
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={c61e17cd-c4c3-40a1-9a30-9506b988b838}",
+          "quote": "Von der Wirtschaftsagentur Wien abgewickelte Förderungen können, sofern dies in den\nFörderprogrammen nicht eingeschränkt wird, grundsätzlich mit anderen Förderungen der\nöffentlichen Hand kombiniert werden, wenn dies nach den Kumulierungsbestimmungen des\nBeihilferechts möglich ist (vgl. Pkt. 8.2)."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={c61e17cd-c4c3-40a1-9a30-9506b988b838}",
+          "quote": "Die Entscheidung auf Zuerkennung der Förderung erfolgt nac h Maßgabe der verfügbaren\nBudgetmittel auf Basis der vorliegenden Richtlinie. Auf die Gewährung einer Förderung besteht\nkein Rechtsanspruch."
         },
         {
           "fields": [
             "conditions"
           ],
           "source": "https://wirtschaftsagentur.at/aktuelle-foerderungen-der-wirtschaftsagentur-wien/foerderung-digitalisierung/",
-          "quote": "Einreichstichtage:\n30. September, 31. Dezember 2026\nTypische Schritte bei der Ei"
+          "quote": "Ihre Einreichung wird von einer unabhängigen Jury bewertet. Diese Jury wählt quartalsweise die besten Projekte im Wettbewerb aus allen Einreichungen aus und empfiehlt sie zur Förderung."
         },
         {
           "fields": [
-            "cost_basis"
+            "conditions"
           ],
           "source": "https://wirtschaftsagentur.at/aktuelle-foerderungen-der-wirtschaftsagentur-wien/foerderung-digitalisierung/",
-          "quote": "Kosten für die Entwicklung und Einführung digitaler Lösungen sowie für Schulungs- und Qualifizierungsmaßnahmen im Zusammenhang mit den neuen digitalen Lösungen, Anschaffung von Hardware, Software und Lizenzen.\nVorauszahlung:\nEine Vorauszahlung (Akonto) in Höhe von max. 50 % der z"
+          "quote": "Einreichstichtage:\n30. September, 31. Dezember 2026"
         }
       ],
-      "verified_at": "2026-09-29T11:32:58.300Z",
-      "last_changed": "2026-09-29T11:32:58.300Z"
+      "verified_at": "2026-09-29T12:11:45.895Z",
+      "last_changed": "2026-09-29T12:11:45.895Z"
     },
     {
       "id": "burgenland-digital",
@@ -375,7 +460,7 @@
       "max_project_volume": 30000,
       "valid_from": null,
       "valid_until": null,
-      "application_before_project_start": null,
+      "application_before_project_start": true,
       "company_sizes": [
         "epu",
         "micro",
@@ -389,62 +474,212 @@
         "ai"
       ],
       "conditions": [
-        "Keine neuen Anträge für KMU.DIGITAL 4.0 möglich. Laut Programmseite keine Fortführung ab 2027.",
-        "Geförderte und ausbezahlte Beratung war Voraussetzung für die Umsetzung.",
-        "Projektkosten mussten zwischen 2.000 und 30.000 Euro liegen; reine digitale Geschäftsmodelle und Standard-IT sind ausgeschlossen."
+        "Budget ausgeschöpft; keine neuen Anträge möglich. Ab 2027 wird KMU.DIGITAL nicht fortgeführt.",
+        "Für gewerbliche KMU und freie Berufe mit behördlicher GLN und Sitz oder Betriebsstätte in Österreich. Ausgeschlossen sind land- und forstwirtschaftliche Urproduktion, Fischerei, Aquakultur, rein digitale Geschäftsmodelle, gemeinnützige Vereine und Gebietskörperschaften.",
+        "Vor dem Umsetzungsantrag muss eine geförderte KMU.DIGITAL Beratung ab Förderperiode 3.1 abgeschlossen und ausbezahlt sein. Leistungen, Rechnungen und Zahlungen müssen nach Antragstellung liegen.",
+        "Förderbare Gesamtkosten müssen zwischen 2.000 und 30.000 Euro exklusive USt liegen; Über- oder Unterschreitung führt zum Ausschluss. Finanzierung muss gesichert sein.",
+        "Investitionen und externe Leistungen grundsätzlich innerhalb eines Jahres ab Antragstellung durchführen und bezahlen. Abrechnungsunterlagen spätestens zwei Monate nach Projektabschluss vorlegen; begründete Verlängerungen benötigen die Zustimmung der aws.",
+        "Grundsätzlich ein Umsetzungsprojekt je Unternehmen einschließlich verbundener Unternehmen und Förderschiene. De-minimis-Vorgaben beachten; kombinierte Förderungen dürfen die entstandenen Kosten nicht übersteigen."
       ],
-      "cost_basis": "Förderbare Investitionen, Kosten werden für die Berechnung auf volle hundert Euro abgerundet.",
-      "summary": "Digitalisierungsvorhaben österreichischer KMU. Das Budget ist ausgeschöpft.",
+      "cost_basis": "Aktivierungspflichtige Neuinvestitionen und unmittelbar damit verbundene externe Leistungen, etwa Programmierung und Softwarelizenzen. Cloud- und Softwarelizenzen höchstens für zwölf Monate im Projektzeitraum. Keine IT-Grundausstattung, Standardsoftware, aktivierten Eigenleistungen, laufenden Personalkosten oder nicht aktivierungsfähigen Beratungs- und Schulungskosten. Rechnungen unter 150 Euro netto sind grundsätzlich ausgeschlossen; Ausnahme für monatliche laufende externe Leistungen gemäß Richtlinie. USt nur bei endgültiger eigener Tragung anerkennbar. Berechnungsbasis wird auf volle hundert Euro abgerundet.",
+      "summary": "Digitalisierungsinvestitionen österreichischer KMU mit bis zu 30 % Zuschuss. Das Budget ist ausgeschöpft.",
       "calculation_allowed": false,
       "relevance": "direct",
-      "relevance_reason": "Für die Beobachtung möglicher Nachfolgeprogramme zur betrieblichen Digitalisierung.",
+      "relevance_reason": "Inhaltlich passend für Datenintegration, Prozessautomatisierung, individuelle Software und KI bei förderfähigen Kunden; derzeit keine Antragstellung möglich.",
       "confidence": "high",
       "uncertainty": [],
       "sources": [
-        "https://www.kmudigital.at/",
+        "https://www.kmudigital.at/umsetzungsfoerderung/kmudigital-umsetzungsfoerderung.html",
         "https://www.aws.at/fileadmin/user_upload/Content.Node/media/richtlinien/ab_20240521_KMU.DIGITAL_Umsetzungsfoerderung_4.0_RL.pdf",
-        "https://www.kmudigital.at/faq-kmudigital-umsetzungsfoerderung.html"
+        "https://www.kmudigital.at/faq-kmudigital-umsetzungsfoerderung.html",
+        "https://www.kmudigital.at/"
       ],
       "evidence": [
         {
           "fields": [
-            "name",
-            "regions",
-            "company_sizes",
-            "eligible_topics"
+            "name"
+          ],
+          "source": "https://www.aws.at/fileadmin/user_upload/Content.Node/media/richtlinien/ab_20240521_KMU.DIGITAL_Umsetzungsfoerderung_4.0_RL.pdf",
+          "quote": "5.2.1. Schiene „KMU.DIGITAL 4.0“\nToolbox 3 „KMU DIGITAL 4.0“ Modul Umsetzung\""
+        },
+        {
+          "fields": [
+            "provider"
           ],
           "source": "https://www.kmudigital.at/",
-          "quote": "Die Digitalisierungsoffensive KMU.DIGITAL ist eine Initiative des Bundesministeriums für Wirtschaft, Energie und Tourismus (BMWET) in Kooperation mit der Wirtschaftskammer Österreich (WKÖ). Es unterstützt kleine und mittlere Unternehmen (KMU) in Österreich dabei, Digitalisierungsprojekte zu konzipieren, umzusetzen und in den Markt überzuführen. Damit wird die Wettbewerbsfähigkeit dieser Unternehmen verbessert und es werden wichtige Wach"
+          "quote": "Die Digitalisierungsoffensive KMU.DIGITAL ist eine Initiative des Bundesministeriums für Wirtschaft, Energie und Tourismus (BMWET) in Kooperation mit der Wirtschaftskammer Österreich (WKÖ)."
+        },
+        {
+          "fields": [
+            "provider"
+          ],
+          "source": "https://www.aws.at/fileadmin/user_upload/Content.Node/media/richtlinien/ab_20240521_KMU.DIGITAL_Umsetzungsfoerderung_4.0_RL.pdf",
+          "quote": "Mit der Abwicklung der Förderungen nach der vorliegenden Richtlinie für die Umsetzungs-\nförderung wird die Austria Wirtschaftsservice Gesellschaft mbH (kurz: aws) betraut."
         },
         {
           "fields": [
             "status",
             "conditions"
           ],
+          "source": "https://www.kmudigital.at/umsetzungsfoerderung/kmudigital-umsetzungsfoerderung.html",
+          "quote": "Hinweis: Das Budget der klassischen KMU.DIGITAL Umsetzungsförderung ist vollständig ausgeschöpft. Eine Antragstellung ist somit nicht mehr möglich."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
           "source": "https://www.kmudigital.at/",
-          "quote": "Hinweis: Das Budget von KMU.DIGITAL 4.0 ist vollständig ausgeschöpft. Eine Antragstellung für Beratungs- und Umsetzungsförderung ist somit nicht mehr möglich. Aufgrund der aktuellen Konsolidierungsmaßnahmen im Bundeshaushalt wird das Förderprogramm KMU.DIGITAL ab 2027 nicht fortgeführt\nWas ist KMU.DIGITAL & GREEN?\nFür "
+          "quote": "Aufgrund der aktuellen Konsolidierungsmaßnahmen im Bundeshaushalt wird das Förderprogramm KMU.DIGITAL ab 2027 nicht fortgeführt"
         },
         {
           "fields": [
             "funding_rate",
             "max_funding",
             "min_project_volume",
-            "max_project_volume",
-            "cost_basis"
+            "max_project_volume"
+          ],
+          "source": "https://www.kmudigital.at/umsetzungsfoerderung/kmudigital-umsetzungsfoerderung.html",
+          "quote": "Der Zuschuss beträgt 30 % der förderbaren Kosten – gedeckelt mit einem Förderbeitrag von max. 6.000 Euro. Das Projektvolumen darf einen Betrag von 2.000 Euro nicht unterschreiten sowie einen Betrag von 30.000 Euro nicht übersteigen."
+        },
+        {
+          "fields": [
+            "regions",
+            "company_sizes",
+            "conditions"
           ],
           "source": "https://www.aws.at/fileadmin/user_upload/Content.Node/media/richtlinien/ab_20240521_KMU.DIGITAL_Umsetzungsfoerderung_4.0_RL.pdf",
-          "quote": "Die Förderung beträgt maximal 30% der förderbaren Kosten gem. Pkt. 5.2. Die Summe der\nförderbaren Kosten werden dabei auf EUR Hundert abgerundet. Der maximale Zuschuss für\ndas Modul Umsetzung beträgt EUR 6.000 je Förderschiene (d.h. max. EUR 6.000 bei „KMU.DI-\nGITAL 4.0“ und max. EUR 6.000 bei „KMU.DIGITAL 4.0 & GREEN“). Gefördert werden können\nProjekte mit förderbaren Kosten von mindestens EUR 2.000 bis maximal EUR 30.000 (exklusive\nUSt) unter der Voraussetzung, dass pro Umsetzungsförderung vorab eine geförderte Beratung\n(Potentialanalyse oder strategische Beratung unter „KMU.DIGITAL\" ab Auss chreibungsrunde\n„KMU.DIGITAL 3.1“, falls nicht anders durch den Programmbeirat festgelegt) in Anspruch ge -\nnommen wurde. Das BMAW behält sich vor, d"
+          "quote": "Förderungswerber sind natürliche oder juristische Personen sowie Perso nengesellschaften,\ndie im eigenen Namen und auf eigene Rechnung\na. ein gewerbliches Unternehmen rechtmäßig selbständig betreiben oder einen verkam-\nmerten oder nicht verkammerten Freien Beruf selbstständig ausüben und somit über\neine behördliche GLN verfügen,\nb. als KMU im Sinne der Empfehlung der EK betreffend die Definition der Kleinstunter -\nnehmen sowie der kleinen und mittleren Unternehmen, in der jeweils geltenden\nFassung, zuletzt ABI. Nr. L 124 vom 20.5.2003, S. 36 ff, gelten (Empfehlungen der\nKommission 2003/3 61/EG; siehe Anhang I) und\nc. über einen Sitz oder eine Betriebsstätte in Österreich verfügen."
+        },
+        {
+          "fields": [
+            "company_sizes"
+          ],
+          "source": "https://www.aws.at/fileadmin/user_upload/Content.Node/media/richtlinien/ab_20240521_KMU.DIGITAL_Umsetzungsfoerderung_4.0_RL.pdf",
+          "quote": "Als Unternehmen gilt jede Einheit - unabhängig von ihrer Rechtsform -, die eine wirtschaftliche\nTätigkeit ausübt. Damit gelten auch Einpersonen-, Familien- und Handwerksbetriebe sowie Ver-\neinigungen oder Personengesellschaften als Unternehmen, wenn sie regelmäßig einer wirt -\nschaftlichen Tätigkeit nachgehen."
+        },
+        {
+          "fields": [
+            "eligible_topics"
+          ],
+          "source": "https://www.aws.at/fileadmin/user_upload/Content.Node/media/richtlinien/ab_20240521_KMU.DIGITAL_Umsetzungsfoerderung_4.0_RL.pdf",
+          "quote": "In diesem Tool wird die Entwicklung, Einführung und Verbesserung von Produkten, Dienstleis-\ntungen, Prozessen und Geschäftsmodellen durch digitale Anwendungen gefördert. Förderbare\nProjekte können bspw. sein (demonstrative Aufzählung): Künstliche Intelligenz, CRM-Systeme,\nERP-Systeme, Investitionen in die Datenintegration über die Wertschöpfungskette, etc."
+        },
+        {
+          "fields": [
+            "application_before_project_start",
+            "conditions"
+          ],
+          "source": "https://www.kmudigital.at/faq-kmudigital-umsetzungsfoerderung.html",
+          "quote": "Es dürfen keine Kosten bzw. Leistungen vor dem Anerkennungsstichtag, das ist das Datum des Einbringens des Antrages, angefallen sein. Das Datum der Lieferung/Leistung, der Zeitraum der Leistungserbringung, das Datum der Rechnung und der (An-)Zahlung müssen nach Einbringung des Förderungsantrages liegen."
         },
         {
           "fields": [
             "conditions"
           ],
           "source": "https://www.kmudigital.at/faq-kmudigital-umsetzungsfoerderung.html",
-          "quote": "Unternehmen, deren Kerngeschäft ausschließlich auf digitalen Geschäftsmodellen basiert (z.B. Software- und App-Anwendung, Vermittlungsplattformen, Fintechs), im Zentrum stehen somit reine digitale Leistungserbringungen des Anbieters gegenüber den Kunden.\nGemeinnützige Vereine - Bei "
+          "quote": "Nein, da ein Förderungsantrag im Rahmen von Umsetzung nur dann eingereicht werden kann, wenn vorab eine geförderte Beratung im Rahmen von KMU.DIGITAL 3.1 oder 4.0 in Anspruch (d.h. ausbezahlt) genommen wurde."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.kmudigital.at/faq-kmudigital-umsetzungsfoerderung.html",
+          "quote": "Folgende Unternehmen und Projekte sind von einer Förderung ausgeschlossen:\nLand- und Forstwirtschaft (=Urproduktion landwirtschaftlicher Erzeugnisse), Fischerei und Aquakultur.\nUnternehmen, deren Kerngeschäft ausschließlich auf digitalen Geschäftsmodellen basiert (z.B. Software- und App-Anwendung, Vermittlungsplattformen, Fintechs), im Zentrum stehen somit reine digitale Leistungserbringungen des Anbieters gegenüber den Kunden.\nGemeinnützige Vereine - Bei der Antragstellung ist vom antragstellenden Verein zu bestätigen, dass in keinem Geschäftsbereich Gemeinnützigkeit vorliegt.\nGebietskörperschaften"
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.kmudigital.at/faq-kmudigital-umsetzungsfoerderung.html",
+          "quote": "Projekte aus dem Modul Umsetzung, deren förderbare Gesamtkosten den Betrag von EUR 30.000 übersteigen bzw. EUR 2.000 (jeweils exklusive USt) unterschreiten"
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.kmudigital.at/faq-kmudigital-umsetzungsfoerderung.html",
+          "quote": "Projekte aus dem Modul Umsetzung, für welche die Finanzierung nicht gesichert ist"
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.aws.at/fileadmin/user_upload/Content.Node/media/richtlinien/ab_20240521_KMU.DIGITAL_Umsetzungsfoerderung_4.0_RL.pdf",
+          "quote": "Die geförderten Investitionen und externen Kosten müssen längstens innerhalb von einem Jahr\nab Antragstellung durchgeführt und bezahlt werden. Verlängerungen des Projektzeitraums\nsind nur in begründeten Einzelfällen und nach schriftlicher Zustimmung durch die aws um ma-\nximal 2 Monate möglich.\nDer Gesamtbetrag der Förderung wird nach Vorlage, Prüfung und Feststellung der sachlichen\nund rechnerischen Richtigkeit folgender Unterlagen, die spätestens zwei Monate nach Projek-\ntabschluss bei der aws vorliegen müssen (Verlängerungen des Abrechnungszeitraums sind nur\nin begründeten Einzelfällen und nach schriftlicher Zustimmung durch die aws um maximal 1\nMonat möglich), ausgezahlt:"
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.aws.at/fileadmin/user_upload/Content.Node/media/richtlinien/ab_20240521_KMU.DIGITAL_Umsetzungsfoerderung_4.0_RL.pdf",
+          "quote": "Es kann maximal ein Umsetzungsprojekt pro Unternehmen (das sind verbundene Unterneh -\nmen ge m. Empfehlung der Europäischen Kommission 2003/361/EG; siehe Anhang I Punkt\n3) und Förderschiene (d.h. max. ein Umsetzungsprojekt aus „KMU.DIGITAL 4.0“ und max.\nein Umsetzungsprojekt aus „KMU.DIGITAL 4.0 & GREEN\") gefördert werden."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.aws.at/fileadmin/user_upload/Content.Node/media/richtlinien/ab_20240521_KMU.DIGITAL_Umsetzungsfoerderung_4.0_RL.pdf",
+          "quote": "Damit ein Unternehmen eine Förderung nach dieser Richtlinie erhalten kann, muss es sowohl der\nKMU-Eigenschaft entsprechen als auch die De-minimis-Grenzen für „ein einziges Unternehmen\" ein-\nhalten."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.aws.at/fileadmin/user_upload/Content.Node/media/richtlinien/ab_20240521_KMU.DIGITAL_Umsetzungsfoerderung_4.0_RL.pdf",
+          "quote": "Das Unternehmen hat sicherzustellen, dass nicht mehr als 100%\nder entstandenen Kosten durch Förderungen finanziert werden."
+        },
+        {
+          "fields": [
+            "cost_basis"
+          ],
+          "source": "https://www.kmudigital.at/faq-kmudigital-umsetzungsfoerderung.html",
+          "quote": "Förderungsfähig sind aktivierungspflichtige Neuinvestitionen (materiell und immateriell) sowie im Zusammenhang stehende Leistungen externer Anbieter:innen (z.B. Programmiertätigkeit, (Cloud-) Softwarelizenzen), die in unmittelbarem Zusammenhang mit dem Investitionsprojekt stehen. Kosten für diese (Cloud-)Softwarelizenzen können mit jenem Anteil gefördert werden, der im Projektzeitraum (max. 12 Monate) liegt."
+        },
+        {
+          "fields": [
+            "cost_basis"
+          ],
+          "source": "https://www.kmudigital.at/faq-kmudigital-umsetzungsfoerderung.html",
+          "quote": "Kosten für IT-Grundausstattung wie die Beschaffung von Notebooks, PCs, Tablets oder Smartphones, Drucker und Standard-Software"
+        },
+        {
+          "fields": [
+            "cost_basis"
+          ],
+          "source": "https://www.kmudigital.at/faq-kmudigital-umsetzungsfoerderung.html",
+          "quote": "aktivierte Eigenleistungen\nKosten, die aus einem Unternehmenskauf/einer Unternehmensübernahme resultieren (z.B. Firmenwert, Übernahme/Ankauf bereits bestehender Investitionen - „Übernahmekosten“)\nlaufende Betriebskosten (z.B. Personalkosten). Hiervon sind Lizenzgebühren ausgenommen, die im Rahmen der Umsetzungsförderung neu angeschaffte und eingesetzte Softwareprodukte betreffen."
+        },
+        {
+          "fields": [
+            "cost_basis"
+          ],
+          "source": "https://www.kmudigital.at/faq-kmudigital-umsetzungsfoerderung.html",
+          "quote": "Nicht aktivierungsfähige Beratungs- und Schulungskosten oder Kosten, die bereits im Modul Beratung gefördert wurden, können im Modul Umsetzung nicht gefördert werden."
+        },
+        {
+          "fields": [
+            "cost_basis"
+          ],
+          "source": "https://www.aws.at/fileadmin/user_upload/Content.Node/media/richtlinien/ab_20240521_KMU.DIGITAL_Umsetzungsfoerderung_4.0_RL.pdf",
+          "quote": "s. Kosten die aus Kleinstbetragsrechnungen unter EUR 150 (exklusive Umsatzsteuer) re -\nsultieren (Ausnahme: monatliche laufende Ausgaben für Leistungen externer Anbieter\nfür die Förderlaufzeit von max. 12 Monaten, siehe Pkt. 5.2)"
+        },
+        {
+          "fields": [
+            "cost_basis"
+          ],
+          "source": "https://www.kmudigital.at/faq-kmudigital-umsetzungsfoerderung.html",
+          "quote": "Die auf die förderbaren Projektkosten entfallende Umsatzsteuer ist keine förderbare Ausgabe. Sofern diese Umsatzsteuer aber nachweislich tatsächlich und endgültig von den Förderungsnehmer:innen zu tragen ist (somit keine Vorsteuerabzugsberechtigung besteht), kann sie als förderbarer Kostenbestandteil berücksichtigt werden."
+        },
+        {
+          "fields": [
+            "cost_basis"
+          ],
+          "source": "https://www.aws.at/fileadmin/user_upload/Content.Node/media/richtlinien/ab_20240521_KMU.DIGITAL_Umsetzungsfoerderung_4.0_RL.pdf",
+          "quote": "Die Summe der\nförderbaren Kosten werden dabei auf EUR Hundert abgerundet."
         }
       ],
-      "verified_at": "2026-09-29T11:32:58.300Z",
-      "last_changed": "2026-09-29T11:32:58.300Z"
+      "verified_at": "2026-09-29T12:11:45.895Z",
+      "last_changed": "2026-09-29T12:11:45.895Z"
     },
     {
       "id": "ffg-oekoscheck-2026",
@@ -472,21 +707,24 @@
         "data"
       ],
       "conditions": [
-        "Ökologischer Innovationsgehalt und messbarer Mehrwert erforderlich; keine gewöhnliche Standardlösung.",
-        "Externe Innovations- oder Nachhaltigkeitsexpertise darf höchstens 30 % der Gesamtkosten ausmachen.",
-        "Nur ein Öko-Scheck je Organisation. Einzelunternehmen benötigen Firmenbuch- oder UID-Nummer.",
-        "Frühester Projektstart am Tag der Einreichung. Bei Überzeichnung entscheidet ein Ziehungsverfahren über die weitere Prüfung."
+        "Ökologisch innovative Lösung mit messbarem Mehrwert erforderlich; verbreitete Standardlösungen und bloße Optimierung von Datenbankabfragen sind ausgeschlossen.",
+        "Betriebsstätte oder Niederlassung in Österreich erforderlich. Keine GesbR oder Unternehmen in Gründung; Einzelunternehmen benötigen Firmenbuch- oder UID-Nummer. Verbundene Unternehmen werden gemeinsam betrachtet.",
+        "Nur ein Öko-Scheck je Organisation, auch über frühere Ausschreibungen hinweg. De-minimis-Voraussetzungen müssen erfüllt sein; kein anhängiges Insolvenzverfahren.",
+        "Externe Innovations- oder Nachhaltigkeitsberatung höchstens 30 % der Gesamtkosten; Drittleistende und ihr erforderlicher Beitrag sind im Antrag zu nennen. Investitionen einschließlich Hard- und Software, Sachkosten und externes Projektmanagement sind ausgeschlossen.",
+        "Projektstart frühestens am Tag der Einreichung, spätestens am 31.03.2027; vor Förderentscheidung auf eigenes Risiko. Laufzeit höchstens ein Jahr ohne Verlängerung; Zeitaufzeichnungen und Endbericht spätestens zwölf Monate nach Projektstart erforderlich.",
+        "Bei Überzeichnung bestimmt ein Ziehungsverfahren mit Warteliste die weitere Prüfung. Auszahlung nach positiver Endberichtsprüfung; Kostenkürzungen sind möglich."
       ],
-      "cost_basis": "Personal- und Drittkosten, höchstens 15.000 Euro anerkennbare Gesamtkosten. Externe Leistungen höchstens 30 % der Gesamtkosten.",
-      "summary": "Neue Lösungen für ressourcenschonende Prozesse erproben und deren Wirkung untersuchen.",
+      "cost_basis": "Projektbezogene, nach Projektstart entstandene Personal- und Drittkosten; höchstens 15.000 Euro anerkennbare Gesamtkosten. Personal pauschal 60 Euro je Stunde einschließlich Gemeinkosten. Externe Beratung höchstens 30 % der Gesamtkosten; keine Investitionen oder Softwareanschaffungen.",
+      "summary": "Innovative Lösungen für ressourcenschonende Prozesse entwickeln, erproben und anhand ökologischer Kennzahlen bewerten.",
       "calculation_allowed": false,
       "relevance": "conditional",
-      "relevance_reason": "Für Umwelt- und Ressourcendaten als Teil eines innovativen Nachhaltigkeitsprojekts; keine allgemeine Förderung einer Softwarebeauftragung.",
+      "relevance_reason": "Für Umwelt- und Ressourcendaten als Teil eines innovativen Nachhaltigkeitsprojekts. NDS-Leistungen kommen nur als erforderliche externe Expertise innerhalb des 30-%-Limits infrage; Softwareanschaffungen und gewöhnliche Standardlösungen sind ausgeschlossen.",
       "confidence": "high",
       "uncertainty": [],
       "sources": [
         "https://www.ffg.at/ausschreibung/oekoscheck2026",
-        "https://fdoc.ffg.at/s/vdb/public/node/content/uXMP56EFRrqrtGLSYqjLrQ/1.0?a=true"
+        "https://fdoc.ffg.at/s/vdb/public/node/content/uXMP56EFRrqrtGLSYqjLrQ/1.0?a=true",
+        "https://www.ffg.at/kostenanerkennung-ffg-projekten-klf-32"
       ],
       "evidence": [
         {
@@ -498,17 +736,10 @@
         },
         {
           "fields": [
-            "company_sizes"
+            "provider"
           ],
-          "source": "https://www.ffg.at/ausschreibung/oekoscheck2026",
-          "quote": "Kleine und mittlere Unternehmen (KMU) jeder Rechtsform (z. B. GmbH, KG OG etc. jedoch nich"
-        },
-        {
-          "fields": [
-            "regions"
-          ],
-          "source": "https://www.ffg.at/ausschreibung/oekoscheck2026",
-          "quote": "Geltungsbereich\nNational\n"
+          "source": "https://www.ffg.at/kostenanerkennung-ffg-projekten-klf-32",
+          "quote": "Die Österreichische Forschungsförderungsgesellschaft (FFG) ist die nationale Förderinstitution für die unternehmensnahe Forschung und Entwicklung in Österreich."
         },
         {
           "fields": [
@@ -517,7 +748,7 @@
             "valid_until"
           ],
           "source": "https://www.ffg.at/ausschreibung/oekoscheck2026",
-          "quote": "Geöffnet\nEinreichzeitraum\n01.09.2026 - 05.10.2026, 12:00 Uhr\nMax. Fö"
+          "quote": "Geöffnet\nEinreichzeitraum\n01.09.2026 - 05.10.2026, 12:00 Uhr"
         },
         {
           "fields": [
@@ -526,54 +757,136 @@
             "cost_basis"
           ],
           "source": "https://www.ffg.at/ausschreibung/oekoscheck2026",
-          "quote": "Die Förderung erfolgt in Form von nicht rückzahlbaren Zuschüssen und beträgt pro Projekt max. 12.000 €. Die Förderquote beträgt 80 % der förderbaren Gesamtkosten (max. 15.000 €).\nEs werden Personalkosten und Drittkoste"
+          "quote": "Die Förderung erfolgt in Form von nicht rückzahlbaren Zuschüssen und beträgt pro Projekt max. 12.000 €. Die Förderquote beträgt 80 % der förderbaren Gesamtkosten (max. 15.000 €)."
+        },
+        {
+          "fields": [
+            "regions",
+            "company_sizes",
+            "conditions"
+          ],
+          "source": "https://fdoc.ffg.at/s/vdb/public/node/content/uXMP56EFRrqrtGLSYqjLrQ/1.0?a=true",
+          "quote": "Förderbar sind:\n− Kleine und mittlere Unternehmen (KMU) jeder Rechtsform (z. B. AG, GmbH, KG, OG\netc.), jedoch nicht Gesellschaften bürgerlichen Rechts (GesbR)\n− Einzelunternehmen mit Firmenbuchnummer oder UID -Nummer (bei Antragstellung\nanzugeben)\n− Gemeinnützige Organisationen\n− Nicht profitorientierte Organisationen (NPO)\n− Non-Governmental Organisation (NGO)\n− Vereine\nmit Betriebsstätte oder Niederlassung in Österreich."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://fdoc.ffg.at/s/vdb/public/node/content/uXMP56EFRrqrtGLSYqjLrQ/1.0?a=true",
+          "quote": "− Organisationen, die bereits mit einem Öko -Scheck gefördert wurden\n− Großunternehmen\nWichtiger Hinweis : Verbundene Unternehmen ( z. B. Mutter- und\nTochterunternehmen) werden als ein Unternehmen gewertet und behandelt .\n− Unternehmen in Gründung\n− Unternehmen, die laut De-minimis Verordnung ausgeschlossen sind (z. B.\nUnternehmen in der Primärerzeugung landwirtschaftlicher Erzeugnisse)"
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.ffg.at/ausschreibung/oekoscheck2026",
+          "quote": "Es wird nur ein Öko-Scheck je Organisation gefördert."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://fdoc.ffg.at/s/vdb/public/node/content/uXMP56EFRrqrtGLSYqjLrQ/1.0?a=true",
+          "quote": "− Die De-minimis Grenze wird eingehalten.\n− Gegen das Unternehmen ist kein Insolvenzverfahren anhängig .\n− Die Organisation hat bisher keinen genehmigten Öko -Scheck erhalten."
+        },
+        {
+          "fields": [
+            "eligible_topics",
+            "conditions"
+          ],
+          "source": "https://fdoc.ffg.at/s/vdb/public/node/content/uXMP56EFRrqrtGLSYqjLrQ/1.0?a=true",
+          "quote": "− einen messbaren ökologischen Mehrwert aufweisen, der durch Kennzahlen belegt\nwerden kann, wie zum Beispiel CO₂-Reduktion, verminderte Emissionen je\nproduzierter Einheit, Materialeinsparung je Einheit, Anteil Lieferant:innen mit\nAudit, Verlängerung der Produktlebensdauer, Menge vermiedener Materialien ,\nAnteil an Rezyklaten oder Sekundärrohstoffen im Produkt oder ähnliche\nIndikatoren ."
         },
         {
           "fields": [
             "eligible_topics"
           ],
-          "source": "https://www.ffg.at/ausschreibung/oekoscheck2026",
-          "quote": "Gefördert werden Vorhaben, die durch klima- und umweltfreundliche Innovationen zu einer nachhaltigen Wirtschaftsweise beitragen. Dazu zählen beispielsweise die Gestaltung umweltfreundlicher Produkte und Dienstleistungen, ressourceneffiziente Prozesse und klimafreundliche Geschäftsmodelle mit messbarem ökologischem Mehrwert.\nFörderbar sind:\nProblem- und Systemanalysen sowie Recherchen\nKonzeption und Entwicklung passender Lösungen\nPilotversuche und"
-        },
-        {
-          "fields": [
-            "conditions",
-            "cost_basis"
-          ],
-          "source": "https://www.ffg.at/ausschreibung/oekoscheck2026",
-          "quote": "Ist im Projekt zusätzliches Know-how erforderlich, können neben Personalkosten auch Kosten für externe Innovations- bzw. Nachhaltigkeitsexpertise gefördert werden (max. 30 % der Gesamtkosten).\nHinweis zu Drittleistende und Verantwortlichkeiten\nDrittleister:inn"
+          "source": "https://fdoc.ffg.at/s/vdb/public/node/content/uXMP56EFRrqrtGLSYqjLrQ/1.0?a=true",
+          "quote": "− CO2-Reduktion fördern, die Versorgung mit erneuerbare n Energien sichern und die\nAnpassung an den Klimawandel stärken ."
         },
         {
           "fields": [
             "conditions"
           ],
           "source": "https://www.ffg.at/ausschreibung/oekoscheck2026",
-          "quote": "Es wird nur ein Öko-Scheck je Organisation gefördert.\nWer wird geförde"
+          "quote": "Nicht förderbar sind:\nProjekte mit allgemeinen Projektbeschreibungen, die keinen oder nur wenig Bezug zum einreichenden Unternehmen erkennen lassen\nProjekte, deren angestrebte Lösungen bereits weit verbreitet und allgemein verfügbar sind\nProjekte mit geringem ökologischen Innovationsgehalt"
         },
         {
           "fields": [
             "conditions"
-          ],
-          "source": "https://www.ffg.at/ausschreibung/oekoscheck2026",
-          "quote": "Einzelunternehmen sind nur mit Firmenbuchnummer bzw. UID-Nummer förderbar. Diese ist bereits bei Antragstellung anzugeben.\nGemeinnützige Organisatione"
-        },
-        {
-          "fields": [
-            "conditions"
-          ],
-          "source": "https://www.ffg.at/ausschreibung/oekoscheck2026",
-          "quote": "Werden mehr Förderungsansuchen eingereicht als Budgetmittel zur Verfügung stehen, erfolgt die Auswahl der Projekte mittels Ziehungsverfahren per Zufallsprinzip. Dabei werden so viele Anträge gezogen, wie mit den zur Verfügung stehenden Budgetmittel gefördert werden können, sowie zusätzlich eine Warteliste ang"
-        },
-        {
-          "fields": [
-            "application_before_project_start"
           ],
           "source": "https://fdoc.ffg.at/s/vdb/public/node/content/uXMP56EFRrqrtGLSYqjLrQ/1.0?a=true",
-          "quote": "Der frühestmögliche Projektstart ist der Tag der Einreichung des Förderungsansuchens\n(im eCall anzugeben) . Der späteste Zeitpunkt für den Projektstart ist der 31.03.2027.\nDer Förd"
+          "quote": "− Einsatz marktüblicher Routing-Software\n− Anleitungen in digitaler Form\n− Optimierung von Datenbank abfragen"
+        },
+        {
+          "fields": [
+            "cost_basis"
+          ],
+          "source": "https://fdoc.ffg.at/s/vdb/public/node/content/uXMP56EFRrqrtGLSYqjLrQ/1.0?a=true",
+          "quote": "Förderbare Kosten sind alle dem Projekt zurechenbaren Kosten, die direkt, tatsächlich\nund zusätzlich (zum herkömmlichen Betriebsaufwand) für die Dauer der geförderten\nTätigkeit entstanden sind. Es können nur nachweisbare Kosten , die nach Projektstart\nangefallen sind , anerkannt werden."
+        },
+        {
+          "fields": [
+            "cost_basis",
+            "conditions"
+          ],
+          "source": "https://fdoc.ffg.at/s/vdb/public/node/content/uXMP56EFRrqrtGLSYqjLrQ/1.0?a=true",
+          "quote": "Die Drittkosten sind auf\nmaximal 30 % der Gesamtkosten begrenzt. Personalkosten werden mit einem\nPauschalstundensatz von 60 EUR gerechnet (50 EUR plus 20 % pauschale r\nGemeinkostenzuschlag ).\nDrittkosten sind Kosten für Beratungsleistungen durch externe Personen mit\nInnovations - oder Nachhaltigkeitskompetenz sowie technische m oder\nwissenschaftliche m Know-how. Diese Leistungen sind sinnvoll, wenn das erforderliche\nWissen im Unternehmen fehlt und für die Erreichung der Projektziele benötigt wird. Im\nAntrag sind drittleistende Organisationen anzugeben und darzulegen, wie die se zur\nErreichung der Projektziele beitragen."
+        },
+        {
+          "fields": [
+            "cost_basis",
+            "conditions"
+          ],
+          "source": "https://fdoc.ffg.at/s/vdb/public/node/content/uXMP56EFRrqrtGLSYqjLrQ/1.0?a=true",
+          "quote": "Was wird nicht gefördert?\n− Investitionen und Anschaffungen (z. B. Fahrzeuge, Anlagen, Hard - und Software )\n− Sach- und Materialkosten (z. B. Zeitschriften, Materialien für Prototypen,\nMitgliedsbeiträge, Energieausweis e, Zertifizierung skosten,\nKompensationszahlungen )"
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://fdoc.ffg.at/s/vdb/public/node/content/uXMP56EFRrqrtGLSYqjLrQ/1.0?a=true",
+          "quote": "− Externe Projektmanagementkosten"
+        },
+        {
+          "fields": [
+            "application_before_project_start",
+            "conditions"
+          ],
+          "source": "https://fdoc.ffg.at/s/vdb/public/node/content/uXMP56EFRrqrtGLSYqjLrQ/1.0?a=true",
+          "quote": "Der frühestmögliche Projektstart ist der Tag der Einreichung des Förderungsansuchens\n(im eCall anzugeben) . Der späteste Zeitpunkt für den Projektstart ist der 31.03.2027.\nDer Förderungszeitraum beträgt maximal ein Jahr und kann nicht verlängert werden.\nEin Projekts tart vor einer Förderungsentscheidung erfolgt auf eigenes Risiko."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://fdoc.ffg.at/s/vdb/public/node/content/uXMP56EFRrqrtGLSYqjLrQ/1.0?a=true",
+          "quote": "Der Endbericht kann direkt nach Projektende im eCall eingereicht werden, ist jedoch\nspätestens zwölf Monate nach Projektstart fällig."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://fdoc.ffg.at/s/vdb/public/node/content/uXMP56EFRrqrtGLSYqjLrQ/1.0?a=true",
+          "quote": "Beachten Sie : Alle im Projekt tätige Personen müssen projektbezogene\nZeitaufzeichnungen mit aussagekräftiger Tätigkeitsbeschreibung führen."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.ffg.at/ausschreibung/oekoscheck2026",
+          "quote": "Werden mehr Förderungsansuchen eingereicht als Budgetmittel zur Verfügung stehen, erfolgt die Auswahl der Projekte mittels Ziehungsverfahren per Zufallsprinzip. Dabei werden so viele Anträge gezogen, wie mit den zur Verfügung stehenden Budgetmittel gefördert werden können, sowie zusätzlich eine Warteliste angelegt."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://fdoc.ffg.at/s/vdb/public/node/content/uXMP56EFRrqrtGLSYqjLrQ/1.0?a=true",
+          "quote": "War die Endberichtsprüfung positiv, wird die widmungsgemäße Verwendung der\nFörderungsmittel bestätigt (Kosten - und Förderungsanerkennungsschreiben) und die\nÖko-Scheck 2026 Seite 16/17\nFörderung ausbezahlt. Eine Kürzung der Förderungsmittel aus inhaltlichen sowie\nformalen und rechtlichen Gründen ist möglich."
         }
       ],
-      "verified_at": "2026-09-29T11:32:58.300Z",
-      "last_changed": "2026-09-29T11:32:58.300Z"
+      "verified_at": "2026-09-29T12:11:45.895Z",
+      "last_changed": "2026-09-29T12:11:45.895Z"
     },
     {
       "id": "energiemanagement-betriebe-2026-kmu",
@@ -600,70 +913,174 @@
         "energy"
       ],
       "conditions": [
-        "Hier dargestellt ist die KMU-Förderschiene. Für Großunternehmen gelten andere Quoten.",
-        "Netzanschluss auf Netzebene 6 oder 7 und technischer Mindestfunktionsumfang erforderlich.",
-        "Antrag vor der ersten verbindlichen Bestellung; Planungsleistungen sind eine Ausnahme.",
-        "Fünf Jahre Betrieb nach den Programmvorgaben. Reines Verbrauchsreporting genügt nicht."
+        "Dargestellt ist die KMU-Förderung: bis zu 30 % der anerkannten Nettokosten, höchstens 20.000 Euro je Standort. Für ausgewählte Begleitforschungsprojekte sind zusätzlich bis zu 1.000 Euro nach einem Betriebsjahr und Datenübermittlung möglich. Ein Antrag je Standort, höchstens fünf je antragstellender Person; Bewilligung nach vollständigem Eingang und verfügbarem Budget.",
+        "Netzebene 6 oder 7 erforderlich. Erzeugungsanlagen, elektrische Speicher und einspeisefähige Ladeeinrichtungen müssen zusammen unter 250 kW bleiben. Anlagen aus mindestens zwei zugelassenen Kategorien einbinden: erneuerbare Stromerzeugung, elektrische Speicher, Ladestellen über 3,7 kW, Wärmepumpen oder weitere elektrische Maschinen mit zusammen mehr als 25 % der maximalen Bezugslast. Trägerorganisationen von Energiegemeinschaften sind ausgeschlossen.",
+        "Standortanalyse erforderlich. Das System muss lokal und ohne Internet aktiv steuern, variable oder dynamische Preissignale verarbeiten, den Netzbezug und gegebenenfalls die Einspeisung messen sowie Leistungsvorgaben verarbeiten. Ausführung und Abnahme durch einen befugten Fachbetrieb; reine Cloud-Lösungen, Verbrauchsreporting oder ausschließliche Eigenverbrauchsoptimierung reichen nicht.",
+        "Stellen Sie den Antrag vor der ersten rechtsverbindlichen Bestellung oder sonstigen unumkehrbaren Verpflichtung; nur Planungsleistungen dürfen vorher erfolgen. Umsetzung grundsätzlich binnen sechs Monaten nach Genehmigung, Endabrechnung binnen weiterer drei Monate. Auszahlung nach geprüfter Endabrechnung.",
+        "Für fünf Jahre ist eine Katalogoption zur systemdienlichen Regelung verpflichtend, etwa ein dynamischer Liefer- oder Einspeisevertrag. Die geplante Option ist im Antrag anzugeben, die tatsächlich gewählte bei der Endabrechnung; spätere Wechsel sind zu melden.",
+        "Keine Förderung laufender Softwareabos, gebrauchter Komponenten, gesetzlich vorgeschriebener Maßnahmen oder der eigentlichen Erzeugungs-, Verbrauchs- und Speicheranlagen. Bei integrierten Systemen zählen nur ausdrücklich ausgewiesene, noch nicht geförderte EMS-Mehrkosten. Keine weitere öffentliche Förderung derselben Kosten; bereits regional geförderte Beratung ist ausgeschlossen. Einzelbelege unter 100 Euro netto und bar bezahlte Leistungen über 5.000 Euro netto sind nicht anerkennbar."
       ],
-      "cost_basis": "Anerkannte umweltrelevante Nettokosten des Energiemanagementsystems, einschließlich zugehöriger Planung, Installation und Konfiguration.",
-      "summary": "Energieanlagen über ein automatisiertes Energiemanagementsystem steuern.",
-      "calculation_allowed": true,
+      "cost_basis": "Anerkannte umweltrelevante Nettokosten für Standortanalyse und Planung, einmalige Softwareanschaffung und erforderliche Hardware, Mess-, Kommunikations- und Steuerungstechnik sowie Installation, Konfiguration und Inbetriebnahme durch einen Fachbetrieb. Laufende Softwarekosten sind ausgeschlossen.",
+      "summary": "Automatisierte Energiemanagementsysteme zur flexiblen Steuerung von Energieanlagen einführen.",
+      "calculation_allowed": false,
       "relevance": "conditional",
-      "relevance_reason": "Für Datenanbindung und automatische Steuerung von Energieanlagen, gegebenenfalls gemeinsam mit einem Fachbetrieb.",
+      "relevance_reason": "Für NDS-Datenanbindung und Steuerungssoftware im Rahmen eines vollständigen Energiemanagementsystems mit befugtem Fachbetrieb; reine Dashboards oder Cloud-Auswertungen genügen nicht.",
       "confidence": "high",
       "uncertainty": [],
       "sources": [
         "https://www.klimafonds.gv.at/foerderung/energiemanagement-betriebe-2026/",
         "https://www.klimafonds.gv.at/wp-content/uploads/2026/06/Leitfaden-Energiemanagement-Betriebe.pdf",
-        "https://www.umweltfoerderung.at/betriebe/energiemanagement-fuer-betriebe"
+        "https://www.umweltfoerderung.at/betriebe/energiemanagement-fuer-betriebe",
+        "https://www.umweltfoerderung.at/fileadmin/user_upload/umweltfoerderung/betriebe/Energiemanagement/KLIEN_Leitfaden_EMS.pdf"
       ],
       "evidence": [
         {
           "fields": [
-            "name"
+            "name",
+            "status",
+            "valid_from",
+            "valid_until"
           ],
           "source": "https://www.klimafonds.gv.at/foerderung/energiemanagement-betriebe-2026/",
-          "quote": "Energiemanagement – Flexibilisierung"
+          "quote": "Energiemanagement – Flexibilisierung im Verteilnetz für Betriebe, Gemeinden und Vereine\nEinreichzeitraum: 23.06.2026 10:00 Uhr bis 15.04.2027 12:00 Uhr\nStatus: Laufend"
         },
         {
           "fields": [
-            "valid_from",
-            "valid_until",
-            "status"
+            "provider"
           ],
-          "source": "https://www.klimafonds.gv.at/foerderung/energiemanagement-betriebe-2026/",
-          "quote": "Einreichzeitraum: 23.06.2026 10:00 Uhr bis 15.04.2027 12:00 Uhr\nStatus: Laufend\nZielgruppe: Unternehmen\nB"
+          "source": "https://www.klimafonds.gv.at/wp-content/uploads/2026/06/Leitfaden-Energiemanagement-Betriebe.pdf",
+          "quote": "Der Förderungsvertrag wird zwischen dem\nKlima- und Energiefonds als Förderungsgeber, vertreten durch die Kommunalkredit Public Consulting\nGmbH, und der förderungsnehmenden Person abgeschlossen."
+        },
+        {
+          "fields": [
+            "regions"
+          ],
+          "source": "https://www.klimafonds.gv.at/wp-content/uploads/2026/06/Leitfaden-Energiemanagement-Betriebe.pdf",
+          "quote": "durch eine breite Ausrollung von\nEnergiemanagementsystemen zu niedrigen Energiepreisen und einer zukunftsorientierten, effizienten\nNutzung der Netzinfrastruktur und des Angebots erneuerbarer Energien in Österreich beizutragen."
         },
         {
           "fields": [
             "funding_rate",
-            "company_sizes"
-          ],
-          "source": "https://www.klimafonds.gv.at/wp-content/uploads/2026/06/Leitfaden-Energiemanagement-Betriebe.pdf",
-          "quote": "Kleine und Mittlere Unternehmen, Gemeinden* 30 %"
-        },
-        {
-          "fields": [
-            "max_funding"
-          ],
-          "source": "https://www.klimafonds.gv.at/wp-content/uploads/2026/06/Leitfaden-Energiemanagement-Betriebe.pdf",
-          "quote": "trägt 20.000 Euro."
-        },
-        {
-          "fields": [
-            "eligible_topics",
-            "cost_basis"
-          ],
-          "source": "https://www.umweltfoerderung.at/betriebe/energiemanagement-fuer-betriebe",
-          "quote": "Gefördert wird die Planung, Anschaffung, Installation und Konfiguration von kommunikationsfähigen, automatisierten Energiemanagementsystemen, die zur Steuerung von Erzeugern, Verbrauchern und/oder Speichereinheiten und weiteren elektrisch betriebenen Maschinen oder Anlagen zum Einsatz kommen, um Potentiale zu Energie-, Lastmanagement und Kostenreduktionen zu erkennen "
-        },
-        {
-          "fields": [
-            "regions",
+            "max_funding",
+            "company_sizes",
+            "cost_basis",
             "conditions"
           ],
-          "source": "https://www.umweltfoerderung.at/betriebe/energiemanagement-fuer-betriebe",
-          "quote": "Die Zielgruppe der Ausschreibung sind Betriebe, sonstige unternehmerisch tätige Organisationen sowie Vereine, konfessionelle Einrichtungen und Körperschaften öffentlichen Rechts mit Verteilernetzanschluss im Niederspannungsbereich (Netzebene 6 und 7), die beabsichtigen ein automatisiertes, kommunikationsfähig"
+          "source": "https://www.klimafonds.gv.at/wp-content/uploads/2026/06/Leitfaden-Energiemanagement-Betriebe.pdf",
+          "quote": "Die maximale Förderung pro förderungsnehmender Person und eingereichtem (Betriebs-)Standort be-\nträgt 20.000 Euro.\nDer maximale Fördersatz ist abhängig von der Unternehmensgröße und beträgt (in Prozent der anerkenn-\nbaren Nettokosten):\nZielgruppe Maximaler Fördersatz\nKleine und Mittlere Unternehmen, Gemeinden* 30 %\nGroßunternehmen* 20 %"
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.klimafonds.gv.at/wp-content/uploads/2026/06/Leitfaden-Energiemanagement-Betriebe.pdf",
+          "quote": "Projekte, die für die Begleitforschung (siehe 3.6 Begleitforschung ausgewählter Projekte) ausgewählt\nwerden, erhalten einen Bonus in Höhe von 1.000 Euro (beziehungsweise maximal bis zum Ausmaß der\nbeihilfenrechtlichen Obergrenze). Die Auszahlung des Bonus erfolgt nach Ablauf eines vollen Betriebsjah-\nres und erfolgter Datenübermittlung."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.klimafonds.gv.at/wp-content/uploads/2026/06/Leitfaden-Energiemanagement-Betriebe.pdf",
+          "quote": "Pro Standort ist maximal ein Förderungsantrag zulässig. Die Anzahl an Förderungsanträgen pro antrag-\nstellender Person (etwa ein Betrieb mit mehreren Standorten) ist auf maximal fünf beschränkt."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.klimafonds.gv.at/wp-content/uploads/2026/06/Leitfaden-Energiemanagement-Betriebe.pdf",
+          "quote": "Die Reihung der Beurteilung der Förderungsanträge erfolgt nach dem Eingangsdatum der vollständigen\nAntragsunterlagen.\nBei den eingereichten Projekten wird von der KPC eine formale und inhaltliche Beurteilung der Projekte\ndurchgeführt.\nNach positiver Beurteilung durch die Abwicklungsstelle werden die Projekte vom Präsidium des Klima-\nund Energiefonds bei Vorhandensein ausreichender Budgetmittel genehmigt."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.klimafonds.gv.at/wp-content/uploads/2026/06/Leitfaden-Energiemanagement-Betriebe.pdf",
+          "quote": "Antragstellungsberechtigt sind Betriebe, sonstige unternehmerisch tätige Organisationen sowie Vereine,\nkonfessionelle Einrichtungen und Körperschaften öffentlichen Rechts mit Verteilernetzanschluss im\nNiederspannungsbereich (Netzebene 6 und 7) gemäß TOR Verteilernetzanschluss für die Niederspannung\n– Version 1.3.1."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.klimafonds.gv.at/wp-content/uploads/2026/06/Leitfaden-Energiemanagement-Betriebe.pdf",
+          "quote": "Trägerorganisationen von Energiegemeinschaften (gemeinschaftliche Erzeugungsanlagen\n(ElWOG 2010 § 16a), Bürgerenergiegemeinschaften (ElWOG 2010 § 16b) und Erneuerbare-Energie-\nGemein schaften (ElWOG 2010 § 16c) bzw. für die Gemeinsame Energienutzung gemäß ElWG (die\nBestimmungen treten mit 01.10.2026 in Kraft) sind nicht Zielgruppe dieser Ausschreibung."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.klimafonds.gv.at/wp-content/uploads/2026/06/Leitfaden-Energiemanagement-Betriebe.pdf",
+          "quote": "Betreibt eine antragstellende Person am Standort eine Erzeugungsanlage oder einen elektrischen\nEnergie speicher bzw. eine einspeisefähige Ladeeinrichtung, muss die Maximalkapazität unter\n250 kW liegen. Betreibt eine antragstellende Person am Standort eine Kombination mehrerer Strom-\nerzeugungseinheiten, elektrischer Energiespeicher oder einspeisefähiger Ladeeinrichtungen,\nmuss die Maximalkapazität der Kombination insgesamt ebenfalls unter 250 kW liegen"
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.klimafonds.gv.at/wp-content/uploads/2026/06/Leitfaden-Energiemanagement-Betriebe.pdf",
+          "quote": "beabsichtigen ein automatisiertes, kommunikationsfähiges Energiemanagementsystem zur Steuerung\nvon Erzeugern, Verbrauchern oder Speichereinheiten aus zumindest zwei der folgenden Kategorien zu\ninstallieren:"
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.klimafonds.gv.at/wp-content/uploads/2026/06/Leitfaden-Energiemanagement-Betriebe.pdf",
+          "quote": "Erneuerbare-Energie-Erzeugungsanlage(n) zur Produktion von Strom"
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.klimafonds.gv.at/wp-content/uploads/2026/06/Leitfaden-Energiemanagement-Betriebe.pdf",
+          "quote": "Elektrische Energiespeicher"
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.klimafonds.gv.at/wp-content/uploads/2026/06/Leitfaden-Energiemanagement-Betriebe.pdf",
+          "quote": "Ladestelle(n) > 3,7 kW"
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.klimafonds.gv.at/wp-content/uploads/2026/06/Leitfaden-Energiemanagement-Betriebe.pdf",
+          "quote": "Wärmepumpe(n) zur elektrischen Wärme- und/oder Kälteversorgung von Gebäuden und betrieblichen\nProzessen"
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.klimafonds.gv.at/wp-content/uploads/2026/06/Leitfaden-Energiemanagement-Betriebe.pdf",
+          "quote": "Weitere elektrisch betriebene Maschinen oder Anlagen, die einzeln oder gemeinsam im Vollbetrieb\n25 % der maximal verfügbaren Bezugslast überschreiten und durch die Einführung des Energiema-\nnagementsystems automatisiert gesteuert werden sollen."
+        },
+        {
+          "fields": [
+            "conditions",
+            "cost_basis"
+          ],
+          "source": "https://www.klimafonds.gv.at/wp-content/uploads/2026/06/Leitfaden-Energiemanagement-Betriebe.pdf",
+          "quote": "Hierzu ist eine Analyse des Standorts erforderlich und in weiterer Folge die Einführung eines Energiema-\nnagementsystems, das einen definierten Mindestfunktionsumfang (siehe 3.1.2 Mindestfunktionsumfang\nförderungsfähiger Systeme) erfüllt. Außerdem verpflichtet sich die förderungsnehmende Personen für die\nLaufzeit von fünf Jahren zur Wahl einer Option zur Erreichung positiver systemischer Effekte (siehe 3.1.4\nVerpflichtung zur Erreichung positiver systemischer Effekte).\nDie Kosten der Standortanalyse, der Planung des Energiemanagementsystems, als auch die Anschaffung\nerforderlicher Hardwarekomponenten sowie einer Software sind grundsätzlich förderungsfähig."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.klimafonds.gv.at/wp-content/uploads/2026/06/Leitfaden-Energiemanagement-Betriebe.pdf",
+          "quote": "Die Verarbeitung und Umsetzung von Steuerungsvorgaben innerhalb der Kundenanlage muss lokal\nerfolgen und darf nicht von einer aktiven Internetverbindung abhängig sein."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.klimafonds.gv.at/wp-content/uploads/2026/06/Leitfaden-Energiemanagement-Betriebe.pdf",
+          "quote": "Die Förderung von Energiemanagementsystemen, die ausschließlich der Eigenverbrauchsoptimierung\nvon Erzeugungsüberschüssen am Standort dienen, ist im Rahmen dieser Ausschreibung nicht möglich.\nDie auszuführenden Arbeiten müssen von einer für diese Arbeiten befugten Fachfirma fach- und normge-\nrecht ausgeführt werden."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.klimafonds.gv.at/wp-content/uploads/2026/06/Leitfaden-Energiemanagement-Betriebe.pdf",
+          "quote": "1. Aktive Steuerung von Erzeugern, Verbrauchern oder Speichereinheiten (siehe 2.3 Zielgruppe)\n2. Verarbeitung von zeitvariablen und/oder dynamischen Preissignalen (Strompreise und/oder\nNetztarife)\n3. Messung von Bezug (und Einspeisung) am Netzanschluss\n4. Lastmanagement: Fähigkeit zur Verarbeitung von Leistungsvorgaben (Begrenzung der Bezugs- und ggf.\nEinspeiseleistung)\nDie Erfüllung der Mindestfunktionen ist durch den installierenden Fachbetrieb im Abnahmeprotokoll,\ndas Teil der Endabrechnungsunterlagen (siehe 5.3 Berichtspflichten und Auszahlung der Förderung) ist, zu\nbestätigen."
         },
         {
           "fields": [
@@ -671,18 +1088,139 @@
             "conditions"
           ],
           "source": "https://www.klimafonds.gv.at/wp-content/uploads/2026/06/Leitfaden-Energiemanagement-Betriebe.pdf",
-          "quote": "Hinweis: Der Antrag muss vor der ersten rechtsverbindlichen Bestellung von Leistungen oder vor einer\nanderen Verpflichtung, die das Vorhaben unumkehrbar macht, bei der Abwicklungsstelle KPC einlangen,\nwobei der früheste dieser Zeitpunkte maßgebend ist. Nur Planungsleistungen können vor diesem Zeit-\npunkt anerkannt werden.\nDie zur Antragstellung erf"
+          "quote": "Hinweis: Der Antrag muss vor der ersten rechtsverbindlichen Bestellung von Leistungen oder vor einer\nanderen Verpflichtung, die das Vorhaben unumkehrbar macht, bei der Abwicklungsstelle KPC einlangen,\nwobei der früheste dieser Zeitpunkte maßgebend ist. Nur Planungsleistungen können vor diesem Zeit-\npunkt anerkannt werden."
         },
         {
           "fields": [
             "conditions"
           ],
-          "source": "https://www.klimafonds.gv.at/foerderung/energiemanagement-betriebe-2026/",
-          "quote": "Zur Erreichung positiver Effekte auf das Energiesystem verpflichten sich die Fördernehmer für die Laufzeit von fünf Jahren zum Betrieb ihres Systems nach bestimmten Bedingungen. Dazu ist eine Option aus einem vorgegebenen „Katalog“ zu wählen.\nAm 23. Juli 2026 findet ein Webinar zum Förderp"
+          "source": "https://www.klimafonds.gv.at/wp-content/uploads/2026/06/Leitfaden-Energiemanagement-Betriebe.pdf",
+          "quote": "Das Fertigstellungsdatum wird grundsätzlich mit sechs Monaten nach Genehmigungsdatum festgelegt.\nDarüber hinaus stehen weitere drei Monate zur Verfügung um die Endabrechnungsunterlagen (siehe dazu\n5.3 Berichtspflichten und Auszahlung der Förderung) aufzubereiten."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.umweltfoerderung.at/betriebe/energiemanagement-fuer-betriebe",
+          "quote": "Die Förderung wird in Form eines nicht rückzahlbaren Zuschusses vergeben und nach der Projektendabrechnung ausbezahlt."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.klimafonds.gv.at/wp-content/uploads/2026/06/Leitfaden-Energiemanagement-Betriebe.pdf",
+          "quote": "Option 1: dynamischer Einspeisevertrag – ein Einspeisevertrag mit dynamischen Energiepreisen mit\nstündlichen oder viertelstündlichen Abrechnungsintervallen"
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.klimafonds.gv.at/wp-content/uploads/2026/06/Leitfaden-Energiemanagement-Betriebe.pdf",
+          "quote": "Option 2: dynamischer Liefervertrag – ein Liefervertrag mit dynamischen Energiepreisen mit stünd-\nlichen oder viertelstündlichen Abrechnungsintervallen"
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.klimafonds.gv.at/wp-content/uploads/2026/06/Leitfaden-Energiemanagement-Betriebe.pdf",
+          "quote": "Die Bekanntgabe der Wahl der geplanten Option ist im Rahmen der Antragstellung zu machen. Im Zuge der\nÜbermittlung der Endabrechnungsunterlagen (siehe 5.3 Berichtspflichten und Auszahlung der Förderung)\nist anzuführen, welche Option (Zeitpunkt, Option, Vertragspartner, ggf. Produktname) tatsächlich gewählt\nwurde. Der Wechsel auf andere Optionen innerhalb des fünfjährigen Verpflichtungszeitraums ist grund-\nsätzlich zulässig, aber aktiv an die Förderungsabwicklungsstelle zu kommunizieren."
+        },
+        {
+          "fields": [
+            "eligible_topics",
+            "cost_basis"
+          ],
+          "source": "https://www.umweltfoerderung.at/betriebe/energiemanagement-fuer-betriebe",
+          "quote": "Gefördert wird die Planung, Anschaffung, Installation und Konfiguration von kommunikationsfähigen, automatisierten Energiemanagementsystemen, die zur Steuerung von Erzeugern, Verbrauchern und/oder Speichereinheiten und weiteren elektrisch betriebenen Maschinen oder Anlagen zum Einsatz kommen, um Potentiale zu Energie-, Lastmanagement und Kostenreduktionen zu erkennen und zu heben, sowie markt- und netzseitige Anreize bzw. Signale zu verarbeiten."
+        },
+        {
+          "fields": [
+            "cost_basis"
+          ],
+          "source": "https://www.klimafonds.gv.at/wp-content/uploads/2026/06/Leitfaden-Energiemanagement-Betriebe.pdf",
+          "quote": "Steuerungseinheit des Energiemanagementsystems (einmalige Anschaffung einer Software und ge-\ngebenenfalls Hardware)"
+        },
+        {
+          "fields": [
+            "cost_basis"
+          ],
+          "source": "https://www.klimafonds.gv.at/wp-content/uploads/2026/06/Leitfaden-Energiemanagement-Betriebe.pdf",
+          "quote": "Messtechnik: Komponenten zur Messung, Erfassung, Verarbeitung und Integration von Mess- und Ab-\nrechnungsdaten"
+        },
+        {
+          "fields": [
+            "cost_basis"
+          ],
+          "source": "https://www.klimafonds.gv.at/wp-content/uploads/2026/06/Leitfaden-Energiemanagement-Betriebe.pdf",
+          "quote": "Kommunikations- und Steuerungstechnik: Komponenten wie z.B.: Datenkabel, Gateways, Schalttechnik\n(Relais), Steuerungseinheiten zur Herstellung der Ansteuerbarkeit von Geräten"
+        },
+        {
+          "fields": [
+            "cost_basis"
+          ],
+          "source": "https://www.klimafonds.gv.at/wp-content/uploads/2026/06/Leitfaden-Energiemanagement-Betriebe.pdf",
+          "quote": "Installation, Systemkonfiguration und Inbetriebnahme durch einen Fachbetrieb"
+        },
+        {
+          "fields": [
+            "cost_basis",
+            "conditions"
+          ],
+          "source": "https://www.klimafonds.gv.at/wp-content/uploads/2026/06/Leitfaden-Energiemanagement-Betriebe.pdf",
+          "quote": "Betriebskosten (Abokosten), wie die laufenden Kosten für Softwarenutzung und dgl. (Kosten, die über\ndie erstmalige Anschaffung hinausgehen)"
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.klimafonds.gv.at/wp-content/uploads/2026/06/Leitfaden-Energiemanagement-Betriebe.pdf",
+          "quote": "Die Errichtung von Erzeugungs-, Verbrauchs- und Speicheranlagen. Falls Batteriespeicher/Wechselrich-\nter/Verbrauchsanlagen errichtet werden, die bereits ein Energiemanagementsystem oder Komponenten\neines Energiemanagementsystems integriert haben, sind nur die entstehenden, explizit ausgewiesenen\nMehrkosten für ein Energiemanagementsystem förderungsfähig, sofern diese noch nicht über eine\nandere Förderung unterstützt werden"
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.klimafonds.gv.at/wp-content/uploads/2026/06/Leitfaden-Energiemanagement-Betriebe.pdf",
+          "quote": "generell\nMaßnahmen, die nicht freiwillig umgesetzt werden (z. B. behördlich oder gesetzlich vorgeschriebene\nMaßnahmen)"
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.klimafonds.gv.at/wp-content/uploads/2026/06/Leitfaden-Energiemanagement-Betriebe.pdf",
+          "quote": "Kosten auf Basis von Einzelbelegen mit einem Betrag von weniger als 100 Euro (netto)"
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.klimafonds.gv.at/wp-content/uploads/2026/06/Leitfaden-Energiemanagement-Betriebe.pdf",
+          "quote": "Kosten für Leistungen mit einem Rechnungsbetrag von über 5.000 Euro (netto), die bar bezahlt wurden."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.klimafonds.gv.at/wp-content/uploads/2026/06/Leitfaden-Energiemanagement-Betriebe.pdf",
+          "quote": "gebrauchte Komponenten"
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.umweltfoerderung.at/fileadmin/user_upload/umweltfoerderung/betriebe/Energiemanagement/KLIEN_Leitfaden_EMS.pdf",
+          "quote": "Die Inanspruchnahme von weiteren öffentlichen Förderungen für gleiche Maßnahmen bzw. Investitionsan-\nteile ist nicht möglich."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.umweltfoerderung.at/fileadmin/user_upload/umweltfoerderung/betriebe/Energiemanagement/KLIEN_Leitfaden_EMS.pdf",
+          "quote": "Sofern für die Standortanalyse und Planung (siehe 3.1.1 Allgemeine Anforderungen) eine Beratung der\nBetrieblichen Energieberatungsprogramme der Bundesländer (kurz Regionalprogramme) in Anspruch ge-\nnommen wird oder wurde, sind die entstehenden Kosten im Rahmen dieser Ausschreibung nicht förde-\nrungsfähig."
         }
       ],
-      "verified_at": "2026-09-29T11:32:58.300Z",
-      "last_changed": "2026-09-29T11:32:58.300Z"
+      "verified_at": "2026-09-29T12:11:45.895Z",
+      "last_changed": "2026-09-29T12:11:45.895Z"
     },
     {
       "id": "innovation-wien",
@@ -692,7 +1230,7 @@
         "wien"
       ],
       "status": "open",
-      "funding_rate": null,
+      "funding_rate": 45,
       "max_funding": 300000,
       "min_project_volume": 30000,
       "max_project_volume": null,
@@ -711,36 +1249,32 @@
         "data"
       ],
       "conditions": [
-        "Für bestehende KMU und Gründer*innen in Wien, grundsätzlich aus allen Branchen.",
-        "Sie müssen ein innovatives Produkt, eine Technologie oder Dienstleistung entwickeln beziehungsweise eine neue Technologie einführen. Das Vorhaben muss vom Tagesgeschäft abgegrenzt sein; laufende Betriebskosten sind ausgeschlossen.",
-        "Starten und investieren Sie erst nach vollständiger Einreichung.",
-        "Förderquote: 45% für kleine Unternehmen, 35 % für mittlere Unternehmen. Die konkrete beihilferechtliche Grundlage ist zu berücksichtigen; keine pauschale Förderberechnung.",
-        "Anschaffungen unter 200 Euro können nicht abgerechnet werden.",
-        "Maximale Projektdauer: zwei Jahre. Die Förderempfehlung erfolgt durch eine unabhängige Jury.",
-        "Nächster verbleibender Einreichstichtag: 31. Dezember 2026.",
-        "Frauenbonus: 10.000 Euro bei nachweislicher Leitung durch eine dafür qualifizierte Frau. Gründungsbonus: 5.000 Euro bei Unternehmensgründung im Zuge des Vorhabens. Die Programmseite nennt insgesamt maximal 300.000 Euro pro Vorhaben.",
-        "Eine kostenlose Förderberatung wird angeboten. Für die Einreichung werden insbesondere Förderantrag, Antragsbestätigung, De-minimis-Erklärung, letzter Jahresabschluss beziehungsweise Einnahmen-Ausgaben-Rechnung und Lebensläufe der Projektleitung verlangt.",
-        "Beihilferechtliche Grundlagen: AGVO Artikel 22, 25, 28, 29 und De-minimis."
+        "Für KMU und Unternehmen in Gründung mit einer bestehenden oder geplanten Wiener Betriebsstätte, grundsätzlich aus allen Branchen. Als Gründer müssen Sie die Gründung in Wien spätestens sechs Monate nach Förderzusage nachweisen.",
+        "Entwickeln Sie kommerziell verwertbare neue oder deutlich verbesserte Produkte, Dienstleistungen oder Prozesse im Wesentlichen mit eigenem Entwicklungsaufwand in Wien und auf eigenes technisches und wirtschaftliches Risiko. Alleinstellungsmerkmale, Know-how-Aufbau und nachhaltige Wertschöpfung in Wien sind erforderlich. Klimaschutz und Diversität müssen in der Projektplanung beziehungsweise Umsetzung berücksichtigt werden.",
+        "Reichen Sie vor Projektbeginn und vor jeder zurechenbaren Bestellung, Lieferung, Leistung, Rechnung oder Zahlung ein. Maximale Projektlaufzeit: zwei Jahre; Verlängerungen nur in den geregelten Ausnahmefällen. Nächster verbleibender Einreichstichtag: 31. Dezember 2026.",
+        "Maximal 45 % für kleine und 35 % für mittlere Unternehmen; mindestens 30.000 Euro anerkannte Projektkosten. Beihilferechtliche Grenzen nach De-minimis beziehungsweise AGVO sind einzuhalten. Investitions-, Sach-, Material- und Baukosten werden ausschließlich nach De-minimis oder gegebenenfalls AGVO Artikel 22 anerkannt.",
+        "Regulärer Förderhöchstbetrag: 300.000 Euro. Laut Rahmenrichtlinie erhöhen Boni die maximale Förderung: 5.000 Euro Gründungsbonus einmalig für Gründer beziehungsweise bei Antragstellung höchstens ein Jahr alte Unternehmen; 10.000 Euro Frauenbonus bei qualifizierter Projektleitung durch eine angestellte Mitarbeiterin, geschäftsführende Gesellschafterin oder Inhaberin. Bei Kooperationen muss diese dem Lead-Unternehmen angehören.",
+        "Auswahl im Wettbewerb mit Jurybewertung, nach verfügbaren Budgetmitteln und ohne Rechtsanspruch. Halbjährliche Fortschrittsberichte und Endabrechnung spätestens drei Monate nach Projektabschluss sind erforderlich. GesbR, zahlungsunfähige oder überschuldete Antragsteller und Antragsteller mit eröffnetem Insolvenzverfahren sind ausgeschlossen; weitere beihilferechtliche Ausschlüsse gelten."
       ],
-      "cost_basis": "Projektbezogene Personal- und externe Dienstleistungskosten, insbesondere Beratung und Entwicklung, sowie notwendige Hardware, Maschinen, Geräte, Software, Lizenzen und Sach- und Materialkosten. Laufender Betrieb und Anschaffungen unter 200 Euro sind ausgeschlossen.",
-      "summary": "Entwickeln Sie innovative Software, digitale Dienstleistungen oder neue Technologien für Ihr Wiener Unternehmen.",
+      "cost_basis": "Direkt zurechenbare Personal- und externe Beratungs- und Entwicklungskosten sowie projektbezogene Investitionen einschließlich Software und Lizenzen, Sach- und Materialkosten und erforderliche Umbauten für Maschinen und Anlagen. Auf geförderte Personalkosten kommen 20 % Gemeinkostenzuschlag; Gemeinkosten dürfen nicht zusätzlich einzeln abgerechnet werden. Grundsätzlich Nettokosten, außer bei nachgewiesen fehlender Vorsteuerabzugsberechtigung. Ausgeschlossen sind insbesondere aktivierte Eigenleistungen, laufender Betrieb, Rechnungen mit förderbaren Kosten unter 200 Euro netto, Steuern, Gebühren, Finanzierung, Grundstücke und Gebäude, Maschinenstunden, Reisen, Bewirtung, Messen, Marketing, Marktvorbereitung und Steuerberatung.",
+      "summary": "Entwickeln Sie innovative Software, digitale Dienstleistungen oder neue Prozesse mit wesentlichem eigenem Entwicklungsanteil in Wien.",
       "calculation_allowed": false,
       "relevance": "conditional",
-      "relevance_reason": "NDS kann innovative Software, Schnittstellen und automatisierte Datenverarbeitung als externe Entwicklungsleistung unterstützen. Voraussetzung ist ein eigenständiges Innovationsvorhaben; gewöhnliche laufende IT-Leistungen reichen nicht aus.",
+      "relevance_reason": "NDS kann externe Softwareentwicklung, Schnittstellen und automatisierte Datenverarbeitung unterstützen. Das Kundenunternehmen muss das Innovationsvorhaben im Wesentlichen mit eigenem Entwicklungsaufwand in Wien umsetzen; eine vollständig ausgelagerte Standardimplementierung erfüllt diese Voraussetzung nicht.",
       "confidence": "medium",
       "uncertainty": [
-        "Die verlinkte Downloadansicht lieferte keine auswertbaren Richtlinientexte. Die Bewertung beruht auf der ausführlichen öffentlichen Programmseite; zusätzliche Kostenlimits und die konkrete beihilferechtliche Zuordnung sind daraus nicht abschließend ersichtlich."
+        "Die Programmseite nennt maximal 300.000 Euro pro Vorhaben ohne ausdrückliche Abgrenzung der Boni. Hier wird dieser Betrag als regulärer Höchstbetrag geführt; für die zusätzliche Wirkung der Boni wird der ausdrücklichen Regelung der Rahmenrichtlinie gefolgt."
       ],
       "sources": [
         "https://wirtschaftsagentur.at/aktuelle-foerderungen-der-wirtschaftsagentur-wien/foerderung-innovation/",
-        "https://wirtschaftsagentur.at/geschichten-aus-wien/talentir-eine-digitale-revolution-fuer-die-kreativwirtschaft-254/",
-        "https://wirtschaftsagentur.at/aktuelle-foerderungen-der-wirtschaftsagentur-wien/"
+        "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={c5e061f0-2310-42d3-9f9e-8601b4946e7a}",
+        "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={c61e17cd-c4c3-40a1-9a30-9506b988b838}",
+        "https://wirtschaftsagentur.at/geschichten-aus-wien/talentir-eine-digitale-revolution-fuer-die-kreativwirtschaft-254/"
       ],
       "evidence": [
         {
           "fields": [
             "name",
-            "provider",
             "regions",
             "company_sizes",
             "conditions"
@@ -750,21 +1284,27 @@
         },
         {
           "fields": [
-            "provider",
-            "application_before_project_start",
-            "conditions"
+            "provider"
           ],
-          "source": "https://wirtschaftsagentur.at/aktuelle-foerderungen-der-wirtschaftsagentur-wien/foerderung-innovation/",
-          "quote": "Investieren Sie erst, wenn Sie vollständig eingereicht haben. Denn die Wirtschaftsagentur Wien fördert nur Projekte, die erst nach der Einreichung starten."
+          "source": "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={c61e17cd-c4c3-40a1-9a30-9506b988b838}",
+          "quote": "Fördergeberin die Wirtschaftsagentur Wien. Ein Fonds der Stadt Wien."
         },
         {
           "fields": [
+            "funding_rate",
             "max_funding",
             "min_project_volume",
             "conditions"
           ],
           "source": "https://wirtschaftsagentur.at/aktuelle-foerderungen-der-wirtschaftsagentur-wien/foerderung-innovation/",
           "quote": "Maximale Fördersumme:\n300.000 Euro pro Vorhaben\nFörderquote:\n45% für kleine Unternehmen (KU), 35 % für mittlere Unternehmen (MU)\nMindestprojektgröße:\n30.000 Euro"
+        },
+        {
+          "fields": [
+            "min_project_volume"
+          ],
+          "source": "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={c5e061f0-2310-42d3-9f9e-8601b4946e7a}",
+          "quote": "Die Bemessungsgrundlage für die Förderung wird von der Summe aller\nanerkannten Projektkosten gebildet.\nMindestbemessungsgrundlage: EUR 30.000"
         },
         {
           "fields": [
@@ -778,10 +1318,81 @@
         },
         {
           "fields": [
+            "application_before_project_start",
             "conditions"
           ],
-          "source": "https://wirtschaftsagentur.at/aktuelle-foerderungen-der-wirtschaftsagentur-wien/foerderung-innovation/",
-          "quote": "Möchten Sie in Ihrem Unternehmen ein neues Produkt entwickeln oder eine neue Technologie einführen? Mit der Förderung Innovation unterstützen wir kleine und mittlere Unternehmen (KMU) aller Branchen bei der Entwicklung innovativer Produkte, Technologien und Dienstleistungen. Kontaktieren Sie unser Team, um eine kostenlose Beratung zu vereinbaren."
+          "source": "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={c5e061f0-2310-42d3-9f9e-8601b4946e7a}",
+          "quote": "Die maximale Projektlaufzeit beträgt 2 Jahre. Mit dem Projekt darf nicht vor\nAntragstellung begonnen werden.\nDie Antragstellung muss auch vor einer dem Projekt zurechenbaren Bestel-\nlung, Lieferung, Leistung, Rechnungslegung und/oder Zahlung erfolgen."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={c5e061f0-2310-42d3-9f9e-8601b4946e7a}",
+          "quote": "Unternehmensgründer*innen, die eine Eröffnung einer dauerhaften Be-\ntriebsstätte und die Projektumsetzung in Wien planen , müssen die Grün-\ndung in Wien spätestens 6 Monate nach Förderzusage nachweisen."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={c5e061f0-2310-42d3-9f9e-8601b4946e7a}",
+          "quote": "Gefördert werden Innovationsprojekte von KMU in Wien, welche die Entwicklung neuer oder deutlich verbes-\nserter Produkte, Dienstleistungen und Prozesse zum Ziel haben und die letztlich kommerziell verwertet werden\nkönnen. Sie müssen im Wesentlichen mit eigenem Entwicklungsaufwand in der Wiener Betriebsstätte und unter\nTragung des technischen/inhaltlichen sowie ökonomischen Risikos umgesetzt werden."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={c5e061f0-2310-42d3-9f9e-8601b4946e7a}",
+          "quote": "Innovationsprojekte müssen neben Alleinstellungsmerkmalen auch zu einem Know -how-Aufbau im Unterneh-\nmen führen und positive Markt effekte für das Unternehmen aufweisen sowie eine nachhaltige ökonomische\nWertschöpfung in Wien erwarten lassen."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={c5e061f0-2310-42d3-9f9e-8601b4946e7a}",
+          "quote": "Es muss unabhängig vom angestrebten Projektergebnis plausibel und nachvollziehbar dargelegt\nwerden, in welcher Form das Thema Klimaschutz in die Planung und Umsetzung des Projekts\neinfließt."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={c5e061f0-2310-42d3-9f9e-8601b4946e7a}",
+          "quote": "Es muss unabhängig vom angestrebten Projektergebnis plausibel und nachvollziehbar dargelegt\nwerden, in welcher Form das Thema Diversität im Rahmen der Projektumsetzung Berücksichti-\ngung findet."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={c5e061f0-2310-42d3-9f9e-8601b4946e7a}",
+          "quote": "Die gesamten Investitions -, Sach - und Materialkosten sowie Kosten für\nbauliche Maßnahmen werden ausschließlich auf Basis der De-minimis-Ver-\nordnung oder – falls zutreffend – AGVO Art. 22 anerkannt."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={c5e061f0-2310-42d3-9f9e-8601b4946e7a}",
+          "quote": "Ein Gründungsbonus kann ausschließlich an Unternehmensgründer*innen\nsowie Unternehmen, deren Gründung zum Tag der Antragstellung maximal\nein Jahr zurückliegt, vergeben werden. Der Gründungsbonus beträgt\nEUR 5.000 und wird bei Nachweis der Unternehmensgründung entweder\nmit der Akontozahlung oder mit der Endauszahlung ausbezahlt."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={c5e061f0-2310-42d3-9f9e-8601b4946e7a}",
+          "quote": "Gründungsbonus kann pro gefördertem Unternehmen nur einmal vergeben\nwerden."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={c5e061f0-2310-42d3-9f9e-8601b4946e7a}",
+          "quote": "Der Frauenbonus beträgt EUR 10.000. Der Bonus wird vergeben, wenn das\nProjekt nachweislich von einer dafür qualifizierten (i. S. v. beigelegtem Le-\nbenslauf) im Unternehmen (bei partnerschaftlichen Antragstellungen:\ndes*der Leadpartners*Leadpartnerin) angestellten Mitarbeiterin oder einer\ndafür qualifizierten geschäftsführenden Gesellschafterin bzw. qualifizierten\nInhaberin geleitet wird."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={c61e17cd-c4c3-40a1-9a30-9506b988b838}",
+          "quote": "Ein allfälliger Bonus erhöht die maximale Förderung."
         },
         {
           "fields": [
@@ -793,40 +1404,80 @@
         },
         {
           "fields": [
-            "cost_basis",
-            "conditions"
-          ],
-          "source": "https://wirtschaftsagentur.at/aktuelle-foerderungen-der-wirtschaftsagentur-wien/foerderung-innovation/",
-          "quote": "In der Förderung Innovation werden zum Beispiel Personalkosten, Kosten für Beratungs- und Entwicklungsarbeiten, für die Anschaffung notwendiger Hardware und Software, Maschinen, Geräte, Anlagen und Lizenzen gefördert. Wir fördern Vorhaben, die vom üblichen Tagesgeschäft als Projekt abgegrenzt werden können. Die Förderung darf nicht die Kosten Ihres regulären Betriebs tragen."
-        },
-        {
-          "fields": [
-            "conditions",
             "cost_basis"
           ],
           "source": "https://wirtschaftsagentur.at/aktuelle-foerderungen-der-wirtschaftsagentur-wien/foerderung-innovation/",
-          "quote": "Kosten für Anschaffungen unter 200 Euro können Sie bei der Endabrechnung Ihres Projekts nicht geltend machen."
+          "quote": "Externe Dienstleistungen: Beratungs- und Entwicklungskosten, Zertifizierungen, erstmalige Patentanmeldung\nInvestitionen: bauliche Maßnahmen, Maschinen, Anlagen, Geräte, Patente und Schutzrechte, Kosten für den Prototypenbau, Versuchs- und Testreihen"
+        },
+        {
+          "fields": [
+            "cost_basis"
+          ],
+          "source": "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={c5e061f0-2310-42d3-9f9e-8601b4946e7a}",
+          "quote": "Umbauarbeiten, die für die Aufstellung von Maschinen und Anlagen\nerforderlich sind"
+        },
+        {
+          "fields": [
+            "cost_basis"
+          ],
+          "source": "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={c5e061f0-2310-42d3-9f9e-8601b4946e7a}",
+          "quote": "Auf geförderte Personalkosten wird ein Gemeinkostenzuschlag in Höhe\nvon 20 % vergeben. Mit dem Gemeinkostenzuschlag sind alle Kosten mit\nGemeinkostencharakter (z. B. Miete für allgemeine Flächen, Betriebskos-\nten, Instandhaltung, Büromaterial, Administration, Buchhaltung/Controlling,\nGehaltsverrechnung, EDV) abgegolten. Diese dürfen nicht als Einzelkosten\nabgerechnet werden."
+        },
+        {
+          "fields": [
+            "cost_basis"
+          ],
+          "source": "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={c61e17cd-c4c3-40a1-9a30-9506b988b838}",
+          "quote": "den Nettokosten entsprechen, es sei denn, die Förderwerber*innen sind nachweislich nicht\nvorsteuerabzugsberechtigt."
+        },
+        {
+          "fields": [
+            "cost_basis"
+          ],
+          "source": "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={c5e061f0-2310-42d3-9f9e-8601b4946e7a}",
+          "quote": "Nicht förderbare Kosten\n(siehe Punkt 5.3.)\n● aktivierte Eigenleistung\n● Kosten des laufenden Geschäftsbetriebs\n● Steuern, öffentliche Gebühren und Finanzierungskosten\n● Anschaffung von Grundstücken und Gebäuden\n● Rechnungen mit förderbaren Kosten unter EUR 200 netto\n● Maschinenstunden\n● Bewirtungen, Reisekosten, Messeauftritte\n● Marktvorbereitungskosten, Marketing"
+        },
+        {
+          "fields": [
+            "cost_basis"
+          ],
+          "source": "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={c61e17cd-c4c3-40a1-9a30-9506b988b838}",
+          "quote": "Jedenfalls\nnicht förderbar sind Steuerberatungskosten."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={c61e17cd-c4c3-40a1-9a30-9506b988b838}",
+          "quote": "Nicht förderbar sind\na) Gesellschaften bürgerlichen Rechts (Ge sbR) aufgrund mangelnder Rechtsfähigkeit (selbst\ndann, wenn sie ein Unternehmen betreiben),\nb) Förderwerber*innen, die zahlungsunfähig oder überschuldet (§§ 66 und 67 IO) sind oder\ngegen die ein Insolvenzverfahren (§ 1 IO) eröffnet wurde,"
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={c61e17cd-c4c3-40a1-9a30-9506b988b838}",
+          "quote": "Die Entscheidung auf Zuerkennung der Förderung erfolgt nac h Maßgabe der verfügbaren\nBudgetmittel auf Basis der vorliegenden Richtlinie. Auf die Gewährung einer Förderung besteht\nkein Rechtsanspruch."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={c5e061f0-2310-42d3-9f9e-8601b4946e7a}",
+          "quote": "Es kommt das Wettbewerbsprinzip zur Anwendung."
         },
         {
           "fields": [
             "conditions"
           ],
           "source": "https://wirtschaftsagentur.at/aktuelle-foerderungen-der-wirtschaftsagentur-wien/foerderung-innovation/",
-          "quote": "Maximale Projektdauer:\n2 Jahre\nBewertung:\nDie Bewertung Ihrer Einreichung und Empfehlung Ihres Vorhabens zur Förderung erfolgt durch eine unabhängige Jury."
+          "quote": "Die Bewertung Ihrer Einreichung und Empfehlung Ihres Vorhabens zur Förderung erfolgt durch eine unabhängige Jury."
         },
         {
           "fields": [
             "conditions"
           ],
-          "source": "https://wirtschaftsagentur.at/aktuelle-foerderungen-der-wirtschaftsagentur-wien/foerderung-innovation/",
-          "quote": "Frauenbonus: 10.000 Euro. Gründungsbonus: 5.000 Euro. Den Frauenbonus erhalten Sie, wenn das Vorhaben nachweislich von einer dafür qualifizierten Frau geleitet wird. Wenn im Zuge des Vorhabens ein Unternehmen gegründet wird, zahlen wir einen Gründungsbonus aus."
-        },
-        {
-          "fields": [
-            "conditions"
-          ],
-          "source": "https://wirtschaftsagentur.at/aktuelle-foerderungen-der-wirtschaftsagentur-wien/foerderung-innovation/",
-          "quote": "Notwendig sind ein vollständig ausgefüllter Förderantrag und eine Antragsbestätigung. Zusätzlich benötigen wir eine De-minimis-Erklärung, einen letztgültigen Jahresabschluss bzw. Einnahmen-Ausgaben-Rechnung sowie Lebensläufe von der Projektleitung.\nEuropäische beihilferechtliche Grundlage:\nAGVO Artikel 22, 25, 28, 29 & De-minimis"
+          "source": "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={c5e061f0-2310-42d3-9f9e-8601b4946e7a}",
+          "quote": "Es ist halbjährlich ein Fortschrittsbericht zu legen.\nEndbericht inkl. Endabrech-\nnung\n(siehe Punkt 9.5.3.)\nUnmittelbar nach Abschluss des geförderten Projekts, längstens jedoch 3\nMonate nach Projektabschluss, ist online ein aussagekräftiger Endbericht\ninkl. Endabrechnung der tatsächlich angefallenen Projektkosten vorzule-\ngen."
         },
         {
           "fields": [
@@ -843,8 +1494,8 @@
           "quote": "Leistungen der Wirtschaftsagentur Wien\nGefördert in der Förderung Innovation"
         }
       ],
-      "verified_at": "2026-09-29T12:05:30.189Z",
-      "last_changed": "2026-09-29T12:05:30.189Z"
+      "verified_at": "2026-09-29T12:11:45.895Z",
+      "last_changed": "2026-09-29T12:11:45.895Z"
     }
   ]
 }
