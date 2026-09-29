@@ -1,6 +1,16 @@
 import { STATUSES, REGIONS, TOPICS, escapeHtml as h, euro, dateText, effectiveStatus, estimate, selectRadar, rank } from '../../assets/js/funding-core.js';
 
 export const disclaimer = 'Die Angaben dienen als erste Orientierung. Förderbedingungen können sich ändern. Über die tatsächliche Förderfähigkeit entscheidet die jeweilige Förderstelle. Prüfen Sie die offiziellen Bedingungen vor Projektstart.';
+export function renderCarousel(programs, { id, label, compact = false, now } = {}) {
+  if (!programs.length) return '<p>Derzeit ist kein offenes Programm bestätigt. Alle erfassten Förderungen finden Sie in der Übersicht.</p>';
+  return `<div class="funding-carousel${compact ? ' funding-carousel-compact' : ''}" data-funding-carousel role="region" aria-roledescription="Karussell" aria-label="${h(label)}">
+    <div class="funding-carousel-track" id="${h(id)}" tabindex="0" aria-label="${h(label)}, seitlich blättern">${programs.map(p => renderCard(p, { compact, now })).join('')}</div>
+    <div class="funding-carousel-controls" data-carousel-controls hidden>
+      <p class="funding-carousel-position" data-carousel-position aria-live="polite" aria-atomic="true"></p>
+      <div class="funding-carousel-buttons"><button type="button" data-carousel-prev aria-label="Vorherige Förderung" aria-controls="${h(id)}"><span aria-hidden="true">←</span></button><button type="button" data-carousel-next aria-label="Nächste Förderung" aria-controls="${h(id)}"><span aria-hidden="true">→</span></button></div>
+    </div>
+  </div>`;
+}
 export function renderCard(p, { compact = false, now = new Date() } = {}) {
   const status = effectiveStatus(p, now);
   const period = `${p.valid_from ? `Ab ${dateText(p.valid_from)}` : 'Beginn nicht angegeben'}${p.valid_until ? ` bis ${dateText(p.valid_until)}` : ', Ende nicht angegeben'}`;
@@ -25,7 +35,7 @@ export function renderCard(p, { compact = false, now = new Date() } = {}) {
 export function renderRadar(programs, now) {
   return `<section class="section funding-radar" id="foerderradar" aria-labelledby="funding-title"><div class="shell">
     <div class="section-heading"><p class="eyebrow">Förderungen für Ihr Vorhaben</p><h2 id="funding-title">Förder<em>radar.</em></h2><p>Welche Unterstützung zu Ihrem Projekt passen könnte. Ausgewählte Programme für Digitalisierung, Daten und Automatisierung.</p></div>
-    <div class="funding-grid funding-grid-compact">${selectRadar(programs, now).map(p => renderCard(p, { compact: true, now })).join('') || '<p>Derzeit ist kein offenes Programm bestätigt. Alle erfassten Förderungen finden Sie in der Übersicht.</p>'}</div>
+    ${renderCarousel(selectRadar(programs, now), { id: 'radar-programme', label: 'Ausgewählte Förderprogramme', compact: true, now })}
     <div class="funding-actions"><a class="button button-dark" href="/foerderungen#projektcheck">Projektcheck starten <span aria-hidden="true">↗</span></a><a class="text-link" href="/foerderungen">Alle Förderungen ansehen →</a></div>
     <p class="funding-note">Regelmäßige Prüfung anhand offizieller Quellen. ${disclaimer}</p>
   </div></section>`;
@@ -47,5 +57,5 @@ export function renderListing(programs, now) {
   const sorted = [...programs].sort((a,b) => rank(b,now) - rank(a,now) || a.id.localeCompare(b.id));
   const active = sorted.filter(p => !['closed','exhausted'].includes(effectiveStatus(p,now)));
   const inactive = sorted.filter(p => ['closed','exhausted'].includes(effectiveStatus(p,now)));
-  return `<section class="section funding-list" aria-labelledby="funding-list-title"><div class="shell"><h2 id="funding-list-title">Programme im Überblick</h2><p>Eine Auswahl für typische NDS-Projekte in Niederösterreich, Wien, Burgenland und ganz Österreich.</p><div class="funding-grid">${active.map(p => renderCard(p,{now})).join('')}</div>${inactive.length ? `<h2 class="funding-inactive-title">Derzeit nicht beantragbar</h2><p>Diese Programme beobachten wir auf Änderungen und mögliche Nachfolgeangebote.</p><div class="funding-grid">${inactive.map(p => renderCard(p,{now})).join('')}</div>` : ''}<p class="funding-note">${disclaimer}</p></div></section>`;
+  return `<section class="section funding-list" aria-labelledby="funding-list-title"><div class="shell"><h2 id="funding-list-title">Programme im Überblick</h2><p>Eine Auswahl für typische NDS-Projekte in Niederösterreich, Wien, Burgenland und ganz Österreich.</p>${renderCarousel(active, { id: 'aktuelle-programme', label: 'Aktuelle Förderprogramme', now })}${inactive.length ? `<h2 class="funding-inactive-title">Derzeit nicht beantragbar</h2><p>Diese Programme beobachten wir auf Änderungen und mögliche Nachfolgeangebote.</p>${renderCarousel(inactive, { id: 'pausierte-programme', label: 'Derzeit nicht beantragbare Förderprogramme', now })}` : ''}<p class="funding-note">${disclaimer}</p></div></section>`;
 }

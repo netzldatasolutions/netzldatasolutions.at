@@ -20,7 +20,7 @@ async function publicDataDirectories(repo) {
 export async function verifyBuild(output, repo = root) {
   await run(process.execPath, ['--test', 'tests/funding.test.mjs', 'tests/contact-server.test.mjs'], { cwd: repo, timeout: 90000 });
   await run(process.env.FUNDING_PYTHON || 'python3', ['scripts/funding/check-site.py', output, repo], { cwd: repo });
-  for (const file of ['assets/js/staging.js', 'assets/js/funding.js', 'assets/js/funding-core.js']) await run(process.execPath, ['--check', file], { cwd: repo });
+  for (const file of ['assets/js/staging.js', 'assets/js/funding.js', 'assets/js/funding-core.js', 'assets/js/funding-carousel.js']) await run(process.execPath, ['--check', file], { cwd: repo });
   await run('git', ['diff', '--check'], { cwd: repo });
 }
 export async function deploy({ data, previous, history, commit = true, verify = true, repo = root, now = new Date(), probeUrl = process.env.FUNDING_PROBE_URL || 'https://www.netzldatasolutions.at/foerderungen' }) {

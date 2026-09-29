@@ -1,4 +1,7 @@
 import { matchPrograms, effectiveStatus, STATUSES, euro, escapeHtml as h } from './funding-core.js';
+import { initFundingCarousels } from './funding-carousel.js';
+
+initFundingCarousels();
 
 const manifest = document.querySelector('meta[name="funding-data"]');
 const loadStatus = document.getElementById('funding-load-status');

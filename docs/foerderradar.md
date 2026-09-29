@@ -28,6 +28,7 @@ offizielle Webseiten und PDF-Richtlinien
 | `data/promotions-history.json` | Fachliche Historie mit Vorher-/Nachher-Werten und Quellen |
 | `assets/js/funding-core.js` | Gemeinsame Regeln, Auswahl und Förderberechnungen |
 | `assets/js/funding.js` | Lokaler Projektcheck und sichtbare Prüfzeitpunkte |
+| `assets/js/funding-carousel.js` | Horizontale Förderkarten, Pfeile, Tastatur und Positionsanzeige |
 | `assets/css/funding.css` | Ergänzung des bestehenden Designs |
 | `templates/foerderungen.html` | Vorlage für die Detailseite |
 | `scripts/funding/build.mjs` | Statische Generierung von Homepage-Section, Detailseite und Datenpaket |
@@ -45,6 +46,8 @@ Programme haben dauerhafte IDs. Status ist ausschließlich `upcoming`, `open`, `
 `last_changed` ändert sich nur bei einer fachlichen Änderung. `verified_at` hält eine versionierte Ausgangsprüfung fest. Die laufenden `last_checked`-Werte stehen getrennt im privaten Betriebszustand und in `assets/data/funding-checks.json` (Git-ignoriert). Der Browser übernimmt Prüfmetadaten nur für das passende Inhalts-Datenpaket. Unveränderte Prüfungen erzeugen weder Commit noch HTML-Neubau. Mehr als 14 Tage ungeprüfte Programme werden nicht mehr im Projektcheck empfohlen. Verstrichene Endfristen schließen das Matching auch bei ausgefallenem Timer; ein angekündigter Start allein öffnet ein Programm nicht automatisch.
 
 Die Homepage wählt bis zu drei offene oder bevorstehende Programme deterministisch nach Status, direkter NDS-Relevanz, Themenbreite, Niederösterreich-Bezug und Quote. Es gibt keine Obergrenze für die vollständige Programmliste.
+
+Die Förderkarten auf Homepage und Detailseite stehen in horizontalen Karussells mit nativem Scroll-Snap. Auf dem Smartphone ist eine Karte mit einem Teil der nächsten sichtbar. Pfeile, Positionsanzeige und Tastatursteuerung ergänzen das Wischen; es gibt keinen automatischen Wechsel. Aufgeklappte Bedingungen passen die Höhe der sichtbaren Karten an. Direkte Links zu einem Programm zeigen auch die passende Karte. Ohne JavaScript bleiben alle Karten seitlich scrollbar, und die Bedienung hängt nicht vom erfolgreichen Laden der Förderdaten ab.
 
 ## Initiale Auswahl und Quellen
 

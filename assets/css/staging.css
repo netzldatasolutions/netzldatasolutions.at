@@ -1935,11 +1935,11 @@ input[type="range"]::-moz-range-thumb {
   }
 
   .site-nav {
-    gap: 19px;
+    gap: 12px;
   }
 
   .site-nav > a {
-    font-size: 0.76rem;
+    font-size: 0.74rem;
   }
 
   .hero-grid {
