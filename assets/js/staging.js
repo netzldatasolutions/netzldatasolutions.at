@@ -334,15 +334,8 @@
     });
   }
 
-  // The former chat entry point now leads to the local, deterministic project check.
+  // Remove locally stored conversations from the retired chat widget.
   try { window.localStorage.removeItem("nds_funding_chat_history"); } catch { /* Storage may be disabled. */ }
-  if (!document.getElementById("funding-project-form")) {
-    const widget = document.createElement("aside");
-    widget.className = "funding-chat-widget";
-    widget.setAttribute("aria-label", "Förderungen für Ihr Projekt");
-    widget.innerHTML = '<a class="funding-chat-toggle" href="/foerderungen#projektcheck"><span>Projektcheck</span><small>Förderungen prüfen</small></a>';
-    document.body.append(widget);
-  }
 
   const sectionLinks = [...document.querySelectorAll('.site-nav a[href^="#"]')];
   const sections = sectionLinks

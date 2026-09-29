@@ -54,7 +54,5 @@
 .funding-history { padding: 0 0 70px; }
 .funding-history summary { cursor: pointer; font-weight: 800; }
 .funding-history li { margin: 10px 0; font-size: .85rem; }
-.funding-project-link { position: fixed; right: 22px; bottom: 22px; z-index: 1100; padding: 12px 19px; border-radius: 999px; background: var(--lime); color: var(--ink); box-shadow: var(--shadow); font-size: .83rem; font-weight: 800; }
-.nav-open .funding-project-link { display: none; }
 @media (max-width: 1050px) { .funding-grid-compact { grid-template-columns: 1fr; } .funding-project-layout { gap: 34px; } }
-@media (max-width: 760px) { .funding-grid, .funding-project-layout { grid-template-columns: 1fr; } .funding-card { padding: 24px; } .funding-project-form { grid-template-columns: 1fr; } .funding-project-link { right: 14px; bottom: 14px; padding: 10px 14px; font-size: .75rem; } }
+@media (max-width: 760px) { .funding-grid, .funding-project-layout { grid-template-columns: 1fr; } .funding-card { padding: 24px; } .funding-project-form { grid-template-columns: 1fr; } }
