@@ -1,0 +1,93 @@
+[
+  {
+    "at": "2026-09-29T11:32:58.300Z",
+    "id": "digi4wirtschaft-noe",
+    "summary": "Erstmals anhand offizieller Quellen erfasst.",
+    "changes": {
+      "status": {
+        "from": null,
+        "to": "upcoming"
+      }
+    },
+    "sources": [
+      "https://www.noe.gv.at/noe/Wirtschaft-Tourismus-Technologie/Impulsprogramm_digi4Wirtschaft.html",
+      "https://www.noe.gv.at/noe/Wirtschaft-Tourismus-Technologie/Programmdokument_digi4wirtschaft_v1.05.pdf"
+    ]
+  },
+  {
+    "at": "2026-09-29T11:32:58.300Z",
+    "id": "wien-digitalisierung",
+    "summary": "Erstmals anhand offizieller Quellen erfasst.",
+    "changes": {
+      "status": {
+        "from": null,
+        "to": "open"
+      }
+    },
+    "sources": [
+      "https://wirtschaftsagentur.at/aktuelle-foerderungen-der-wirtschaftsagentur-wien/foerderung-digitalisierung/"
+    ]
+  },
+  {
+    "at": "2026-09-29T11:32:58.300Z",
+    "id": "burgenland-digital",
+    "summary": "Erstmals anhand offizieller Quellen erfasst.",
+    "changes": {
+      "status": {
+        "from": null,
+        "to": "closed"
+      }
+    },
+    "sources": [
+      "https://wirtschaftsagentur-burgenland.at/foerderung/burgenlanddigital/",
+      "https://wirtschaftsagentur-burgenland.at/wp-content/uploads/2025/07/aktionsrichtlinie-burgenland-digital-2025-07-01.pdf"
+    ]
+  },
+  {
+    "at": "2026-09-29T11:32:58.300Z",
+    "id": "kmu-digital-umsetzung",
+    "summary": "Erstmals anhand offizieller Quellen erfasst.",
+    "changes": {
+      "status": {
+        "from": null,
+        "to": "exhausted"
+      }
+    },
+    "sources": [
+      "https://www.kmudigital.at/",
+      "https://www.aws.at/fileadmin/user_upload/Content.Node/media/richtlinien/ab_20240521_KMU.DIGITAL_Umsetzungsfoerderung_4.0_RL.pdf",
+      "https://www.kmudigital.at/faq-kmudigital-umsetzungsfoerderung.html"
+    ]
+  },
+  {
+    "at": "2026-09-29T11:32:58.300Z",
+    "id": "ffg-oekoscheck-2026",
+    "summary": "Erstmals anhand offizieller Quellen erfasst.",
+    "changes": {
+      "status": {
+        "from": null,
+        "to": "open"
+      }
+    },
+    "sources": [
+      "https://www.ffg.at/ausschreibung/oekoscheck2026",
+      "https://fdoc.ffg.at/s/vdb/public/node/content/uXMP56EFRrqrtGLSYqjLrQ/1.0?a=true"
+    ]
+  },
+  {
+    "at": "2026-09-29T11:32:58.300Z",
+    "id": "energiemanagement-betriebe-2026-kmu",
+    "summary": "Erstmals anhand offizieller Quellen erfasst.",
+    "changes": {
+      "status": {
+        "from": null,
+        "to": "open"
+      }
+    },
+    "sources": [
+      "https://www.klimafonds.gv.at/foerderung/energiemanagement-betriebe-2026/",
+      "https://www.klimafonds.gv.at/wp-content/uploads/2026/06/Leitfaden-Energiemanagement-Betriebe.pdf",
+      "https://www.umweltfoerderung.at/betriebe/energiemanagement-fuer-betriebe"
+    ]
+  }
+]

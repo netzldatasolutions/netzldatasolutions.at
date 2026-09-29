@@ -1,5 +1,11 @@
 User-agent: *
 Allow: /
 Disallow: /secret-download/
+Disallow: /data/
+Disallow: /scripts/
+Disallow: /templates/
+Disallow: /docs/
+Disallow: /tests/
+Disallow: /deploy/
 
 Sitemap: https://www.netzldatasolutions.at/sitemap.xml

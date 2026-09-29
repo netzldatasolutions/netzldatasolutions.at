@@ -1,0 +1,27 @@
+# User service: ~/.config/systemd/user/netzldatasolutions-funding.service
+# Run as deploy, independently of the contact/Postmark service.
+[Unit]
+Description=Netzl Data Solutions Förderradar, Quellenprüfung und Veröffentlichung
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/home/deploy/apps/netzldatasolutions.at
+Environment=PATH=/home/deploy/.local/bin:/usr/local/bin:/usr/bin:/bin
+Environment=FUNDING_STATE_DIR=/home/deploy/.local/state/nds-funding
+Environment=FUNDING_PYTHON=/home/deploy/.local/share/nds-funding/venv/bin/python
+Environment=FUNDING_CODEX_BIN=/home/deploy/.local/bin/codex
+Environment=FUNDING_MAX_MODEL_CALLS=18
+Environment=FUNDING_DISCOVERY_PER_RUN=4
+EnvironmentFile=-/home/deploy/apps/netzldatasolutions.at/.env.funding
+ExecStart=/usr/bin/node /home/deploy/apps/netzldatasolutions.at/scripts/check-funding.mjs
+TimeoutStartSec=90min
+UMask=0022
+Nice=10
+NoNewPrivileges=true
+RestrictSUIDSGID=true
+LockPersonality=true
+MemoryMax=1G
+StandardOutput=journal
+StandardError=journal

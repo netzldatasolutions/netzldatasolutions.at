@@ -22,7 +22,7 @@ The tone must be clear, grounded, practical, local, and personal. Avoid startup 
 
 - The active development branch is `staging`.
 - `https://staging.netzldatasolutions.at/` is self-hosted from `/home/deploy/apps/netzldatasolutions.at` through Nginx.
-- The current public main website is associated with the `main` branch and GitHub Pages. `CNAME` points to `www.netzldatasolutions.at`.
+- The current public main website is self-hosted by Nginx from this same repository root (verified 2026-09-29). `CNAME` and the `main` branch reflect the earlier GitHub Pages setup.
 - `https://tickets.netzldatasolutions.at/` is a separate self-hosted static site rooted at `/home/deploy/apps/netzldatasolutions.at/tickets`.
 - `https://staging.netzldatasolutions.at/tickets/` is the convenient preview path for the same Ticket-Hub files.
 - Do not publish, merge, alter DNS, install Nginx configuration, reload services, or request certificates unless the user explicitly asks. Agents normally do not have sudo access. Prepare exact commands for the user and verify them with read-only checks.
@@ -46,6 +46,15 @@ The tone must be clear, grounded, practical, local, and personal. Avoid startup 
 | Legacy theme files | `assets/css/main.css`, `assets/scss/`, much of `assets/vendor/`, `forms/*.php` | Not the primary implementation for the redesigned staging site. Do not edit them unless the task specifically concerns the legacy site. PHP endpoints are blocked in the self-hosted Nginx configuration. |
 
 There is no application build step or package manager for the current site. The main frontend is plain HTML, CSS, and JavaScript.
+
+The Förderradar adds a focused static generator without changing the frontend stack.
+`data/promotions.json` is the source of truth. Do not manually edit generated radar
+blocks in `index.html`, `foerderungen.html`, or `assets/data/funding/` bundles.
+Use `scripts/funding/build.mjs --out DIRECTORY` to build a reviewable candidate.
+The authorized daily user-systemd workflow may verify official sources, discover
+programs, update funding data, test, publish to this Nginx root and commit its own
+changes without manual approval. See `docs/foerderradar.md` for operation and limits.
+Do not publish an ordinary local edit just because this automation has deployment permission.
 
 ## Page and script relationships
 

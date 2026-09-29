@@ -1,0 +1,14 @@
+{
+  "official_domains": ["noe.gv.at", "wirtschaftsagentur.at", "wirtschaftsagentur-burgenland.at", "aws.at", "ffg.at", "umweltfoerderung.at", "klimafonds.gv.at", "kmudigital.at", "transparenzportal.gv.at", "bmwet.gv.at", "bmluk.gv.at", "bmimi.gv.at"],
+  "catalogs": [
+    "https://www.noe.gv.at/noe/Digitalisierung/Foerderungen_Digitalisierung.html",
+    "https://wirtschaftsagentur.at/aktuelle-foerderungen-der-wirtschaftsagentur-wien/",
+    "https://wirtschaftsagentur-burgenland.at/foerderungen/gewerbe/",
+    "https://wirtschaftsagentur-burgenland.at/foerderungen/innovation/",
+    "https://www.aws.at/aws-digitalisierung/",
+    "https://www.ffg.at/thema/digitalisierung",
+    "https://www.ffg.at/alle-foerderungen-und-initiativen-im-ueberblick",
+    "https://www.umweltfoerderung.at/betriebe",
+    "https://www.klimafonds.gv.at/foerderungen/"
+  ]
+}

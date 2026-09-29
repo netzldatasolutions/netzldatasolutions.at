@@ -1,0 +1,2 @@
+# PDF guidelines are the only additional runtime dependency. HTML uses stdlib.
+pypdf==6.1.1

@@ -1,5 +1,13 @@
 # KI-Fördercheck
 
+> Historische Dokumentation. Seit dem Förderradar ersetzt `/foerderungen#projektcheck`
+> das Chat-Widget. Der neue Projektcheck läuft vollständig lokal und verwendet keine
+> OpenAI-API. Architektur und Betrieb: [foerderradar.md](foerderradar.md).
+> Der alte Backend-Endpunkt bleibt für bestehende Integrationen im Contact-Service
+> erhalten, wird aber von der Website nicht mehr aufgerufen. Die bisherigen Tests
+> bleiben erhalten. Bei einer späteren Abschaltung `FUNDING_CHAT_ENABLED=false`
+> setzen und den Contact-Service neu starten.
+
 Der KI-Fördercheck ist für `https://staging.netzldatasolutions.at` und `https://www.netzldatasolutions.at` vorgesehen.
 
 ## Architektur

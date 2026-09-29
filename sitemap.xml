@@ -7,6 +7,11 @@
   </url>
 
   <url>
+    <loc>https://www.netzldatasolutions.at/foerderungen</loc>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
     <loc>https://www.netzldatasolutions.at/impressum</loc>
     <priority>0.3</priority>
   </url>
