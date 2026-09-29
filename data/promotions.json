@@ -683,6 +683,168 @@
       ],
       "verified_at": "2026-09-29T11:32:58.300Z",
       "last_changed": "2026-09-29T11:32:58.300Z"
+    },
+    {
+      "id": "innovation-wien",
+      "name": "Förderung Innovation",
+      "provider": "Wirtschaftsagentur Wien",
+      "regions": [
+        "wien"
+      ],
+      "status": "open",
+      "funding_rate": null,
+      "max_funding": 300000,
+      "min_project_volume": 30000,
+      "max_project_volume": null,
+      "valid_from": "2024-01-01",
+      "valid_until": "2026-12-31",
+      "application_before_project_start": true,
+      "company_sizes": [
+        "epu",
+        "micro",
+        "small",
+        "medium"
+      ],
+      "eligible_topics": [
+        "software",
+        "automation",
+        "data"
+      ],
+      "conditions": [
+        "Für bestehende KMU und Gründer*innen in Wien, grundsätzlich aus allen Branchen.",
+        "Sie müssen ein innovatives Produkt, eine Technologie oder Dienstleistung entwickeln beziehungsweise eine neue Technologie einführen. Das Vorhaben muss vom Tagesgeschäft abgegrenzt sein; laufende Betriebskosten sind ausgeschlossen.",
+        "Starten und investieren Sie erst nach vollständiger Einreichung.",
+        "Förderquote: 45% für kleine Unternehmen, 35 % für mittlere Unternehmen. Die konkrete beihilferechtliche Grundlage ist zu berücksichtigen; keine pauschale Förderberechnung.",
+        "Anschaffungen unter 200 Euro können nicht abgerechnet werden.",
+        "Maximale Projektdauer: zwei Jahre. Die Förderempfehlung erfolgt durch eine unabhängige Jury.",
+        "Nächster verbleibender Einreichstichtag: 31. Dezember 2026.",
+        "Frauenbonus: 10.000 Euro bei nachweislicher Leitung durch eine dafür qualifizierte Frau. Gründungsbonus: 5.000 Euro bei Unternehmensgründung im Zuge des Vorhabens. Die Programmseite nennt insgesamt maximal 300.000 Euro pro Vorhaben.",
+        "Eine kostenlose Förderberatung wird angeboten. Für die Einreichung werden insbesondere Förderantrag, Antragsbestätigung, De-minimis-Erklärung, letzter Jahresabschluss beziehungsweise Einnahmen-Ausgaben-Rechnung und Lebensläufe der Projektleitung verlangt.",
+        "Beihilferechtliche Grundlagen: AGVO Artikel 22, 25, 28, 29 und De-minimis."
+      ],
+      "cost_basis": "Projektbezogene Personal- und externe Dienstleistungskosten, insbesondere Beratung und Entwicklung, sowie notwendige Hardware, Maschinen, Geräte, Software, Lizenzen und Sach- und Materialkosten. Laufender Betrieb und Anschaffungen unter 200 Euro sind ausgeschlossen.",
+      "summary": "Entwickeln Sie innovative Software, digitale Dienstleistungen oder neue Technologien für Ihr Wiener Unternehmen.",
+      "calculation_allowed": false,
+      "relevance": "conditional",
+      "relevance_reason": "NDS kann innovative Software, Schnittstellen und automatisierte Datenverarbeitung als externe Entwicklungsleistung unterstützen. Voraussetzung ist ein eigenständiges Innovationsvorhaben; gewöhnliche laufende IT-Leistungen reichen nicht aus.",
+      "confidence": "medium",
+      "uncertainty": [
+        "Die verlinkte Downloadansicht lieferte keine auswertbaren Richtlinientexte. Die Bewertung beruht auf der ausführlichen öffentlichen Programmseite; zusätzliche Kostenlimits und die konkrete beihilferechtliche Zuordnung sind daraus nicht abschließend ersichtlich."
+      ],
+      "sources": [
+        "https://wirtschaftsagentur.at/aktuelle-foerderungen-der-wirtschaftsagentur-wien/foerderung-innovation/",
+        "https://wirtschaftsagentur.at/geschichten-aus-wien/talentir-eine-digitale-revolution-fuer-die-kreativwirtschaft-254/",
+        "https://wirtschaftsagentur.at/aktuelle-foerderungen-der-wirtschaftsagentur-wien/"
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "name",
+            "provider",
+            "regions",
+            "company_sizes",
+            "conditions"
+          ],
+          "source": "https://wirtschaftsagentur.at/aktuelle-foerderungen-der-wirtschaftsagentur-wien/foerderung-innovation/",
+          "quote": "Mit der Förderung Innovation werden bestehende Klein- und Mittelunternehmen (KMU) aller Branchen sowie Gründer*innen in Wien gefördert."
+        },
+        {
+          "fields": [
+            "provider",
+            "application_before_project_start",
+            "conditions"
+          ],
+          "source": "https://wirtschaftsagentur.at/aktuelle-foerderungen-der-wirtschaftsagentur-wien/foerderung-innovation/",
+          "quote": "Investieren Sie erst, wenn Sie vollständig eingereicht haben. Denn die Wirtschaftsagentur Wien fördert nur Projekte, die erst nach der Einreichung starten."
+        },
+        {
+          "fields": [
+            "max_funding",
+            "min_project_volume",
+            "conditions"
+          ],
+          "source": "https://wirtschaftsagentur.at/aktuelle-foerderungen-der-wirtschaftsagentur-wien/foerderung-innovation/",
+          "quote": "Maximale Fördersumme:\n300.000 Euro pro Vorhaben\nFörderquote:\n45% für kleine Unternehmen (KU), 35 % für mittlere Unternehmen (MU)\nMindestprojektgröße:\n30.000 Euro"
+        },
+        {
+          "fields": [
+            "status",
+            "valid_from",
+            "valid_until",
+            "conditions"
+          ],
+          "source": "https://wirtschaftsagentur.at/aktuelle-foerderungen-der-wirtschaftsagentur-wien/foerderung-innovation/",
+          "quote": "Fristen und Einreichung\nEinreichzeitraum:1. Jänner 2024 bis 31. Dezember 2026\nEinreichstichtage:31. Dezember 2026\nJetzt einreichen!"
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://wirtschaftsagentur.at/aktuelle-foerderungen-der-wirtschaftsagentur-wien/foerderung-innovation/",
+          "quote": "Möchten Sie in Ihrem Unternehmen ein neues Produkt entwickeln oder eine neue Technologie einführen? Mit der Förderung Innovation unterstützen wir kleine und mittlere Unternehmen (KMU) aller Branchen bei der Entwicklung innovativer Produkte, Technologien und Dienstleistungen. Kontaktieren Sie unser Team, um eine kostenlose Beratung zu vereinbaren."
+        },
+        {
+          "fields": [
+            "cost_basis",
+            "eligible_topics"
+          ],
+          "source": "https://wirtschaftsagentur.at/aktuelle-foerderungen-der-wirtschaftsagentur-wien/foerderung-innovation/",
+          "quote": "Förderbare Kosten:\nKosten für Personal und externe Dienstleistungen, für die Anschaffung notwendiger Hardware, Maschinen, Geräte, für Software und Lizenzen und Sach- und Materialkosten."
+        },
+        {
+          "fields": [
+            "cost_basis",
+            "conditions"
+          ],
+          "source": "https://wirtschaftsagentur.at/aktuelle-foerderungen-der-wirtschaftsagentur-wien/foerderung-innovation/",
+          "quote": "In der Förderung Innovation werden zum Beispiel Personalkosten, Kosten für Beratungs- und Entwicklungsarbeiten, für die Anschaffung notwendiger Hardware und Software, Maschinen, Geräte, Anlagen und Lizenzen gefördert. Wir fördern Vorhaben, die vom üblichen Tagesgeschäft als Projekt abgegrenzt werden können. Die Förderung darf nicht die Kosten Ihres regulären Betriebs tragen."
+        },
+        {
+          "fields": [
+            "conditions",
+            "cost_basis"
+          ],
+          "source": "https://wirtschaftsagentur.at/aktuelle-foerderungen-der-wirtschaftsagentur-wien/foerderung-innovation/",
+          "quote": "Kosten für Anschaffungen unter 200 Euro können Sie bei der Endabrechnung Ihres Projekts nicht geltend machen."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://wirtschaftsagentur.at/aktuelle-foerderungen-der-wirtschaftsagentur-wien/foerderung-innovation/",
+          "quote": "Maximale Projektdauer:\n2 Jahre\nBewertung:\nDie Bewertung Ihrer Einreichung und Empfehlung Ihres Vorhabens zur Förderung erfolgt durch eine unabhängige Jury."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://wirtschaftsagentur.at/aktuelle-foerderungen-der-wirtschaftsagentur-wien/foerderung-innovation/",
+          "quote": "Frauenbonus: 10.000 Euro. Gründungsbonus: 5.000 Euro. Den Frauenbonus erhalten Sie, wenn das Vorhaben nachweislich von einer dafür qualifizierten Frau geleitet wird. Wenn im Zuge des Vorhabens ein Unternehmen gegründet wird, zahlen wir einen Gründungsbonus aus."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://wirtschaftsagentur.at/aktuelle-foerderungen-der-wirtschaftsagentur-wien/foerderung-innovation/",
+          "quote": "Notwendig sind ein vollständig ausgefüllter Förderantrag und eine Antragsbestätigung. Zusätzlich benötigen wir eine De-minimis-Erklärung, einen letztgültigen Jahresabschluss bzw. Einnahmen-Ausgaben-Rechnung sowie Lebensläufe von der Projektleitung.\nEuropäische beihilferechtliche Grundlage:\nAGVO Artikel 22, 25, 28, 29 & De-minimis"
+        },
+        {
+          "fields": [
+            "eligible_topics"
+          ],
+          "source": "https://wirtschaftsagentur.at/geschichten-aus-wien/talentir-eine-digitale-revolution-fuer-die-kreativwirtschaft-254/",
+          "quote": "Was früher Excel-Listen, Mail-Chains und manuelle Freigaben waren, läuft heute automatisch: Rechnungen, Steuern, Währungsumrechnung und Payouts in einem einzigen Prozess."
+        },
+        {
+          "fields": [
+            "eligible_topics"
+          ],
+          "source": "https://wirtschaftsagentur.at/geschichten-aus-wien/talentir-eine-digitale-revolution-fuer-die-kreativwirtschaft-254/",
+          "quote": "Leistungen der Wirtschaftsagentur Wien\nGefördert in der Förderung Innovation"
+        }
+      ],
+      "verified_at": "2026-09-29T12:05:30.189Z",
+      "last_changed": "2026-09-29T12:05:30.189Z"
     }
   ]
 }

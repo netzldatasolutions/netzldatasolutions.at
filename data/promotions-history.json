@@ -89,5 +89,137 @@
       "https://www.klimafonds.gv.at/wp-content/uploads/2026/06/Leitfaden-Energiemanagement-Betriebe.pdf",
       "https://www.umweltfoerderung.at/betriebe/energiemanagement-fuer-betriebe"
     ]
+  },
+  {
+    "at": "2026-09-29T12:05:30.189Z",
+    "id": "innovation-wien",
+    "summary": "Erstmals anhand offizieller Quellen erfasst.",
+    "changes": {
+      "id": {
+        "from": null,
+        "to": "innovation-wien"
+      },
+      "name": {
+        "from": null,
+        "to": "Förderung Innovation"
+      },
+      "provider": {
+        "from": null,
+        "to": "Wirtschaftsagentur Wien"
+      },
+      "regions": {
+        "from": null,
+        "to": [
+          "wien"
+        ]
+      },
+      "status": {
+        "from": null,
+        "to": "open"
+      },
+      "funding_rate": {
+        "from": null,
+        "to": null
+      },
+      "max_funding": {
+        "from": null,
+        "to": 300000
+      },
+      "min_project_volume": {
+        "from": null,
+        "to": 30000
+      },
+      "max_project_volume": {
+        "from": null,
+        "to": null
+      },
+      "valid_from": {
+        "from": null,
+        "to": "2024-01-01"
+      },
+      "valid_until": {
+        "from": null,
+        "to": "2026-12-31"
+      },
+      "application_before_project_start": {
+        "from": null,
+        "to": true
+      },
+      "company_sizes": {
+        "from": null,
+        "to": [
+          "epu",
+          "micro",
+          "small",
+          "medium"
+        ]
+      },
+      "eligible_topics": {
+        "from": null,
+        "to": [
+          "software",
+          "automation",
+          "data"
+        ]
+      },
+      "conditions": {
+        "from": null,
+        "to": [
+          "Für bestehende KMU und Gründer*innen in Wien, grundsätzlich aus allen Branchen.",
+          "Sie müssen ein innovatives Produkt, eine Technologie oder Dienstleistung entwickeln beziehungsweise eine neue Technologie einführen. Das Vorhaben muss vom Tagesgeschäft abgegrenzt sein; laufende Betriebskosten sind ausgeschlossen.",
+          "Starten und investieren Sie erst nach vollständiger Einreichung.",
+          "Förderquote: 45% für kleine Unternehmen, 35 % für mittlere Unternehmen. Die konkrete beihilferechtliche Grundlage ist zu berücksichtigen; keine pauschale Förderberechnung.",
+          "Anschaffungen unter 200 Euro können nicht abgerechnet werden.",
+          "Maximale Projektdauer: zwei Jahre. Die Förderempfehlung erfolgt durch eine unabhängige Jury.",
+          "Nächster verbleibender Einreichstichtag: 31. Dezember 2026.",
+          "Frauenbonus: 10.000 Euro bei nachweislicher Leitung durch eine dafür qualifizierte Frau. Gründungsbonus: 5.000 Euro bei Unternehmensgründung im Zuge des Vorhabens. Die Programmseite nennt insgesamt maximal 300.000 Euro pro Vorhaben.",
+          "Eine kostenlose Förderberatung wird angeboten. Für die Einreichung werden insbesondere Förderantrag, Antragsbestätigung, De-minimis-Erklärung, letzter Jahresabschluss beziehungsweise Einnahmen-Ausgaben-Rechnung und Lebensläufe der Projektleitung verlangt.",
+          "Beihilferechtliche Grundlagen: AGVO Artikel 22, 25, 28, 29 und De-minimis."
+        ]
+      },
+      "cost_basis": {
+        "from": null,
+        "to": "Projektbezogene Personal- und externe Dienstleistungskosten, insbesondere Beratung und Entwicklung, sowie notwendige Hardware, Maschinen, Geräte, Software, Lizenzen und Sach- und Materialkosten. Laufender Betrieb und Anschaffungen unter 200 Euro sind ausgeschlossen."
+      },
+      "summary": {
+        "from": null,
+        "to": "Entwickeln Sie innovative Software, digitale Dienstleistungen oder neue Technologien für Ihr Wiener Unternehmen."
+      },
+      "calculation_allowed": {
+        "from": null,
+        "to": false
+      },
+      "relevance": {
+        "from": null,
+        "to": "conditional"
+      },
+      "relevance_reason": {
+        "from": null,
+        "to": "NDS kann innovative Software, Schnittstellen und automatisierte Datenverarbeitung als externe Entwicklungsleistung unterstützen. Voraussetzung ist ein eigenständiges Innovationsvorhaben; gewöhnliche laufende IT-Leistungen reichen nicht aus."
+      },
+      "confidence": {
+        "from": null,
+        "to": "medium"
+      },
+      "uncertainty": {
+        "from": null,
+        "to": [
+          "Die verlinkte Downloadansicht lieferte keine auswertbaren Richtlinientexte. Die Bewertung beruht auf der ausführlichen öffentlichen Programmseite; zusätzliche Kostenlimits und die konkrete beihilferechtliche Zuordnung sind daraus nicht abschließend ersichtlich."
+        ]
+      },
+      "sources": {
+        "from": null,
+        "to": [
+          "https://wirtschaftsagentur.at/aktuelle-foerderungen-der-wirtschaftsagentur-wien/foerderung-innovation/",
+          "https://wirtschaftsagentur.at/geschichten-aus-wien/talentir-eine-digitale-revolution-fuer-die-kreativwirtschaft-254/",
+          "https://wirtschaftsagentur.at/aktuelle-foerderungen-der-wirtschaftsagentur-wien/"
+        ]
+      }
+    },
+    "sources": [
+      "https://wirtschaftsagentur.at/aktuelle-foerderungen-der-wirtschaftsagentur-wien/foerderung-innovation/",
+      "https://wirtschaftsagentur.at/geschichten-aus-wien/talentir-eine-digitale-revolution-fuer-die-kreativwirtschaft-254/",
+      "https://wirtschaftsagentur.at/aktuelle-foerderungen-der-wirtschaftsagentur-wien/"
+    ]
   }
 ]
