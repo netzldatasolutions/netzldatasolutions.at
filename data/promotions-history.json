@@ -724,5 +724,67 @@
       "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={c61e17cd-c4c3-40a1-9a30-9506b988b838}",
       "https://wirtschaftsagentur.at/geschichten-aus-wien/talentir-eine-digitale-revolution-fuer-die-kreativwirtschaft-254/"
     ]
+  },
+  {
+    "at": "2026-10-02T04:31:46.694Z",
+    "id": "digi4wirtschaft-noe",
+    "summary": "Aktualisiert: Status, Fördergegenstände, Bedingungen, Programminformationen.",
+    "changes": {
+      "status": {
+        "from": "upcoming",
+        "to": "open"
+      },
+      "eligible_topics": {
+        "from": [
+          "automation",
+          "data",
+          "software",
+          "ai"
+        ],
+        "to": [
+          "automation",
+          "data",
+          "software",
+          "ai",
+          "energy"
+        ]
+      },
+      "conditions": {
+        "from": [
+          "Antrag vor Projektbeginn und vor Bestellung oder Beauftragung.",
+          "Aktive Gewerbeberechtigung, wirtschaftlicher Mittelpunkt und mindestens zwei Jahre Tätigkeit in Niederösterreich.",
+          "Gezielte Datennutzung oder Datenintegration erforderlich. Reine Insellösungen reichen nicht aus.",
+          "Juryentscheidung und verfügbares Budget maßgeblich. Grundsätzlich zwölf Monate für die Umsetzung."
+        ],
+        "to": [
+          "Sie müssen den Antrag mit Projektbeschreibung vor Projektbeginn und vor verbindlichen Bestellungen einreichen. Die Fachjury entscheidet im Rahmen des verfügbaren Budgets.",
+          "Antragsberechtigt sind gewerbliche Unternehmen sowie Tourismus- und Freizeitunternehmen der genannten Branchen. Erforderlich sind eine aktive Gewerbeberechtigung am Investitionsstandort, der wirtschaftliche Mittelpunkt und mindestens zwei Jahre wirtschaftliche Tätigkeit in Niederösterreich. Ausgeschlossen sind insbesondere Kredit- und Versicherungsinstitute, Forschungseinrichtungen, gemeinnützige Organisationen, bestimmte bundesbeherrschte Unternehmen und die in der Richtlinie genannten Agrar- und Fischereibereiche.",
+          "Bestehende digitale Daten müssen in betriebliche Prozesse integriert werden. Datenmanagement und Analyse müssen nachweisbar sein. Reine Insellösungen, branchenübliche Standardlösungen, IT-Grundausstattung, Anlagenautomatisierung, Ersatzinvestitionen und reine Konzepte sind ausgeschlossen.",
+          "Softwarelizenzen und Abonnements sind für 36 Monate förderbar. Hardware muss am niederösterreichischen Betriebsstandort eingesetzt werden. Nicht förderbar sind insbesondere Leasing und Mietkauf, gebrauchte Wirtschaftsgüter, Rechnungen unter 200 Euro ohne Umsatzsteuer und Barzahlungen über 5.000 Euro. Bei Vorsteuerabzugsberechtigung ist die Umsatzsteuer ausgeschlossen.",
+          "Es wird ein Vorhaben pro Unternehmen gefördert. Die Umsetzung erfolgt grundsätzlich innerhalb von zwölf Monaten. Verlängerungen müssen beantragt und genehmigt werden.",
+          "Die Förderung unterliegt den De-minimis-Regeln. Eine Kombination mit anderen Förderschienen außerhalb des Impulsprogramms ist ausgeschlossen. Eine NÖBEG-Haftung kann ergänzend möglich sein."
+        ]
+      },
+      "cost_basis": {
+        "from": "Anerkannte Investitionskosten für Software, Hardware und externe Umsetzung. Eine interne Personalkostenpauschale ist laut Richtlinie möglich.",
+        "to": "Anerkannte Investitionen in Software, Daten, Lizenzen, Abonnements und Hardware sowie externe Umsetzungsleistungen wie Schnittstellenentwicklung. Interne Personalkosten werden pauschal mit 10 % der Anschaffungs- und Investitionskosten berücksichtigt."
+      },
+      "summary": {
+        "from": "Vorhandene Daten verbinden und für Abläufe, Auswertungen oder KI nutzen.",
+        "to": "Sie verbinden bestehende digitale Daten und nutzen sie für betriebliche Abläufe, Auswertungen, KI oder Energiesteuerung."
+      },
+      "calculation_allowed": {
+        "from": true,
+        "to": false
+      },
+      "relevance_reason": {
+        "from": "Für verbundene Datenquellen, automatisierte Berichte, Schnittstellen und datenbasierte Abläufe.",
+        "to": "Datenintegration, Schnittstellen, automatisierte Auswertungen und datenbasierte Energieoptimierung sind unmittelbar förderrelevante Projektinhalte."
+      }
+    },
+    "sources": [
+      "https://www.noe.gv.at/noe/Wirtschaft-Tourismus-Technologie/Impulsprogramm_digi4Wirtschaft.html",
+      "https://www.noe.gv.at/noe/Wirtschaft-Tourismus-Technologie/Programmdokument_digi4wirtschaft_v1.05.pdf"
+    ]
   }
 ]

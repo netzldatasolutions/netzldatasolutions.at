@@ -8,7 +8,7 @@
       "regions": [
         "noe"
       ],
-      "status": "upcoming",
+      "status": "open",
       "funding_rate": 20,
       "max_funding": 25000,
       "min_project_volume": 5000,
@@ -27,19 +27,22 @@
         "automation",
         "data",
         "software",
-        "ai"
+        "ai",
+        "energy"
       ],
       "conditions": [
-        "Antrag vor Projektbeginn und vor Bestellung oder Beauftragung.",
-        "Aktive Gewerbeberechtigung, wirtschaftlicher Mittelpunkt und mindestens zwei Jahre Tätigkeit in Niederösterreich.",
-        "Gezielte Datennutzung oder Datenintegration erforderlich. Reine Insellösungen reichen nicht aus.",
-        "Juryentscheidung und verfügbares Budget maßgeblich. Grundsätzlich zwölf Monate für die Umsetzung."
+        "Sie müssen den Antrag mit Projektbeschreibung vor Projektbeginn und vor verbindlichen Bestellungen einreichen. Die Fachjury entscheidet im Rahmen des verfügbaren Budgets.",
+        "Antragsberechtigt sind gewerbliche Unternehmen sowie Tourismus- und Freizeitunternehmen der genannten Branchen. Erforderlich sind eine aktive Gewerbeberechtigung am Investitionsstandort, der wirtschaftliche Mittelpunkt und mindestens zwei Jahre wirtschaftliche Tätigkeit in Niederösterreich. Ausgeschlossen sind insbesondere Kredit- und Versicherungsinstitute, Forschungseinrichtungen, gemeinnützige Organisationen, bestimmte bundesbeherrschte Unternehmen und die in der Richtlinie genannten Agrar- und Fischereibereiche.",
+        "Bestehende digitale Daten müssen in betriebliche Prozesse integriert werden. Datenmanagement und Analyse müssen nachweisbar sein. Reine Insellösungen, branchenübliche Standardlösungen, IT-Grundausstattung, Anlagenautomatisierung, Ersatzinvestitionen und reine Konzepte sind ausgeschlossen.",
+        "Softwarelizenzen und Abonnements sind für 36 Monate förderbar. Hardware muss am niederösterreichischen Betriebsstandort eingesetzt werden. Nicht förderbar sind insbesondere Leasing und Mietkauf, gebrauchte Wirtschaftsgüter, Rechnungen unter 200 Euro ohne Umsatzsteuer und Barzahlungen über 5.000 Euro. Bei Vorsteuerabzugsberechtigung ist die Umsatzsteuer ausgeschlossen.",
+        "Es wird ein Vorhaben pro Unternehmen gefördert. Die Umsetzung erfolgt grundsätzlich innerhalb von zwölf Monaten. Verlängerungen müssen beantragt und genehmigt werden.",
+        "Die Förderung unterliegt den De-minimis-Regeln. Eine Kombination mit anderen Förderschienen außerhalb des Impulsprogramms ist ausgeschlossen. Eine NÖBEG-Haftung kann ergänzend möglich sein."
       ],
-      "cost_basis": "Anerkannte Investitionskosten für Software, Hardware und externe Umsetzung. Eine interne Personalkostenpauschale ist laut Richtlinie möglich.",
-      "summary": "Vorhandene Daten verbinden und für Abläufe, Auswertungen oder KI nutzen.",
-      "calculation_allowed": true,
+      "cost_basis": "Anerkannte Investitionen in Software, Daten, Lizenzen, Abonnements und Hardware sowie externe Umsetzungsleistungen wie Schnittstellenentwicklung. Interne Personalkosten werden pauschal mit 10 % der Anschaffungs- und Investitionskosten berücksichtigt.",
+      "summary": "Sie verbinden bestehende digitale Daten und nutzen sie für betriebliche Abläufe, Auswertungen, KI oder Energiesteuerung.",
+      "calculation_allowed": false,
       "relevance": "direct",
-      "relevance_reason": "Für verbundene Datenquellen, automatisierte Berichte, Schnittstellen und datenbasierte Abläufe.",
+      "relevance_reason": "Datenintegration, Schnittstellen, automatisierte Auswertungen und datenbasierte Energieoptimierung sind unmittelbar förderrelevante Projektinhalte.",
       "confidence": "high",
       "uncertainty": [],
       "sources": [
@@ -54,7 +57,22 @@
             "valid_from"
           ],
           "source": "https://www.noe.gv.at/noe/Wirtschaft-Tourismus-Technologie/Impulsprogramm_digi4Wirtschaft.html",
-          "quote": "Beantragungen für die Förderschiene „digi Investition“ sind ab 01.10.2026 09:00 möglich.\nMit digi4Wirtschaft u"
+          "quote": "Impulsprogramm: digi4Wirtschaft (ab 01.10.2026)\nBeantragungen für die Förderschiene „digi Investition“ sind ab 01.10.2026 09:00 möglich."
+        },
+        {
+          "fields": [
+            "status",
+            "valid_until"
+          ],
+          "source": "https://www.noe.gv.at/noe/Wirtschaft-Tourismus-Technologie/Programmdokument_digi4wirtschaft_v1.05.pdf",
+          "quote": "8) Das Impulsprogramm digi Investition: data steht für Projekteinreichungen ab Veröffentlichung des\nImpulsprogramms bis zum 31.12.2026 (beziehungsweise bis zur Ausschöpfung der budgetären Mittel)\noffen."
+        },
+        {
+          "fields": [
+            "provider"
+          ],
+          "source": "https://www.noe.gv.at/noe/Wirtschaft-Tourismus-Technologie/Impulsprogramm_digi4Wirtschaft.html",
+          "quote": "Das Impulsprogramm digi4Wirtschaft, finanziert vom Land NÖ und der Wirtschaftskammer NÖ, dient zur Umsetzung eines Digitalisierungsvorhabens in einem niederösterreichischen Unternehmen."
         },
         {
           "fields": [
@@ -62,7 +80,14 @@
             "max_funding"
           ],
           "source": "https://www.noe.gv.at/noe/Wirtschaft-Tourismus-Technologie/Impulsprogramm_digi4Wirtschaft.html",
-          "quote": "Die Förderung beträgt 20 % der förderbaren Projektkosten, maximal 25.000 Euro pro Unternehmen.\nEntscheiden"
+          "quote": "Die Förderung beträgt 20 % der förderbaren Projektkosten, maximal 25.000 Euro pro Unternehmen."
+        },
+        {
+          "fields": [
+            "min_project_volume"
+          ],
+          "source": "https://www.noe.gv.at/noe/Wirtschaft-Tourismus-Technologie/Programmdokument_digi4wirtschaft_v1.05.pdf",
+          "quote": "30) Die förderbaren Projektkosten umfassen mindestens € 5.000, –."
         },
         {
           "fields": [
@@ -71,14 +96,7 @@
             "conditions"
           ],
           "source": "https://www.noe.gv.at/noe/Wirtschaft-Tourismus-Technologie/Impulsprogramm_digi4Wirtschaft.html",
-          "quote": "Gefördert werden Unternehmen der gewerblichen Wirtschaft sowie der Tourismus- und Freizeitwirtschaft aus den Bereichen Verkehr, Handel, Dienstleistungen, Industrie und Produktion.\nVoraussetzung ist, dass das Unternehmen\ndas Digitalisierungsvorhaben an einem Betriebsstandort in Niederösterreich umsetzt,\ndort über eine aktive Gewerbeberechtigung verfügt,\nseinen wirtschaftlichen Mittelpunkt in Niederösterreich hat und\nseit mindestens zwei Jahren in Niederösterreich wirtschaftlich tätig ist.\nWeitere Voraussetzungen und allfällige Ausschlüsse sind dem Programmdokument zu entnehmen.\nWie bekomme ich die Förderung?\n1. Digitalisierungsvorhaben vorbereiten\nBeschreiben Sie"
-        },
-        {
-          "fields": [
-            "valid_until"
-          ],
-          "source": "https://www.noe.gv.at/noe/Wirtschaft-Tourismus-Technologie/Impulsprogramm_digi4Wirtschaft.html",
-          "quote": "längstens bis 31. Dezember 2026"
+          "quote": "Gefördert werden Unternehmen der gewerblichen Wirtschaft sowie der Tourismus- und Freizeitwirtschaft aus den Bereichen Verkehr, Handel, Dienstleistungen, Industrie und Produktion.\nVoraussetzung ist, dass das Unternehmen\ndas Digitalisierungsvorhaben an einem Betriebsstandort in Niederösterreich umsetzt,\ndort über eine aktive Gewerbeberechtigung verfügt,\nseinen wirtschaftlichen Mittelpunkt in Niederösterreich hat und\nseit mindestens zwei Jahren in Niederösterreich wirtschaftlich tätig ist."
         },
         {
           "fields": [
@@ -86,47 +104,118 @@
             "conditions"
           ],
           "source": "https://www.noe.gv.at/noe/Wirtschaft-Tourismus-Technologie/Impulsprogramm_digi4Wirtschaft.html",
-          "quote": "Der Förderantrag muss vor Beginn des Vorhabens eingebracht werden. Vor Antragstellung dürfen daher insbesondere noch keine Bestellungen oder Beauftragungen für das beantragte Vorhaben erfolgen.\nWie werden die Projekte au"
+          "quote": "Der Förderantrag muss vor Beginn des Vorhabens eingebracht werden. Vor Antragstellung dürfen daher insbesondere noch keine Bestellungen oder Beauftragungen für das beantragte Vorhaben erfolgen."
         },
         {
           "fields": [
-            "min_project_volume"
+            "conditions"
           ],
-          "source": "https://www.noe.gv.at/noe/Wirtschaft-Tourismus-Technologie/Programmdokument_digi4wirtschaft_v1.05.pdf",
-          "quote": "30) Die förderbaren Projektkosten umfassen mindestens € 5.000, –.\n31) Neben de"
+          "source": "https://www.noe.gv.at/noe/Wirtschaft-Tourismus-Technologie/Impulsprogramm_digi4Wirtschaft.html",
+          "quote": "Die Förderentscheidung erfolgt auf Basis der fachlichen Bewertung und im Rahmen der verfügbaren budgetären Mittel von insgesamt 2 Millionen Euro."
         },
         {
           "fields": [
             "eligible_topics"
           ],
           "source": "https://www.noe.gv.at/noe/Wirtschaft-Tourismus-Technologie/Programmdokument_digi4wirtschaft_v1.05.pdf",
-          "quote": "21) Dieses Impulsprogramm zielt darauf ab, Unternehmen in Niederösterreich bei der wertschöpfenden\nNutzung von Daten zu unterstützen. Es werden Projekte gefördert, die den Aufbau und die Optimierung\nvon Dateninfrastrukturen, die Integration verschiedener Datenquellen und die Nutzung großer\nDatenmengen ermöglichen sollen. Dabei sollen auch Technologien wie Künstliche Intelligenz (KI)\ngenutzt werden, um Entwicklungen zu erkennen und Prozesse nachhaltig zu verbessern. Gleichzeitig\nsollte im Unternehmen auch Augenmerk auf Datene"
+          "quote": "Es werden Projekte gefördert, die den Aufbau und die Optimierung\nvon Dateninfrastrukturen, die Integration verschiedener Datenquellen und die Nutzung großer\nDatenmengen ermöglichen sollen. Dabei sollen auch Technologien wie Künstliche Intelligenz (KI)\ngenutzt werden, um Entwicklungen zu erkennen und Prozesse nachhaltig zu verbessern."
+        },
+        {
+          "fields": [
+            "eligible_topics"
+          ],
+          "source": "https://www.noe.gv.at/noe/Wirtschaft-Tourismus-Technologie/Programmdokument_digi4wirtschaft_v1.05.pdf",
+          "quote": "Automatisierte Hinweise machen Abweichungen beim Baufortschritt, der\nMaterialverfügbarkeit oder der Produktivität früh sichtbar und unterstützen die Bauleitung\nund die Disposition bei Gegenmaßnahmen."
+        },
+        {
+          "fields": [
+            "eligible_topics"
+          ],
+          "source": "https://www.noe.gv.at/noe/Wirtschaft-Tourismus-Technologie/Programmdokument_digi4wirtschaft_v1.05.pdf",
+          "quote": "o Energie- und Ressourcenoptimierung durch Prognosen und Lastmanagement\nEin Produktionsunternehmen bündelt Energiedaten aus Haupt- und Unterzählern mit\nAnlagenzuständen, Produktionsplanung und Gebäudetechnik in einem gemeinsamen\nDatenmodell. Modelle prognostizieren Lastspitzen, Kostenfenster und Abweichungen."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.noe.gv.at/noe/Wirtschaft-Tourismus-Technologie/Programmdokument_digi4wirtschaft_v1.05.pdf",
+          "quote": "22) Eine wesentliche Voraussetzung für die Förderung ist die Nutzung bereits bestehender digitaler Daten\nund die Integration der geförderten Investitionen in die Arbeits- und Wertschöpfungsprozesse der\nUnternehmen. Die Projekte sollen dazu beitragen, datengetriebene Arbeitsabläufe zu etablieren, die\nEffizienz zu steigern und einen Mehrwert für das Unternehmen sowie dessen Stakeholder zu schaffen.\nDie Nutzung moderner Datenmanagement- und Analysetools muss klar nachweisbar und Bestandteil\ndes Projektvorhabens sein."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.noe.gv.at/noe/Wirtschaft-Tourismus-Technologie/Programmdokument_digi4wirtschaft_v1.05.pdf",
+          "quote": "o Anschaffungen oder Erweiterungen von CRM- oder ERP-Systemen (als Insellösung)\no Zukauf von Daten ohne Integration in die eigenen Geschäftsprozesse und Verschneidung mit\ninternen Daten\no Aus Branchensicht dem Stand der Technik entsprechende Standardlösungen\no Hard- und Software, Lizenzen oder Abonnements (z.B. Large-Language-Modelle) als\nStand-alone-Lösung ohne prozessuale Einbindung\no Projekte bzw. Leistungen, die ausschließlich die Erstellung eines Digitalisierungskonzepts zum\nInhalt haben"
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.noe.gv.at/noe/Wirtschaft-Tourismus-Technologie/Programmdokument_digi4wirtschaft_v1.05.pdf",
+          "quote": "o IT-Grundausstattung, z.B. Scanner, Kopierer, VOIP-Telefonanlagen, Netzwerkausstattung, Internet-\nInfrastruktur, Verkabelungen, Betriebssysteme, Serverlizenzen, Standardsoftware wie MS Office,\nFirewall, Virenschutz, Back-Up Server, …\no Investitionen in Anlagenautomatisierungen"
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.noe.gv.at/noe/Wirtschaft-Tourismus-Technologie/Programmdokument_digi4wirtschaft_v1.05.pdf",
+          "quote": "28) Nicht antragsberechtigt sind jedenfalls:\no Kreditinstitute\no Versicherungsinstitute\no Forschungseinrichtungen\no Unternehmen, an denen der Bund mit mindestens 50 % des Stamm-, Grund- oder Eigenkapitals\nbeteiligt ist oder die der Bund allein oder gemeinsam mit anderen Gebietskörperschaften betreibt,\nsowie Unternehmen, die der Bund durch finanzielle oder sonstige wirtschaftliche oder\norganisatorische Maßnahmen tatsächlich beherrscht\no Unternehmen in den Bereichen Fischerei und Aquakultur, Primärerzeugung landwirtschaftlicher\nErzeugnisse sowie Verarbeitung und Vermarktung landwirtschaftlicher Erzeugnisse gemäß DeM-\nVO 1 Abs. 1\no Gemeinnützige Organisationen"
         },
         {
           "fields": [
             "cost_basis",
-            "conditions"
+            "conditions",
+            "eligible_topics"
           ],
           "source": "https://www.noe.gv.at/noe/Wirtschaft-Tourismus-Technologie/Programmdokument_digi4wirtschaft_v1.05.pdf",
-          "quote": "34) Förderbar sind für die Umsetzung des Vorhabens essentielle:\no Anschaffungen und Investitionen in\n▪ Software (Investition bzw. Daten/Lizenzen/Abonnement für 36 Monate)\n▪ Hardware (nur an einem niederösterreichischen Betriebsstandort)\n▪ Externe Dienstleistungen (z.B. Schnittstellendefinition, Schnittstellenentwicklung,\nZukauf von externen Daten wie Kundenströme, etc.).\no Personalkosten als Pauschale in Höhe von 10 % der Anschaffungs- und Investitionskosten\n(umfasst ausschließlich interne Personalkosten des antragstellenden Unternehmens im\nZuge der Projektumsetzung)\nNicht-förderbare Kosten\n35) Nicht förderbar sind:\no Rechnungen, die nicht auf die Förderungswerberinnen und Förderungswerber lauten\no Zahlungen, die nicht von Förderungswerberinnen und Förderungsw"
+          "quote": "34) Förderbar sind für die Umsetzung des Vorhabens essentielle:\no Anschaffungen und Investitionen in\n▪ Software (Investition bzw. Daten/Lizenzen/Abonnement für 36 Monate)\n▪ Hardware (nur an einem niederösterreichischen Betriebsstandort)\n▪ Externe Dienstleistungen (z.B. Schnittstellendefinition, Schnittstellenentwicklung,\nZukauf von externen Daten wie Kundenströme, etc.).\no Personalkosten als Pauschale in Höhe von 10 % der Anschaffungs- und Investitionskosten\n(umfasst ausschließlich interne Personalkosten des antragstellenden Unternehmens im\nZuge der Projektumsetzung)"
         },
         {
           "fields": [
             "conditions"
           ],
           "source": "https://www.noe.gv.at/noe/Wirtschaft-Tourismus-Technologie/Programmdokument_digi4wirtschaft_v1.05.pdf",
-          "quote": "26) Digitalisierungsprojekte, die keine gezielte Datennutzung oder –integration beinhalten, oder wenn die\nDaten aktuell nur analog vorliegen, sind nicht förderfähig. Untenstehend finden Sie Beispiele von\nProjektinhalten, die im Rahmen dieser Förderaktion nicht unterstützt werden können (bitte beachten\nSie, dass es sich um keine abschließende Aufzählung handelt):\no Ans"
+          "quote": "o Leasing- oder mietkauffinanzierte Anschaffungen bzw. Investitionen\no Skonti und Rabatte\no Umsatzsteuer, sofern die Förderungswerberinnen und Förderungswerber\nvorsteuerabzugsberechtigt sind\no offene (nicht bezahlte) Haftungsrücklässe\no (Teil-)Beträge aus Zahlungen, für die nachträglich Gutschriften gewährt bzw. rückverrechnet\nwurden\no Rechnungsbeträge unter € 200, – (exkl. USt.)"
         },
         {
           "fields": [
             "conditions"
           ],
           "source": "https://www.noe.gv.at/noe/Wirtschaft-Tourismus-Technologie/Programmdokument_digi4wirtschaft_v1.05.pdf",
-          "quote": "32) Das geförderte Vorhaben ist grundsätzlich innerhalb von 12 Monaten durchzuführen. Eine\nVerlängerung des Vorhabenzeitraums ist gesondert zu beantragen und durch den Fonds zu\ngenehmigen.\n33) Es wird nur ein Vorhaben pro Unternehmen gefördert. Vorhaben von Unternehmen, die einer\nUnternehmensgruppe "
+          "quote": "o Barzahlungen über € 5.000, –\no Patentkosten\no Reparaturkosten und Ersatzinvestitionen\no Gebrauchte Wirtschaftsgüter"
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.noe.gv.at/noe/Wirtschaft-Tourismus-Technologie/Programmdokument_digi4wirtschaft_v1.05.pdf",
+          "quote": "32) Das geförderte Vorhaben ist grundsätzlich innerhalb von 12 Monaten durchzuführen. Eine\nVerlängerung des Vorhabenzeitraums ist gesondert zu beantragen und durch den Fonds zu\ngenehmigen.\n33) Es wird nur ein Vorhaben pro Unternehmen gefördert."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.noe.gv.at/noe/Wirtschaft-Tourismus-Technologie/Programmdokument_digi4wirtschaft_v1.05.pdf",
+          "quote": "36) Voraussetzung für die Einreichung einer Förderung für eine Investition ist die Vorlage einer\nProjektbeschreibung laut bereitgestelltem Leitfaden."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.noe.gv.at/noe/Wirtschaft-Tourismus-Technologie/Programmdokument_digi4wirtschaft_v1.05.pdf",
+          "quote": "41) Die Kombination mit einer NÖBEG-Haftung ist möglich (siehe digi Investition: NÖBEG-Haftung).\nEine Kombination mit anderen Förderschienen außerhalb des Impulsprogramms digi4Wirtschaft ist\nnicht möglich."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.noe.gv.at/noe/Wirtschaft-Tourismus-Technologie/Programmdokument_digi4wirtschaft_v1.05.pdf",
+          "quote": "9) Förderungen im Rahmen der Förderaktion digi4Wirtschaft werden auf Grundlage der Vorgaben gemäß\nDeM-VO gewährt/abgewickelt."
         }
       ],
-      "verified_at": "2026-09-29T11:32:58.300Z",
-      "last_changed": "2026-09-29T12:52:45.240Z"
+      "verified_at": "2026-10-02T04:31:46.694Z",
+      "last_changed": "2026-10-02T04:31:46.694Z"
     },
     {
       "id": "wien-digitalisierung",
