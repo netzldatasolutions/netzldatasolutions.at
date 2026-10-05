@@ -1352,7 +1352,7 @@
       "relevance_reason": "Externe Softwareentwicklung, Schnittstellen und automatisierte Datenverarbeitung als Teil eines Innovationsvorhabens. Das Unternehmen muss dieses im Wesentlichen mit eigenem Entwicklungsaufwand in Wien umsetzen. Eine vollständig ausgelagerte Standardimplementierung erfüllt diese Voraussetzung nicht.",
       "confidence": "medium",
       "uncertainty": [
-        "Die Programmseite nennt maximal 300.000 Euro pro Vorhaben ohne ausdrückliche Abgrenzung der Boni. Hier wird dieser Betrag als regulärer Höchstbetrag geführt; für die zusätzliche Wirkung der Boni wird der ausdrücklichen Regelung der Rahmenrichtlinie gefolgt."
+        "Die Programmseite nennt maximal 300.000 Euro pro Vorhaben ohne ausdrückliche Abgrenzung der Boni. Hier wird dieser Betrag als regulärer Höchstbetrag geführt. Für die zusätzliche Wirkung der Boni wird der ausdrücklichen Regelung der Rahmenrichtlinie gefolgt."
       ],
       "sources": [
         "https://wirtschaftsagentur.at/aktuelle-foerderungen-der-wirtschaftsagentur-wien/foerderung-innovation/",
@@ -1403,7 +1403,7 @@
             "conditions"
           ],
           "source": "https://wirtschaftsagentur.at/aktuelle-foerderungen-der-wirtschaftsagentur-wien/foerderung-innovation/",
-          "quote": "Fristen und Einreichung\nEinreichzeitraum:1. Jänner 2024 bis 31. Dezember 2026\nEinreichstichtage:31. Dezember 2026\nJetzt einreichen!"
+          "quote": "Fristen und Einreichung\nEinreichzeitraum:1. Jänner 2024 bis 31. Dezember 2026\nNächster Einreichstichtag:31. Dezember 2026\nJetzt einreichen!"
         },
         {
           "fields": [
@@ -1503,6 +1503,13 @@
             "cost_basis"
           ],
           "source": "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={c5e061f0-2310-42d3-9f9e-8601b4946e7a}",
+          "quote": "Es sind insbesondere folgende Kosten förderbar, die jedenfalls direkt dem\nProjekt zurechenbar sein müssen:"
+        },
+        {
+          "fields": [
+            "cost_basis"
+          ],
+          "source": "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={c5e061f0-2310-42d3-9f9e-8601b4946e7a}",
           "quote": "Umbauarbeiten, die für die Aufstellung von Maschinen und Anlagen\nerforderlich sind"
         },
         {
@@ -1583,8 +1590,288 @@
           "quote": "Leistungen der Wirtschaftsagentur Wien\nGefördert in der Förderung Innovation"
         }
       ],
-      "verified_at": "2026-09-29T12:11:45.895Z",
-      "last_changed": "2026-09-29T12:52:45.240Z"
+      "verified_at": "2026-10-05T04:31:26.640Z",
+      "last_changed": "2026-10-05T04:31:26.640Z"
+    },
+    {
+      "id": "digitale-transformation-mobilitaet-2026-park-ride",
+      "name": "Digitale Transformation in der Mobilität 2026 – Park & Ride",
+      "provider": "Klima- und Energiefonds, Abwicklung durch FFG",
+      "regions": [
+        "at"
+      ],
+      "status": "open",
+      "funding_rate": 85,
+      "max_funding": 1000000,
+      "min_project_volume": null,
+      "max_project_volume": null,
+      "valid_from": "2026-09-23",
+      "valid_until": "2027-01-27T12:00:00+01:00",
+      "application_before_project_start": true,
+      "company_sizes": [
+        "epu",
+        "micro",
+        "small",
+        "medium",
+        "large"
+      ],
+      "eligible_topics": [
+        "data",
+        "software"
+      ],
+      "conditions": [
+        "Sie entwickeln und erproben innovative Methoden zur Auslastungs- und Zustandserhebung oder Auslastungsprognose von Park & Ride. Praxispartner und Bedarfsträger müssen eng eingebunden werden. Bestehende Dateninfrastrukturen und rechtliche Grundlagen sind zu berücksichtigen. Routinemäßige Änderungen sind nicht förderbar.",
+        "Sie benötigen mindestens zwei unabhängige Beteiligte. Neben einem Unternehmen muss ein KMU, eine Forschungseinrichtung oder eine Organisation aus einem weiteren EU- oder EWR-Staat beteiligt sein. Die Konsortialführung benötigt eine Niederlassung in Österreich. Einzelne Unternehmen einschließlich verbundener Unternehmen und Forschungseinrichtungen insgesamt dürfen jeweils höchstens 70 % der förderbaren Kosten tragen. Bei Kooperationen mit Forschungseinrichtungen tragen diese mindestens 10 % der beihilfefähigen Kosten und erhalten Veröffentlichungsrechte.",
+        "Sie reichen vor Projektbeginn ein und schließen vor Beginn eine rechtsgültige Kooperationsvereinbarung. Die Laufzeit beträgt höchstens drei Jahre. Unternehmen in Schwierigkeiten erhalten keine Förderung.",
+        "Für industrielle Forschung gelten höchstens 80 % für kleine, 70 % für mittlere und 55 % für große Unternehmen. Für experimentelle Entwicklung gelten 60 %, 50 % und 35 %. Forschungseinrichtungen erhalten für nichtwirtschaftliche Tätigkeiten höchstens 85 % beziehungsweise 60 %. Das indikative Budget des Schwerpunkts und die maximale Förderung pro Projekt betragen jeweils eine Million Euro.",
+        "Externe Dienstleistungen zählen zu den Drittkosten. Diese sind grundsätzlich auf 20 % der Gesamtkosten je beteiligter Organisation begrenzt. Überschreitungen müssen in der Projektbeschreibung begründet werden. Leistungen verbundener Unternehmen sind von dieser Deckelung ausgenommen. Subauftragnehmer erfüllen das Kooperationserfordernis nicht. Kostenverrechnungen zwischen Projektpartnern sind grundsätzlich nicht anerkennbar.",
+        "Sie müssen zusätzliche Projektkosten im Förderungszeitraum nachweisen. Marketing, Vertrieb und Patenterhaltung sind ausgeschlossen. Weitere Förderungen müssen angegeben werden und dürfen die Beihilfegrenzen nicht überschreiten. Projektergebnisse werden grundsätzlich veröffentlicht. Vertrauliche Inhalte sind ausgenommen."
+      ],
+      "cost_basis": "Anerkannt werden projektbezogene Personalkosten, Anlagennutzung, Sachkosten einschließlich anteiliger Lizenzgebühren, externe Forschungs- und Entwicklungsleistungen sowie Reisekosten. Hinzu kommen Gemeinkosten nach dem FFG-Kostenleitfaden. Die Begrenzung der Drittkosten gilt je beteiligter Organisation.",
+      "summary": "Sie entwickeln und testen digitale Methoden zur Erfassung und Prognose der Auslastung von Park & Ride im kooperativen Forschungs- und Entwicklungsprojekt.",
+      "calculation_allowed": false,
+      "relevance": "conditional",
+      "relevance_reason": "Datenintegration, Prognosemodelle und digitale Mobilitätsdienste sind passende Projektinhalte. Erforderlich sind ein innovatives F&E-Vorhaben mit Praxispartnern und ein geeignetes Konsortium. Externe Entwicklungsleistungen unterliegen der Drittkostengrenze.",
+      "confidence": "high",
+      "uncertainty": [],
+      "sources": [
+        "https://www.ffg.at/dtm_call2026",
+        "https://fdoc.ffg.at/s/vdb/public/node/content/TigxDdPuTzCOclPm1EwdQQ/1.0?a=true",
+        "https://fdoc.ffg.at/s/vdb/public/node/content/UTQXzBc6RU2MTVO5u97OiA/5.2?a=true",
+        "https://fdoc.ffg.at/s/vdb/public/node/content/o8Hd-mfXRTiaW7GjLsykGw/3.2?a=true"
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "name"
+          ],
+          "source": "https://www.ffg.at/dtm_call2026",
+          "quote": "Digitale Transformation in der Mobilität 2026"
+        },
+        {
+          "fields": [
+            "name",
+            "eligible_topics"
+          ],
+          "source": "https://www.ffg.at/dtm_call2026",
+          "quote": "Kooperative F&E-Projekte:\nInnovative und (kosten)effiziente Methoden der Auslastungs- & Zustandserhebung sowie Auslastungsprognose von Park & Ride"
+        },
+        {
+          "fields": [
+            "provider"
+          ],
+          "source": "https://fdoc.ffg.at/s/vdb/public/node/content/TigxDdPuTzCOclPm1EwdQQ/1.0?a=true",
+          "quote": "Fördergeber und Kontakt\nfür strategische Fragestellungen\nKlima- und Energiefonds\nClemens Gattringer, MSc.\nTelefon: +43 1 585 03 90-57, E-Mail: clemens.gattringer@klimafonds.gv.at\nFörderabwicklung und\nEinreichberatung\nÖsterreichische Forschungsförderungsgesellschaft (FFG) mbH"
+        },
+        {
+          "fields": [
+            "status",
+            "valid_from",
+            "valid_until"
+          ],
+          "source": "https://www.ffg.at/dtm_call2026",
+          "quote": "Geöffnet\nEinreichzeitraum\n23.09.2026 - 27.01.2027, 12:00 Uhr"
+        },
+        {
+          "fields": [
+            "regions"
+          ],
+          "source": "https://www.ffg.at/dtm_call2026",
+          "quote": "Geltungsbereich\nNational"
+        },
+        {
+          "fields": [
+            "company_sizes"
+          ],
+          "source": "https://fdoc.ffg.at/s/vdb/public/node/content/UTQXzBc6RU2MTVO5u97OiA/5.2?a=true",
+          "quote": "Förderbar sind juristische Personen bzw. Personengesellschaften oder\nEinzelunternehme r:innen, die nicht der österreichischen Bundesverwaltung\nangehören.\nFörderbar sind insbesondere:\n− Unternehmen jeder Rechtsform (z.B. AG, GmbH, KG, OG etc .), jedoch\ngrundsätzlich nicht Gesellschaften bürgerliche n Rechts (GesbR)"
+        },
+        {
+          "fields": [
+            "max_funding",
+            "conditions"
+          ],
+          "source": "https://fdoc.ffg.at/s/vdb/public/node/content/TigxDdPuTzCOclPm1EwdQQ/1.0?a=true",
+          "quote": "Ausschreibungsschwerpunkt 4: Innovative und (kosten-)\neffiziente Methoden der Auslastungs- & Zustandserhebung\nsowie Auslastungsprognose von Park & Ride\nKooperative F&E-Projekte max. 1.000.000\nEuro (indikativ*)"
+        },
+        {
+          "fields": [
+            "max_funding",
+            "funding_rate"
+          ],
+          "source": "https://fdoc.ffg.at/s/vdb/public/node/content/TigxDdPuTzCOclPm1EwdQQ/1.0?a=true",
+          "quote": "Innovative und (kosten-)effiziente\nMethoden der Auslastungs- &\nZu standserhebung sowie\nAus las tungsprognose von\nPark & Ride\nKooperative\nF&E-Projekte\n1,0 Mio. Euro Max. 1,0 Mio.\nEuro\nmax. 85 %"
+        },
+        {
+          "fields": [
+            "funding_rate",
+            "company_sizes",
+            "conditions"
+          ],
+          "source": "https://fdoc.ffg.at/s/vdb/public/node/content/UTQXzBc6RU2MTVO5u97OiA/5.2?a=true",
+          "quote": "Organisationstyp\nForschungskategorie\nIndustrielle\nForschung\nForschungskategorie\nExperimentelle\nEntwicklung\nKleine Unternehmen 80 % 60 %\nMittlere Unternehmen 70 % 50 %\nGroße Unternehmen 55 % 35 %\nForschungseinrichtungen im Rahmen\nihrer nicht -wirtschaftlichen Tätigkeit 85 % 60 %"
+        },
+        {
+          "fields": [
+            "eligible_topics",
+            "conditions"
+          ],
+          "source": "https://fdoc.ffg.at/s/vdb/public/node/content/TigxDdPuTzCOclPm1EwdQQ/1.0?a=true",
+          "quote": "In Kombination mit Prognosen zur zukünftigen Belegung sowie einer Einbindung in Reiseinformations-\ndienste können Auslastungsinformationen wesentlich dazu beitragen, die vorhandenen Kapazitäten\neffizienter zu nutzen, die Auslastung mehrerer Standorte auszugleichen und die Gesamtleistung des\nP&R-Systems zu verbessern."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://fdoc.ffg.at/s/vdb/public/node/content/TigxDdPuTzCOclPm1EwdQQ/1.0?a=true",
+          "quote": "Die Evaluierung ist dabei\npr\naxisnah durch Pilotierungen und/oder Proof of Concepts durchzuführen."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://fdoc.ffg.at/s/vdb/public/node/content/TigxDdPuTzCOclPm1EwdQQ/1.0?a=true",
+          "quote": "Eine enge Zusammenarbeit mit Praxispartnern bzw. Bedarfsträgern ist sicherzustellen."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://fdoc.ffg.at/s/vdb/public/node/content/TigxDdPuTzCOclPm1EwdQQ/1.0?a=true",
+          "quote": "Bestehende Grundlagen im Bereich der digitalen Erfassung (wie z. B. die Graphenintegration-\nplattf\norm GIP), der Beauskunftung (wie z. B. die Verkehrsauskunft Österreich) oder relevante\nrechtliche Grund lagen (wie z. B. die P&R-Richtlinie des BMIMI oder die Delegierte Verordnung zur\nBereitstellung multimodaler Reiseinformationsdienste DVO (EU) 2017/1926) sind entsprechend zu\nberücksichtigen."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://fdoc.ffg.at/s/vdb/public/node/content/UTQXzBc6RU2MTVO5u97OiA/5.2?a=true",
+          "quote": "Experimentelle Entwicklung umfasst nicht routinemäßige oder regelmäßige\nÄnderungen, selbst wenn diese Änderungen Verbesserungen darstellen."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://fdoc.ffg.at/s/vdb/public/node/content/UTQXzBc6RU2MTVO5u97OiA/5.2?a=true",
+          "quote": "− Maximal 3 Jahre Laufzeit\n− Förderungssummen zwischen ca. 100.000 Euro und maximal 2 Mio. Euro\n− Eine Konsortialführ ung mit Niederlassung in Österreich"
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://fdoc.ffg.at/s/vdb/public/node/content/UTQXzBc6RU2MTVO5u97OiA/5.2?a=true",
+          "quote": "Das Konsortium besteht aus mindestens einem Unternehmen mit einem oder\nmehreren voneinander unabhängigen Beteiligten , das heißt Beteiligten , die\naneinander weniger als 25% des Kapitals oder der Stimmrechte besitzen ( siehe\nnähere Informationen zur Verbundenheit von Unternehmen ). Im Konsortium\nvertreten sind jedenfalls ein Unternehmen und :\n− 1 kleines oder mittleres Unternehmen, kurz KMU ( siehe nähere Informationen\nzur KMU-Definition ) oder\n− 1 Einrichtung für Forschung und Wissensverbreitung (Forschungseinrichtung –\nsiehe Allgemeine Gruppenfreistellungsverordnung (AGVO): Verordnung (EU) Nr.\n651/2014, ABl. L 187/48 , verlängert durch die VO (EU) 2023/1315 vom\n23.06.2023) oder\n− 1 beteiligte Organisation aus einem weiteren EU -Mitgliedstaat oder einer\nVertragspartei des EWR -Abkommens"
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://fdoc.ffg.at/s/vdb/public/node/content/UTQXzBc6RU2MTVO5u97OiA/5.2?a=true",
+          "quote": "− Einzelne Unternehmen tragen maximal 70 % der förderbaren Projektkosten,\nwobei Anteile verbundener Unternehmen als ein Unternehmen zählen und\naddiert werden\n− Die Forschungseinrichtungen haben in Summe maximal 70 % Anteil an den\nförderbaren Projektkosten"
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://fdoc.ffg.at/s/vdb/public/node/content/UTQXzBc6RU2MTVO5u97OiA/5.2?a=true",
+          "quote": "− Forschungseinrichtungen müssen das Recht haben, ihre im Projekt erzielten\nArbeitsergebnisse zu veröffentlichen\n− Auftragsforschung und die Erbringung von Forschungsdienstleistungen gelten\nnicht als Zusammenarbeit im Sinne eines kooperativen F&E -Projektes\n− bei Kooperation zwischen einem Unternehmen und einer oder mehreren\nForschungseinrichtungen tragen letztere mindestens 10% der beihilfefähigen\nKosten."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://fdoc.ffg.at/s/vdb/public/node/content/UTQXzBc6RU2MTVO5u97OiA/5.2?a=true",
+          "quote": "Die Konsortialführung hat dafür Sorge zu tragen , dass vor Beginn des Vorhabens eine\nrechtsgültige Kooperationsvereinbarung existiert hat"
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://fdoc.ffg.at/s/vdb/public/node/content/UTQXzBc6RU2MTVO5u97OiA/5.2?a=true",
+          "quote": "Unternehmen in Schwierigkeiten erhalten keine\nFörderung."
+        },
+        {
+          "fields": [
+            "application_before_project_start",
+            "conditions"
+          ],
+          "source": "https://fdoc.ffg.at/s/vdb/public/node/content/UTQXzBc6RU2MTVO5u97OiA/5.2?a=true",
+          "quote": "Der frühestmögliche Zeitpunkt für den Projektstart ist nach Einreichung des\nFörderungsansuchens."
+        },
+        {
+          "fields": [
+            "conditions",
+            "cost_basis"
+          ],
+          "source": "https://fdoc.ffg.at/s/vdb/public/node/content/UTQXzBc6RU2MTVO5u97OiA/5.2?a=true",
+          "quote": "Die Grenze für Drittkosten liegt bei 20 % der Gesamtkosten je beteiligter\nOrganisation . Liegen sie darüber, muss die Überschreitung in der\nProjektbeschreibung begründet werden. Von der Deckelung ausgenommen sind als\nDrittkosten abgebildete Leistungen verbundener Unternehmen."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://fdoc.ffg.at/s/vdb/public/node/content/UTQXzBc6RU2MTVO5u97OiA/5.2?a=true",
+          "quote": "Subauftragnehme nde: Sie sind keine Beteiligten im Sinne eines Kooperativen\nF&E-Projektes. Sie erbringen definierte Leistungen für Projektbeteiligte , die in\ndie Projektkostenkategorie „Drittkosten“ fallen und haben kein Anrecht auf die\nNutzung der Projektergebnisse."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://fdoc.ffg.at/s/vdb/public/node/content/UTQXzBc6RU2MTVO5u97OiA/5.2?a=true",
+          "quote": "Werden für das beantragte Vorhaben weitere Förderungen anderer\nFörderungsgebe nder in Anspruch genommen, ist dies im Förderungsansuchen\nanzuführen. Bei Mehrfachförderung – Förderung von verschiedenen\nFörderungsgebe nden – darf die kumulierte Förderungshöhe die\neuroparechtlichen Beihilfegrenzen nicht überschreiten ( siehe AGVO)."
+        },
+        {
+          "fields": [
+            "conditions",
+            "cost_basis"
+          ],
+          "source": "https://fdoc.ffg.at/s/vdb/public/node/content/o8Hd-mfXRTiaW7GjLsykGw/3.2?a=true",
+          "quote": "Förderbar sind alle dem Projekt zurechenbaren Kosten, die direkt, tatsächlich und\nzusätzlich (zum herkömmlichen Betriebsaufwand) während des\nFörderungszeitraums laut Förderungsvertrag entstanden sind. Die Leitfäden sowie\nder Förderungsvertrag können noch zusätzliche Spezifizierungen oder\nEinschränkungen festlegen.\nNicht förderbar sind z.B. Kosten für Repräsentation, Bewirtung, Marketing, Vertrieb\nund Patenterhaltung."
+        },
+        {
+          "fields": [
+            "cost_basis"
+          ],
+          "source": "https://www.ffg.at/dtm_call2026",
+          "quote": "Förderbare Kosten\nDrittkostenKosten für AnlagennutzungMaterial- und SachkostenPersonalkostenReisekosten"
+        },
+        {
+          "fields": [
+            "cost_basis"
+          ],
+          "source": "https://fdoc.ffg.at/s/vdb/public/node/content/o8Hd-mfXRTiaW7GjLsykGw/3.2?a=true",
+          "quote": "Unter diese Kostenkategorie fallen projektbezogenes Verbrauchsmaterial,\ngeringwertige Wirtschaftsgüter, Lagerentnahmen und anteilige Lizenzgebühren."
+        },
+        {
+          "fields": [
+            "cost_basis"
+          ],
+          "source": "https://fdoc.ffg.at/s/vdb/public/node/content/o8Hd-mfXRTiaW7GjLsykGw/3.2?a=true",
+          "quote": "Unter diese Kostenkategorie fallen unter anderem Kosten für Auftragsforschung,\ntechnisches/wissenschaftliches Know -how, Kosten für technische/wissenschaftliche\nBeratung und gleichwertige Dienstleistungen, die integraler Bestandteil der\ngeförderten Forschun gstätigkeit sind."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://fdoc.ffg.at/s/vdb/public/node/content/o8Hd-mfXRTiaW7GjLsykGw/3.2?a=true",
+          "quote": "Die Verrechnung von Kosten zwischen Projektpartner:innen ist grundsätzlich nicht\nanerkennbar."
+        },
+        {
+          "fields": [
+            "cost_basis"
+          ],
+          "source": "https://fdoc.ffg.at/s/vdb/public/node/content/o8Hd-mfXRTiaW7GjLsykGw/3.2?a=true",
+          "quote": "Gemeinkosten werden pauschal auf die abgerechneten Personalkosten, Kosten für\nAnlagennutzung, Sachkosten sowie Reisekosten aufgeschlagen."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://fdoc.ffg.at/s/vdb/public/node/content/TigxDdPuTzCOclPm1EwdQQ/1.0?a=true",
+          "quote": "werden bei dieser Ausschreibung die geförderten Projekte und deren\nErgebnisse der Öffentlichkeit zur Verfügung gestellt. Davon ausgenommen sind vertrauliche Inhalte\n(z. B. im Zusammenhang mit Patentanmeldungen)."
+        }
+      ],
+      "verified_at": "2026-10-05T04:31:26.640Z",
+      "last_changed": "2026-10-05T04:31:26.640Z"
     }
   ]
 }

@@ -786,5 +786,154 @@
       "https://www.noe.gv.at/noe/Wirtschaft-Tourismus-Technologie/Impulsprogramm_digi4Wirtschaft.html",
       "https://www.noe.gv.at/noe/Wirtschaft-Tourismus-Technologie/Programmdokument_digi4wirtschaft_v1.05.pdf"
     ]
+  },
+  {
+    "at": "2026-10-05T04:31:26.640Z",
+    "id": "innovation-wien",
+    "summary": "Aktualisiert: Programminformationen.",
+    "changes": {
+      "uncertainty": {
+        "from": [
+          "Die Programmseite nennt maximal 300.000 Euro pro Vorhaben ohne ausdrückliche Abgrenzung der Boni. Hier wird dieser Betrag als regulärer Höchstbetrag geführt; für die zusätzliche Wirkung der Boni wird der ausdrücklichen Regelung der Rahmenrichtlinie gefolgt."
+        ],
+        "to": [
+          "Die Programmseite nennt maximal 300.000 Euro pro Vorhaben ohne ausdrückliche Abgrenzung der Boni. Hier wird dieser Betrag als regulärer Höchstbetrag geführt. Für die zusätzliche Wirkung der Boni wird der ausdrücklichen Regelung der Rahmenrichtlinie gefolgt."
+        ]
+      }
+    },
+    "sources": [
+      "https://wirtschaftsagentur.at/aktuelle-foerderungen-der-wirtschaftsagentur-wien/foerderung-innovation/",
+      "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={c5e061f0-2310-42d3-9f9e-8601b4946e7a}",
+      "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={c61e17cd-c4c3-40a1-9a30-9506b988b838}",
+      "https://wirtschaftsagentur.at/geschichten-aus-wien/talentir-eine-digitale-revolution-fuer-die-kreativwirtschaft-254/"
+    ]
+  },
+  {
+    "at": "2026-10-05T04:31:26.640Z",
+    "id": "digitale-transformation-mobilitaet-2026-park-ride",
+    "summary": "Erstmals anhand offizieller Quellen erfasst.",
+    "changes": {
+      "id": {
+        "from": null,
+        "to": "digitale-transformation-mobilitaet-2026-park-ride"
+      },
+      "name": {
+        "from": null,
+        "to": "Digitale Transformation in der Mobilität 2026 – Park & Ride"
+      },
+      "provider": {
+        "from": null,
+        "to": "Klima- und Energiefonds, Abwicklung durch FFG"
+      },
+      "regions": {
+        "from": null,
+        "to": [
+          "at"
+        ]
+      },
+      "status": {
+        "from": null,
+        "to": "open"
+      },
+      "funding_rate": {
+        "from": null,
+        "to": 85
+      },
+      "max_funding": {
+        "from": null,
+        "to": 1000000
+      },
+      "min_project_volume": {
+        "from": null,
+        "to": null
+      },
+      "max_project_volume": {
+        "from": null,
+        "to": null
+      },
+      "valid_from": {
+        "from": null,
+        "to": "2026-09-23"
+      },
+      "valid_until": {
+        "from": null,
+        "to": "2027-01-27T12:00:00+01:00"
+      },
+      "application_before_project_start": {
+        "from": null,
+        "to": true
+      },
+      "company_sizes": {
+        "from": null,
+        "to": [
+          "epu",
+          "micro",
+          "small",
+          "medium",
+          "large"
+        ]
+      },
+      "eligible_topics": {
+        "from": null,
+        "to": [
+          "data",
+          "software"
+        ]
+      },
+      "conditions": {
+        "from": null,
+        "to": [
+          "Sie entwickeln und erproben innovative Methoden zur Auslastungs- und Zustandserhebung oder Auslastungsprognose von Park & Ride. Praxispartner und Bedarfsträger müssen eng eingebunden werden. Bestehende Dateninfrastrukturen und rechtliche Grundlagen sind zu berücksichtigen. Routinemäßige Änderungen sind nicht förderbar.",
+          "Sie benötigen mindestens zwei unabhängige Beteiligte. Neben einem Unternehmen muss ein KMU, eine Forschungseinrichtung oder eine Organisation aus einem weiteren EU- oder EWR-Staat beteiligt sein. Die Konsortialführung benötigt eine Niederlassung in Österreich. Einzelne Unternehmen einschließlich verbundener Unternehmen und Forschungseinrichtungen insgesamt dürfen jeweils höchstens 70 % der förderbaren Kosten tragen. Bei Kooperationen mit Forschungseinrichtungen tragen diese mindestens 10 % der beihilfefähigen Kosten und erhalten Veröffentlichungsrechte.",
+          "Sie reichen vor Projektbeginn ein und schließen vor Beginn eine rechtsgültige Kooperationsvereinbarung. Die Laufzeit beträgt höchstens drei Jahre. Unternehmen in Schwierigkeiten erhalten keine Förderung.",
+          "Für industrielle Forschung gelten höchstens 80 % für kleine, 70 % für mittlere und 55 % für große Unternehmen. Für experimentelle Entwicklung gelten 60 %, 50 % und 35 %. Forschungseinrichtungen erhalten für nichtwirtschaftliche Tätigkeiten höchstens 85 % beziehungsweise 60 %. Das indikative Budget des Schwerpunkts und die maximale Förderung pro Projekt betragen jeweils eine Million Euro.",
+          "Externe Dienstleistungen zählen zu den Drittkosten. Diese sind grundsätzlich auf 20 % der Gesamtkosten je beteiligter Organisation begrenzt. Überschreitungen müssen in der Projektbeschreibung begründet werden. Leistungen verbundener Unternehmen sind von dieser Deckelung ausgenommen. Subauftragnehmer erfüllen das Kooperationserfordernis nicht. Kostenverrechnungen zwischen Projektpartnern sind grundsätzlich nicht anerkennbar.",
+          "Sie müssen zusätzliche Projektkosten im Förderungszeitraum nachweisen. Marketing, Vertrieb und Patenterhaltung sind ausgeschlossen. Weitere Förderungen müssen angegeben werden und dürfen die Beihilfegrenzen nicht überschreiten. Projektergebnisse werden grundsätzlich veröffentlicht. Vertrauliche Inhalte sind ausgenommen."
+        ]
+      },
+      "cost_basis": {
+        "from": null,
+        "to": "Anerkannt werden projektbezogene Personalkosten, Anlagennutzung, Sachkosten einschließlich anteiliger Lizenzgebühren, externe Forschungs- und Entwicklungsleistungen sowie Reisekosten. Hinzu kommen Gemeinkosten nach dem FFG-Kostenleitfaden. Die Begrenzung der Drittkosten gilt je beteiligter Organisation."
+      },
+      "summary": {
+        "from": null,
+        "to": "Sie entwickeln und testen digitale Methoden zur Erfassung und Prognose der Auslastung von Park & Ride im kooperativen Forschungs- und Entwicklungsprojekt."
+      },
+      "calculation_allowed": {
+        "from": null,
+        "to": false
+      },
+      "relevance": {
+        "from": null,
+        "to": "conditional"
+      },
+      "relevance_reason": {
+        "from": null,
+        "to": "Datenintegration, Prognosemodelle und digitale Mobilitätsdienste sind passende Projektinhalte. Erforderlich sind ein innovatives F&E-Vorhaben mit Praxispartnern und ein geeignetes Konsortium. Externe Entwicklungsleistungen unterliegen der Drittkostengrenze."
+      },
+      "confidence": {
+        "from": null,
+        "to": "high"
+      },
+      "uncertainty": {
+        "from": null,
+        "to": []
+      },
+      "sources": {
+        "from": null,
+        "to": [
+          "https://www.ffg.at/dtm_call2026",
+          "https://fdoc.ffg.at/s/vdb/public/node/content/TigxDdPuTzCOclPm1EwdQQ/1.0?a=true",
+          "https://fdoc.ffg.at/s/vdb/public/node/content/UTQXzBc6RU2MTVO5u97OiA/5.2?a=true",
+          "https://fdoc.ffg.at/s/vdb/public/node/content/o8Hd-mfXRTiaW7GjLsykGw/3.2?a=true"
+        ]
+      }
+    },
+    "sources": [
+      "https://www.ffg.at/dtm_call2026",
+      "https://fdoc.ffg.at/s/vdb/public/node/content/TigxDdPuTzCOclPm1EwdQQ/1.0?a=true",
+      "https://fdoc.ffg.at/s/vdb/public/node/content/UTQXzBc6RU2MTVO5u97OiA/5.2?a=true",
+      "https://fdoc.ffg.at/s/vdb/public/node/content/o8Hd-mfXRTiaW7GjLsykGw/3.2?a=true"
+    ]
   }
 ]
