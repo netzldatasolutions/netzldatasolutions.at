@@ -777,7 +777,7 @@
       "regions": [
         "at"
       ],
-      "status": "open",
+      "status": "closed",
       "funding_rate": 80,
       "max_funding": 12000,
       "min_project_volume": null,
@@ -796,24 +796,25 @@
         "data"
       ],
       "conditions": [
-        "Ökologisch innovative Lösung mit messbarem Mehrwert erforderlich. Verbreitete Standardlösungen und bloße Optimierung von Datenbankabfragen sind ausgeschlossen.",
-        "Betriebsstätte oder Niederlassung in Österreich erforderlich. Keine GesbR oder Unternehmen in Gründung. Einzelunternehmen benötigen Firmenbuch- oder UID-Nummer. Verbundene Unternehmen werden gemeinsam betrachtet.",
-        "Nur ein Öko-Scheck je Organisation, auch über frühere Ausschreibungen hinweg. De-minimis-Voraussetzungen müssen erfüllt sein. Kein anhängiges Insolvenzverfahren.",
-        "Externe Innovations- oder Nachhaltigkeitsberatung höchstens 30 % der Gesamtkosten. Drittleistende und ihr erforderlicher Beitrag sind im Antrag zu nennen. Investitionen einschließlich Hard- und Software, Sachkosten und externes Projektmanagement sind ausgeschlossen.",
-        "Projektstart frühestens am Tag der Einreichung, spätestens am 31.03.2027. Vor Förderentscheidung auf eigenes Risiko. Laufzeit höchstens ein Jahr ohne Verlängerung. Zeitaufzeichnungen und Endbericht spätestens zwölf Monate nach Projektstart erforderlich.",
-        "Bei Überzeichnung bestimmt ein Ziehungsverfahren mit Warteliste die weitere Prüfung. Auszahlung nach positiver Endberichtsprüfung. Kostenkürzungen sind möglich."
+        "Sie benötigen eine ökologisch innovative Lösung mit messbarem Mehrwert. Verbreitete Standardlösungen und bloße Optimierung von Datenbankabfragen sind ausgeschlossen.",
+        "Sie benötigen eine Betriebsstätte oder Niederlassung in Österreich. GesbR und Unternehmen in Gründung sind ausgeschlossen. Einzelunternehmen benötigen eine Firmenbuch- oder UID-Nummer. Verbundene Unternehmen werden gemeinsam betrachtet.",
+        "Sie können nur einen Öko-Scheck je Organisation erhalten, auch über frühere Ausschreibungen hinweg. Die De-minimis-Voraussetzungen müssen erfüllt sein. Es darf kein Insolvenzverfahren anhängig sein.",
+        "Externe Innovations- oder Nachhaltigkeitsberatung ist auf 30 % der Gesamtkosten begrenzt. Sie müssen Drittleistende und deren erforderlichen Beitrag im Antrag nennen und die Leistungen im Endbericht darstellen. Investitionen einschließlich Hard- und Software, Sachkosten, externe Weiterbildung, Reisen, Marketing, Rechts-, Unternehmens- und Steuerberatung sowie externes Projektmanagement sind ausgeschlossen. Reine technische Unterstützung bei der eCall-Abwicklung ist nicht förderbar.",
+        "Der Projektstart ist frühestens mit der Einreichung und spätestens am 31.03.2027 möglich. Ein Start vor der Förderentscheidung erfolgt auf eigenes Risiko. Die Laufzeit beträgt höchstens ein Jahr ohne Verlängerung. Sie müssen projektbezogene Zeitaufzeichnungen führen und den Endbericht spätestens zwölf Monate nach Projektstart einreichen.",
+        "Bei Überzeichnung entscheidet ein Ziehungsverfahren mit Warteliste über die weitere Prüfung. Die Auszahlung erfolgt nach positiver Endberichtsprüfung. Kostenkürzungen sind möglich. Weitere Förderungen für das Projekt oder einzelne Kostenpositionen müssen Sie im Antrag und Endbericht angeben."
       ],
-      "cost_basis": "Projektbezogene, nach Projektstart entstandene Personal- und Drittkosten. Höchstens 15.000 Euro anerkennbare Gesamtkosten. Personal pauschal 60 Euro je Stunde einschließlich Gemeinkosten. Externe Beratung höchstens 30 % der Gesamtkosten. Keine Investitionen oder Softwareanschaffungen.",
-      "summary": "Innovative Lösungen für ressourcenschonende Prozesse entwickeln, erproben und anhand ökologischer Kennzahlen bewerten.",
+      "cost_basis": "Förderbar sind nachweisbare, zusätzliche projektbezogene Personal- und Drittkosten nach Projektstart. Höchstens 15.000 Euro Gesamtkosten werden anerkannt. Personal wird pauschal mit 60 Euro je Stunde einschließlich Gemeinkosten angesetzt. Externe Beratung ist auf 30 % der Gesamtkosten begrenzt. Investitionen und Softwareanschaffungen sind ausgeschlossen.",
+      "summary": "Sie entwickeln und erproben innovative Lösungen für ressourcenschonende Prozesse und bewerten deren Wirkung anhand ökologischer Kennzahlen.",
       "calculation_allowed": false,
       "relevance": "conditional",
-      "relevance_reason": "Umwelt- und Ressourcendaten als Teil eines innovativen Nachhaltigkeitsprojekts. Erforderliche externe Expertise ist innerhalb des 30-%-Limits möglich. Softwareanschaffungen und gewöhnliche Standardlösungen sind ausgeschlossen.",
+      "relevance_reason": "Umwelt- und Ressourcendaten können Teil eines innovativen Nachhaltigkeitsprojekts sein. Erforderliche externe Expertise ist innerhalb des Limits von 30 % der Gesamtkosten förderbar. Softwareanschaffungen und gewöhnliche Standardlösungen sind ausgeschlossen.",
       "confidence": "high",
       "uncertainty": [],
       "sources": [
         "https://www.ffg.at/ausschreibung/oekoscheck2026",
         "https://fdoc.ffg.at/s/vdb/public/node/content/uXMP56EFRrqrtGLSYqjLrQ/1.0?a=true",
-        "https://www.ffg.at/kostenanerkennung-ffg-projekten-klf-32"
+        "https://www.ffg.at/kostenanerkennung-ffg-projekten-klf-32",
+        "https://www.ffg.at/oekoscheck/services"
       ],
       "evidence": [
         {
@@ -837,7 +838,7 @@
             "valid_until"
           ],
           "source": "https://www.ffg.at/ausschreibung/oekoscheck2026",
-          "quote": "Geöffnet\nEinreichzeitraum\n01.09.2026 - 05.10.2026, 12:00 Uhr"
+          "quote": "Steckbrief\ngeschlossen\nEinreichzeitraum\n01.09.2026 - 05.10.2026, 12:00 Uhr"
         },
         {
           "fields": [
@@ -868,8 +869,8 @@
           "fields": [
             "conditions"
           ],
-          "source": "https://www.ffg.at/ausschreibung/oekoscheck2026",
-          "quote": "Es wird nur ein Öko-Scheck je Organisation gefördert."
+          "source": "https://www.ffg.at/oekoscheck/services",
+          "quote": "Pro Organisation wird nur ein Öko‑Scheck Projekt gefördert. Hat Ihre Organisation bereits in früheren Ausschreibungen einen Öko‑Scheck erhalten, ist keine weitere Förderung möglich."
         },
         {
           "fields": [
@@ -928,14 +929,14 @@
             "conditions"
           ],
           "source": "https://fdoc.ffg.at/s/vdb/public/node/content/uXMP56EFRrqrtGLSYqjLrQ/1.0?a=true",
-          "quote": "Was wird nicht gefördert?\n− Investitionen und Anschaffungen (z. B. Fahrzeuge, Anlagen, Hard - und Software )\n− Sach- und Materialkosten (z. B. Zeitschriften, Materialien für Prototypen,\nMitgliedsbeiträge, Energieausweis e, Zertifizierung skosten,\nKompensationszahlungen )"
+          "quote": "Was wird nicht gefördert?\n− Investitionen und Anschaffungen (z. B. Fahrzeuge, Anlagen, Hard - und Software )\n− Sach- und Materialkosten (z. B. Zeitschriften, Materialien für Prototypen,\nMitgliedsbeiträge, Energieausweis e, Zertifizierung skosten,\nKompensationszahlungen )\n− Externe Weiterbildungskosten ( z. B. Kursgebühren von Bildungsinstituten)\nÖko-Scheck 2026 Seite 10/17\n− Reisekosten\n− Marketing und Kampagnen\n− Anwaltskosten sowie Kosten für Unternehmens - und Steuerberatung\n− Externe Projektmanagementkosten"
         },
         {
           "fields": [
             "conditions"
           ],
-          "source": "https://fdoc.ffg.at/s/vdb/public/node/content/uXMP56EFRrqrtGLSYqjLrQ/1.0?a=true",
-          "quote": "− Externe Projektmanagementkosten"
+          "source": "https://www.ffg.at/ausschreibung/oekoscheck2026",
+          "quote": "Drittleister:innen, die im Rahmen des Projekts inhaltliche Leistungen erbringen, sind gemäß Ausschreibungsleitfaden bei Antragstellung und Endabrechnung entsprechend als Drittleistende anzugeben.\nUnterstützungsleistungen, die ausschließlich der technischen Abwicklung über eCall dienen, sind nicht Bestandteil der förderfähigen Leistung und somit nicht förderfähig."
         },
         {
           "fields": [
@@ -944,6 +945,13 @@
           ],
           "source": "https://fdoc.ffg.at/s/vdb/public/node/content/uXMP56EFRrqrtGLSYqjLrQ/1.0?a=true",
           "quote": "Der frühestmögliche Projektstart ist der Tag der Einreichung des Förderungsansuchens\n(im eCall anzugeben) . Der späteste Zeitpunkt für den Projektstart ist der 31.03.2027.\nDer Förderungszeitraum beträgt maximal ein Jahr und kann nicht verlängert werden.\nEin Projekts tart vor einer Förderungsentscheidung erfolgt auf eigenes Risiko."
+        },
+        {
+          "fields": [
+            "application_before_project_start"
+          ],
+          "source": "https://www.ffg.at/oekoscheck/services",
+          "quote": "Der frühestmögliche Projektbeginn ist der Zeitpunkt der Antragseinreichung. Vor Projektstart angefallene Kosten werden nicht anerkannt."
         },
         {
           "fields": [
@@ -972,10 +980,17 @@
           ],
           "source": "https://fdoc.ffg.at/s/vdb/public/node/content/uXMP56EFRrqrtGLSYqjLrQ/1.0?a=true",
           "quote": "War die Endberichtsprüfung positiv, wird die widmungsgemäße Verwendung der\nFörderungsmittel bestätigt (Kosten - und Förderungsanerkennungsschreiben) und die\nÖko-Scheck 2026 Seite 16/17\nFörderung ausbezahlt. Eine Kürzung der Förderungsmittel aus inhaltlichen sowie\nformalen und rechtlichen Gründen ist möglich."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.ffg.at/kostenanerkennung-ffg-projekten-klf-32",
+          "quote": "Weitere beantragte oder genehmigte Förderungen für das Projekt, Projektteile oder einzelne Kostenpositionen sind sowohl im Förderungsansuchen als auch im Endbericht anzugeben. Diese Angaben dienen der Prüfung der beihilferechtlichen Obergrenzen sowie der Vermeidung von Mehrfachförderungen."
         }
       ],
-      "verified_at": "2026-09-29T12:11:45.895Z",
-      "last_changed": "2026-09-29T12:52:45.240Z"
+      "verified_at": "2026-10-06T04:30:46.763Z",
+      "last_changed": "2026-10-06T04:30:46.763Z"
     },
     {
       "id": "energiemanagement-betriebe-2026-kmu",

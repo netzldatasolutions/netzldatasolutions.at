@@ -935,5 +935,65 @@
       "https://fdoc.ffg.at/s/vdb/public/node/content/UTQXzBc6RU2MTVO5u97OiA/5.2?a=true",
       "https://fdoc.ffg.at/s/vdb/public/node/content/o8Hd-mfXRTiaW7GjLsykGw/3.2?a=true"
     ]
+  },
+  {
+    "at": "2026-10-06T04:30:46.763Z",
+    "id": "ffg-oekoscheck-2026",
+    "summary": "Aktualisiert: Status, Bedingungen, Programminformationen, Quellen.",
+    "changes": {
+      "status": {
+        "from": "open",
+        "to": "closed"
+      },
+      "conditions": {
+        "from": [
+          "Ökologisch innovative Lösung mit messbarem Mehrwert erforderlich. Verbreitete Standardlösungen und bloße Optimierung von Datenbankabfragen sind ausgeschlossen.",
+          "Betriebsstätte oder Niederlassung in Österreich erforderlich. Keine GesbR oder Unternehmen in Gründung. Einzelunternehmen benötigen Firmenbuch- oder UID-Nummer. Verbundene Unternehmen werden gemeinsam betrachtet.",
+          "Nur ein Öko-Scheck je Organisation, auch über frühere Ausschreibungen hinweg. De-minimis-Voraussetzungen müssen erfüllt sein. Kein anhängiges Insolvenzverfahren.",
+          "Externe Innovations- oder Nachhaltigkeitsberatung höchstens 30 % der Gesamtkosten. Drittleistende und ihr erforderlicher Beitrag sind im Antrag zu nennen. Investitionen einschließlich Hard- und Software, Sachkosten und externes Projektmanagement sind ausgeschlossen.",
+          "Projektstart frühestens am Tag der Einreichung, spätestens am 31.03.2027. Vor Förderentscheidung auf eigenes Risiko. Laufzeit höchstens ein Jahr ohne Verlängerung. Zeitaufzeichnungen und Endbericht spätestens zwölf Monate nach Projektstart erforderlich.",
+          "Bei Überzeichnung bestimmt ein Ziehungsverfahren mit Warteliste die weitere Prüfung. Auszahlung nach positiver Endberichtsprüfung. Kostenkürzungen sind möglich."
+        ],
+        "to": [
+          "Sie benötigen eine ökologisch innovative Lösung mit messbarem Mehrwert. Verbreitete Standardlösungen und bloße Optimierung von Datenbankabfragen sind ausgeschlossen.",
+          "Sie benötigen eine Betriebsstätte oder Niederlassung in Österreich. GesbR und Unternehmen in Gründung sind ausgeschlossen. Einzelunternehmen benötigen eine Firmenbuch- oder UID-Nummer. Verbundene Unternehmen werden gemeinsam betrachtet.",
+          "Sie können nur einen Öko-Scheck je Organisation erhalten, auch über frühere Ausschreibungen hinweg. Die De-minimis-Voraussetzungen müssen erfüllt sein. Es darf kein Insolvenzverfahren anhängig sein.",
+          "Externe Innovations- oder Nachhaltigkeitsberatung ist auf 30 % der Gesamtkosten begrenzt. Sie müssen Drittleistende und deren erforderlichen Beitrag im Antrag nennen und die Leistungen im Endbericht darstellen. Investitionen einschließlich Hard- und Software, Sachkosten, externe Weiterbildung, Reisen, Marketing, Rechts-, Unternehmens- und Steuerberatung sowie externes Projektmanagement sind ausgeschlossen. Reine technische Unterstützung bei der eCall-Abwicklung ist nicht förderbar.",
+          "Der Projektstart ist frühestens mit der Einreichung und spätestens am 31.03.2027 möglich. Ein Start vor der Förderentscheidung erfolgt auf eigenes Risiko. Die Laufzeit beträgt höchstens ein Jahr ohne Verlängerung. Sie müssen projektbezogene Zeitaufzeichnungen führen und den Endbericht spätestens zwölf Monate nach Projektstart einreichen.",
+          "Bei Überzeichnung entscheidet ein Ziehungsverfahren mit Warteliste über die weitere Prüfung. Die Auszahlung erfolgt nach positiver Endberichtsprüfung. Kostenkürzungen sind möglich. Weitere Förderungen für das Projekt oder einzelne Kostenpositionen müssen Sie im Antrag und Endbericht angeben."
+        ]
+      },
+      "cost_basis": {
+        "from": "Projektbezogene, nach Projektstart entstandene Personal- und Drittkosten. Höchstens 15.000 Euro anerkennbare Gesamtkosten. Personal pauschal 60 Euro je Stunde einschließlich Gemeinkosten. Externe Beratung höchstens 30 % der Gesamtkosten. Keine Investitionen oder Softwareanschaffungen.",
+        "to": "Förderbar sind nachweisbare, zusätzliche projektbezogene Personal- und Drittkosten nach Projektstart. Höchstens 15.000 Euro Gesamtkosten werden anerkannt. Personal wird pauschal mit 60 Euro je Stunde einschließlich Gemeinkosten angesetzt. Externe Beratung ist auf 30 % der Gesamtkosten begrenzt. Investitionen und Softwareanschaffungen sind ausgeschlossen."
+      },
+      "summary": {
+        "from": "Innovative Lösungen für ressourcenschonende Prozesse entwickeln, erproben und anhand ökologischer Kennzahlen bewerten.",
+        "to": "Sie entwickeln und erproben innovative Lösungen für ressourcenschonende Prozesse und bewerten deren Wirkung anhand ökologischer Kennzahlen."
+      },
+      "relevance_reason": {
+        "from": "Umwelt- und Ressourcendaten als Teil eines innovativen Nachhaltigkeitsprojekts. Erforderliche externe Expertise ist innerhalb des 30-%-Limits möglich. Softwareanschaffungen und gewöhnliche Standardlösungen sind ausgeschlossen.",
+        "to": "Umwelt- und Ressourcendaten können Teil eines innovativen Nachhaltigkeitsprojekts sein. Erforderliche externe Expertise ist innerhalb des Limits von 30 % der Gesamtkosten förderbar. Softwareanschaffungen und gewöhnliche Standardlösungen sind ausgeschlossen."
+      },
+      "sources": {
+        "from": [
+          "https://www.ffg.at/ausschreibung/oekoscheck2026",
+          "https://fdoc.ffg.at/s/vdb/public/node/content/uXMP56EFRrqrtGLSYqjLrQ/1.0?a=true",
+          "https://www.ffg.at/kostenanerkennung-ffg-projekten-klf-32"
+        ],
+        "to": [
+          "https://www.ffg.at/ausschreibung/oekoscheck2026",
+          "https://fdoc.ffg.at/s/vdb/public/node/content/uXMP56EFRrqrtGLSYqjLrQ/1.0?a=true",
+          "https://www.ffg.at/kostenanerkennung-ffg-projekten-klf-32",
+          "https://www.ffg.at/oekoscheck/services"
+        ]
+      }
+    },
+    "sources": [
+      "https://www.ffg.at/ausschreibung/oekoscheck2026",
+      "https://fdoc.ffg.at/s/vdb/public/node/content/uXMP56EFRrqrtGLSYqjLrQ/1.0?a=true",
+      "https://www.ffg.at/kostenanerkennung-ffg-projekten-klf-32",
+      "https://www.ffg.at/oekoscheck/services"
+    ]
   }
 ]
