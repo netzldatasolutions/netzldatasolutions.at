@@ -1887,6 +1887,286 @@
       ],
       "verified_at": "2026-10-05T04:31:26.640Z",
       "last_changed": "2026-10-05T04:31:26.640Z"
+    },
+    {
+      "id": "digital-eccc-2027-deploy-cyber-11-ai4sme",
+      "name": "Digital Europe – AI4SME 2027: KI-gestützte Cybersicherheit für KMU",
+      "provider": "European Cybersecurity Competence Centre (ECCC)",
+      "regions": [
+        "at"
+      ],
+      "status": "open",
+      "funding_rate": 75,
+      "max_funding": null,
+      "min_project_volume": null,
+      "max_project_volume": null,
+      "valid_from": "2026-09-01",
+      "valid_until": "2027-01-14T17:00:00+01:00",
+      "application_before_project_start": null,
+      "company_sizes": [
+        "epu",
+        "micro",
+        "small",
+        "medium",
+        "large"
+      ],
+      "eligible_topics": [
+        "automation",
+        "data",
+        "software",
+        "ai"
+      ],
+      "conditions": [
+        "Sie entwickeln, adaptieren und validieren KI-gestützte Cybersicherheitslösungen für KMU. Dazu gehören automatisierte Risikoanalysen, Schnittstellen, Bedrohungserkennung und Meldesysteme. Einzelanträge sind möglich.",
+        "Antragsberechtigt sind öffentliche und private Rechtsträger sowie Einzelunternehmen aus EU-Mitgliedstaaten und den genannten EWR-Staaten. Beteiligte einschließlich Unterauftragnehmer müssen in förderfähigen Ländern ansässig sein und von dort kontrolliert werden. Auch die Arbeiten müssen dort stattfinden. Eigentums- und Kontrollverhältnisse sind nachzuweisen.",
+        "KMU erhalten 75 % der anerkannten Kosten. Für andere Beteiligte gelten 50 %. Erwartet wird ein EU-Beitrag von 3 bis 5 Millionen Euro je Projekt. Begründete Abweichungen sind möglich. Diese Spanne ist keine feste Förderobergrenze. Das Themenbudget beträgt 20 Millionen Euro und steht unter dem Vorbehalt der endgültigen Arbeitsprogrammänderung.",
+        "Unteraufträge sollen nur einen begrenzten Projektanteil ausmachen. Mehr als 30 % der gesamten förderfähigen Kosten sind nur in sehr außergewöhnlichen und im Antrag begründeten Fällen vorgesehen. Unteraufträge dürfen nicht an Begünstigte oder verbundene Projektteilnehmer vergeben werden.",
+        "Der Projektstart liegt grundsätzlich nach Vertragsunterzeichnung. Ein rückwirkender Start ist ausnahmsweise mit Begründung möglich, frühestens ab Antragseinreichung. Bereits begonnene Projekte werden einzeln geprüft. Frühere Kosten werden nicht erstattet. Die vorgesehene Laufzeit beträgt 36 Monate, andere Laufzeiten sind möglich.",
+        "Sie müssen ausreichende finanzielle und operative Kapazitäten nachweisen. Die Auswahl erfolgt nach Bewertung und verfügbarem Budget. Doppelförderung derselben Kosten aus EU-Mitteln ist ausgeschlossen. Geräte werden grundsätzlich über Abschreibung berücksichtigt, für ausdrücklich gelistete Geräte sind Vollkosten möglich. Separate Projektwebsites sind nicht förderfähig. Für KI gelten eine Ethikprüfung und Anforderungen an Datenschutz, menschliche Aufsicht und Robustheit."
+      ],
+      "cost_basis": "Anerkannte Personalkosten, Unteraufträge, Reisekosten, Geräte sowie sonstige Waren und Dienstleistungen. Hinzu kommen intern verrechnete Leistungen und eine Gemeinkostenpauschale von 7 % auf die dafür zugelassenen direkten Kosten. Erstattet werden tatsächliche förderfähige Kosten sowie zulässige Einheitskosten und Pauschalen.",
+      "summary": "Sie entwickeln und implementieren KI-gestützte Cybersicherheitssoftware für KMU, etwa für Risikoanalysen, automatisierte Warnungen und Vorfallmeldungen.",
+      "calculation_allowed": false,
+      "relevance": "conditional",
+      "relevance_reason": "Softwareentwicklung, Datenanalyse und Schnittstellen sind im Rahmen spezialisierter KI-Cybersicherheitsprojekte förderfähig. Die erwartete Projektgröße und die Beschränkung von Unteraufträgen begrenzen die Eignung für typische Kundenaufträge.",
+      "confidence": "medium",
+      "uncertainty": [
+        "Der veröffentlichte Zeitplan ist als indikativ bezeichnet. Das Budget hängt ausdrücklich von der endgültigen Annahme der Arbeitsprogrammänderung ab."
+      ],
+      "sources": [
+        "https://www.ffg.at/sites/default/files/2026-09/DEP%20call%2011%20to%20be%20replaced.pdf"
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "name"
+          ],
+          "source": "https://www.ffg.at/sites/default/files/2026-09/DEP%20call%2011%20to%20be%20replaced.pdf",
+          "quote": "DIGITAL-ECCC-2027-DEPLOY-CYBER-11-AI4SME – Strengthening\ncybersecurity capacities of European SMEs with cybersecure AI-powered\nsolutions"
+        },
+        {
+          "fields": [
+            "provider",
+            "status"
+          ],
+          "source": "https://www.ffg.at/sites/default/files/2026-09/DEP%20call%2011%20to%20be%20replaced.pdf",
+          "quote": "The call is launched in accordance with the ECCC Digital Europe Cybersecurity 2025-\n2027 Work Programme 3 and will be managed by the European Cybersecurity\nCompetence Centre (ECCC)."
+        },
+        {
+          "fields": [
+            "valid_from",
+            "valid_until",
+            "status"
+          ],
+          "source": "https://www.ffg.at/sites/default/files/2026-09/DEP%20call%2011%20to%20be%20replaced.pdf",
+          "quote": "Timetable and deadlines (indicative)\nCall opening: 01 September 2026\nDeadline for submission: 14 January 2027 – 17:00:00 CET\n(Brussels)"
+        },
+        {
+          "fields": [
+            "funding_rate",
+            "conditions"
+          ],
+          "source": "https://www.ffg.at/sites/default/files/2026-09/DEP%20call%2011%20to%20be%20replaced.pdf",
+          "quote": "SME Support Actions — 50% and 75% (for SMEs) funding rate"
+        },
+        {
+          "fields": [
+            "eligible_topics",
+            "conditions"
+          ],
+          "source": "https://www.ffg.at/sites/default/files/2026-09/DEP%20call%2011%20to%20be%20replaced.pdf",
+          "quote": "Actions in this topic should develop and deploy AI -\npowered pro ducts, tools and services for European SMEs, also enabling the\ndetection/discovery of attack patterns.\nProposals should cover the development or adaptation of the software/hardware and\nthe validation of the solutions."
+        },
+        {
+          "fields": [
+            "eligible_topics",
+            "conditions"
+          ],
+          "source": "https://www.ffg.at/sites/default/files/2026-09/DEP%20call%2011%20to%20be%20replaced.pdf",
+          "quote": "It foresees the automation of fundamental cybersecurity processes, in particular in\nsmall market organisations, through a SaaS toolkit tailored to the needs of SMEs."
+        },
+        {
+          "fields": [
+            "eligible_topics",
+            "conditions"
+          ],
+          "source": "https://www.ffg.at/sites/default/files/2026-09/DEP%20call%2011%20to%20be%20replaced.pdf",
+          "quote": "An interface to existing tools that support the analysis and assessment\nof the extent of an SME’s cyber risk based on information gathered from\ndigital infrastructure scanning and data provided by authorised users."
+        },
+        {
+          "fields": [
+            "regions",
+            "company_sizes",
+            "conditions"
+          ],
+          "source": "https://www.ffg.at/sites/default/files/2026-09/DEP%20call%2011%20to%20be%20replaced.pdf",
+          "quote": "In order to be eligible, the applicants (beneficiaries and affiliated entities) must:\n• be legal entities (public or private bodies)\n• be established in one of the eligible countries, i.e.:\n− EU Member States (including overseas countries and territories (OCTs))\n− EEA countries (Norway, Iceland, Liechtenstein)"
+        },
+        {
+          "fields": [
+            "company_sizes",
+            "conditions"
+          ],
+          "source": "https://www.ffg.at/sites/default/files/2026-09/DEP%20call%2011%20to%20be%20replaced.pdf",
+          "quote": "Natural persons — Natural persons are NOT eligible (with the exception of self -\nemployed persons, i.e. sole traders, where the company does not have legal personality\nseparate from that of the natural person)."
+        },
+        {
+          "fields": [
+            "company_sizes"
+          ],
+          "source": "https://www.ffg.at/sites/default/files/2026-09/DEP%20call%2011%20to%20be%20replaced.pdf",
+          "quote": "SMEs, start-ups, research and academia public sector, NIS 2 Directive entities , Other\nindustry actors and related stakeholders (including providers of AI -assisted\nfunctionalities)"
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.ffg.at/sites/default/files/2026-09/DEP%20call%2011%20to%20be%20replaced.pdf",
+          "quote": "All entities17 will have to fill in and submit a declaration on\nownership and control.\nMoreover:\n• participation in any capacity (as beneficiary, affiliated entity, associated partner,\nsubcontractor or recipient of financial support to third parties) is limited to\nentities established in and controlled from eligible countries\n• project activities (included subcontracted work) must take place in eligible\ncountries (see section geographic location below and section 10)"
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.ffg.at/sites/default/files/2026-09/DEP%20call%2011%20to%20be%20replaced.pdf",
+          "quote": "Consortium composition requirements vary by topic and are set out below. Unless\notherwise specified, there is no minimum consortium composition requirement."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.ffg.at/sites/default/files/2026-09/DEP%20call%2011%20to%20be%20replaced.pdf",
+          "quote": "DIGITAL-ECCC-2027-DEPLOY-CYBER-11-AI4SME: N/A"
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.ffg.at/sites/default/files/2026-09/DEP%20call%2011%20to%20be%20replaced.pdf",
+          "quote": "DIGITAL-ECCC-2027-\nDEPLOY-CYBER-11-AI4SME\nThe requested EU contribution is expected to be between EUR 3 million and EUR 5\nmillion per project. However, proposals requesting different amounts may also be\nconsidered, provided this is duly justified."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.ffg.at/sites/default/files/2026-09/DEP%20call%2011%20to%20be%20replaced.pdf",
+          "quote": "DIGITAL-ECCC-2027-DEPLOY-\nCYBER-11-AI4SME\nEUR 20.000.000"
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.ffg.at/sites/default/files/2026-09/DEP%20call%2011%20to%20be%20replaced.pdf",
+          "quote": "The availability of the call budget still depends on the final adoption of the 2025-2027\nWork Programme amendment."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.ffg.at/sites/default/files/2026-09/DEP%20call%2011%20to%20be%20replaced.pdf",
+          "quote": "Subcontracting should normally constitute a limited part and must be\nperformed by third parties (not by one of the beneficiaries/affiliated entities).\nSubcontracting, in very exceptional cases, may go beyond 30% of the total eligible\ncosts must be justified in the application."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.ffg.at/sites/default/files/2026-09/DEP%20call%2011%20to%20be%20replaced.pdf",
+          "quote": "Normally the starting date will be after grant signature. A retroactive starting\ndate can be granted exceptionally for duly justified reasons — but never earlier than\nthe proposal submission date."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.ffg.at/sites/default/files/2026-09/DEP%20call%2011%20to%20be%20replaced.pdf",
+          "quote": "for topics DIGITAL-ECCC-2027-DEPLOY-CYBER-11-CYBERAI, DIGITAL -ECCC-\n2027-DEPLOY-CYBER-11-AI4SME, DIGITAL -ECCC-2027-DEPLOY-CYBER-11-\nREGCABH, DIGITAL-ECCC-2027-DEPLOY-CYBER-11-NCC, DIGITAL-ECCC-2027-\nDEPLOY-CYBER-11-EULEG, and DIGITAL-ECCC-2027-DEPLOY-CYBER-11-\nDUALUSE the indicative duration of the action is 36 months, other durations are\nnot excluded."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.ffg.at/sites/default/files/2026-09/DEP%20call%2011%20to%20be%20replaced.pdf",
+          "quote": "proposals for projects that have already started will be\nassessed on a case -by-case basis (in this case, no costs can be reimbursed for\nactivities that took place before the project starting date/proposal submission)."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.ffg.at/sites/default/files/2026-09/DEP%20call%2011%20to%20be%20replaced.pdf",
+          "quote": "Applicants must have stable and sufficient resources to successfully implement the\nprojects and contribute their share."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.ffg.at/sites/default/files/2026-09/DEP%20call%2011%20to%20be%20replaced.pdf",
+          "quote": "Applicants must have the know -how, qualifications and resources to successfully\nimplement the projects and contribute their share (including sufficient experience in\nprojects of comparable size and nature)."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.ffg.at/sites/default/files/2026-09/DEP%20call%2011%20to%20be%20replaced.pdf",
+          "quote": "Proposals that pass the individual thresholds AND the overall threshold will be\nconsidered for funding — within the limits of the available budget (i.e. up to the budget\nceiling)."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.ffg.at/sites/default/files/2026-09/DEP%20call%2011%20to%20be%20replaced.pdf",
+          "quote": "cost items may under NO circumstances be declared under two EU\ngrants"
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.ffg.at/sites/default/files/2026-09/DEP%20call%2011%20to%20be%20replaced.pdf",
+          "quote": "For this topic, following reimbursement option for equipment costs applies:\ndepreciation and full cost for listed equipment (see section 10)"
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.ffg.at/sites/default/files/2026-09/DEP%20call%2011%20to%20be%20replaced.pdf",
+          "quote": "project websites: communication costs for presenting the project on the\nparticipants’ websites or social media accounts are eligible; costs for\nseparate project websites are not eligible"
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.ffg.at/sites/default/files/2026-09/DEP%20call%2011%20to%20be%20replaced.pdf",
+          "quote": "For proposals involving development, testing, deployment, use or distribution of AI\nsystems, the ethics review will in particular check compliance with the principles of\nhuman agency and oversight, diversity/fairness, transparency and responsible social\nimpact, while the experts performing the technical evaluation will assess the robustness\nof the AI systems (i.e. their reliability not to cause unintentional harm)."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://www.ffg.at/sites/default/files/2026-09/DEP%20call%2011%20to%20be%20replaced.pdf",
+          "quote": "applicable EU, international and national law (including the General Data\nProtection Regulation 2016/679)."
+        },
+        {
+          "fields": [
+            "cost_basis"
+          ],
+          "source": "https://www.ffg.at/sites/default/files/2026-09/DEP%20call%2011%20to%20be%20replaced.pdf",
+          "quote": "Budget categories for this call:\n− A. Personnel costs\n− A.1 Employees, A.2 Natural persons under direct contract, A.3 Seconded\npersons\n− A.4 SME owners and natural person beneficiaries\n− B. Subcontracting costs\n− C. Purchase costs\n− C.1 Travel and subsistence\n− C.2 Equipment\n− C.3 Other goods, works and services\n− D. Other cost categories\n− D.1 Financial support to third parties (for topic DIGITAL-ECCC-2027-\nDEPLOY-CYBER-11-NCC)\n− D.2 Internally invoiced goods and services\n− E. Indirect costs"
+        },
+        {
+          "fields": [
+            "cost_basis"
+          ],
+          "source": "https://www.ffg.at/sites/default/files/2026-09/DEP%20call%2011%20to%20be%20replaced.pdf",
+          "quote": "indirect cost flat-rate: 7% of the eligible direct costs (categories A-D, except\nvolunteers costs and exempted specific cost categories, if any)."
+        },
+        {
+          "fields": [
+            "cost_basis"
+          ],
+          "source": "https://www.ffg.at/sites/default/files/2026-09/DEP%20call%2011%20to%20be%20replaced.pdf",
+          "quote": "The grant will be a budget-based mixed actual cost grant (actual costs, with unit cost\nand flat-rate elements)."
+        }
+      ],
+      "verified_at": "2026-10-13T04:31:46.682Z",
+      "last_changed": "2026-10-13T04:31:46.682Z"
     }
   ]
 }

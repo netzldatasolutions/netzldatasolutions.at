@@ -995,5 +995,131 @@
       "https://www.ffg.at/kostenanerkennung-ffg-projekten-klf-32",
       "https://www.ffg.at/oekoscheck/services"
     ]
+  },
+  {
+    "at": "2026-10-13T04:31:46.682Z",
+    "id": "digital-eccc-2027-deploy-cyber-11-ai4sme",
+    "summary": "Erstmals anhand offizieller Quellen erfasst.",
+    "changes": {
+      "id": {
+        "from": null,
+        "to": "digital-eccc-2027-deploy-cyber-11-ai4sme"
+      },
+      "name": {
+        "from": null,
+        "to": "Digital Europe – AI4SME 2027: KI-gestützte Cybersicherheit für KMU"
+      },
+      "provider": {
+        "from": null,
+        "to": "European Cybersecurity Competence Centre (ECCC)"
+      },
+      "regions": {
+        "from": null,
+        "to": [
+          "at"
+        ]
+      },
+      "status": {
+        "from": null,
+        "to": "open"
+      },
+      "funding_rate": {
+        "from": null,
+        "to": 75
+      },
+      "max_funding": {
+        "from": null,
+        "to": null
+      },
+      "min_project_volume": {
+        "from": null,
+        "to": null
+      },
+      "max_project_volume": {
+        "from": null,
+        "to": null
+      },
+      "valid_from": {
+        "from": null,
+        "to": "2026-09-01"
+      },
+      "valid_until": {
+        "from": null,
+        "to": "2027-01-14T17:00:00+01:00"
+      },
+      "application_before_project_start": {
+        "from": null,
+        "to": null
+      },
+      "company_sizes": {
+        "from": null,
+        "to": [
+          "epu",
+          "micro",
+          "small",
+          "medium",
+          "large"
+        ]
+      },
+      "eligible_topics": {
+        "from": null,
+        "to": [
+          "automation",
+          "data",
+          "software",
+          "ai"
+        ]
+      },
+      "conditions": {
+        "from": null,
+        "to": [
+          "Sie entwickeln, adaptieren und validieren KI-gestützte Cybersicherheitslösungen für KMU. Dazu gehören automatisierte Risikoanalysen, Schnittstellen, Bedrohungserkennung und Meldesysteme. Einzelanträge sind möglich.",
+          "Antragsberechtigt sind öffentliche und private Rechtsträger sowie Einzelunternehmen aus EU-Mitgliedstaaten und den genannten EWR-Staaten. Beteiligte einschließlich Unterauftragnehmer müssen in förderfähigen Ländern ansässig sein und von dort kontrolliert werden. Auch die Arbeiten müssen dort stattfinden. Eigentums- und Kontrollverhältnisse sind nachzuweisen.",
+          "KMU erhalten 75 % der anerkannten Kosten. Für andere Beteiligte gelten 50 %. Erwartet wird ein EU-Beitrag von 3 bis 5 Millionen Euro je Projekt. Begründete Abweichungen sind möglich. Diese Spanne ist keine feste Förderobergrenze. Das Themenbudget beträgt 20 Millionen Euro und steht unter dem Vorbehalt der endgültigen Arbeitsprogrammänderung.",
+          "Unteraufträge sollen nur einen begrenzten Projektanteil ausmachen. Mehr als 30 % der gesamten förderfähigen Kosten sind nur in sehr außergewöhnlichen und im Antrag begründeten Fällen vorgesehen. Unteraufträge dürfen nicht an Begünstigte oder verbundene Projektteilnehmer vergeben werden.",
+          "Der Projektstart liegt grundsätzlich nach Vertragsunterzeichnung. Ein rückwirkender Start ist ausnahmsweise mit Begründung möglich, frühestens ab Antragseinreichung. Bereits begonnene Projekte werden einzeln geprüft. Frühere Kosten werden nicht erstattet. Die vorgesehene Laufzeit beträgt 36 Monate, andere Laufzeiten sind möglich.",
+          "Sie müssen ausreichende finanzielle und operative Kapazitäten nachweisen. Die Auswahl erfolgt nach Bewertung und verfügbarem Budget. Doppelförderung derselben Kosten aus EU-Mitteln ist ausgeschlossen. Geräte werden grundsätzlich über Abschreibung berücksichtigt, für ausdrücklich gelistete Geräte sind Vollkosten möglich. Separate Projektwebsites sind nicht förderfähig. Für KI gelten eine Ethikprüfung und Anforderungen an Datenschutz, menschliche Aufsicht und Robustheit."
+        ]
+      },
+      "cost_basis": {
+        "from": null,
+        "to": "Anerkannte Personalkosten, Unteraufträge, Reisekosten, Geräte sowie sonstige Waren und Dienstleistungen. Hinzu kommen intern verrechnete Leistungen und eine Gemeinkostenpauschale von 7 % auf die dafür zugelassenen direkten Kosten. Erstattet werden tatsächliche förderfähige Kosten sowie zulässige Einheitskosten und Pauschalen."
+      },
+      "summary": {
+        "from": null,
+        "to": "Sie entwickeln und implementieren KI-gestützte Cybersicherheitssoftware für KMU, etwa für Risikoanalysen, automatisierte Warnungen und Vorfallmeldungen."
+      },
+      "calculation_allowed": {
+        "from": null,
+        "to": false
+      },
+      "relevance": {
+        "from": null,
+        "to": "conditional"
+      },
+      "relevance_reason": {
+        "from": null,
+        "to": "Softwareentwicklung, Datenanalyse und Schnittstellen sind im Rahmen spezialisierter KI-Cybersicherheitsprojekte förderfähig. Die erwartete Projektgröße und die Beschränkung von Unteraufträgen begrenzen die Eignung für typische Kundenaufträge."
+      },
+      "confidence": {
+        "from": null,
+        "to": "medium"
+      },
+      "uncertainty": {
+        "from": null,
+        "to": [
+          "Der veröffentlichte Zeitplan ist als indikativ bezeichnet. Das Budget hängt ausdrücklich von der endgültigen Annahme der Arbeitsprogrammänderung ab."
+        ]
+      },
+      "sources": {
+        "from": null,
+        "to": [
+          "https://www.ffg.at/sites/default/files/2026-09/DEP%20call%2011%20to%20be%20replaced.pdf"
+        ]
+      }
+    },
+    "sources": [
+      "https://www.ffg.at/sites/default/files/2026-09/DEP%20call%2011%20to%20be%20replaced.pdf"
+    ]
   }
 ]
