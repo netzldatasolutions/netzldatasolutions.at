@@ -244,18 +244,18 @@
         "software"
       ],
       "conditions": [
-        "KMU aller Branchen mit mindestens einem Jahr Betriebsstätte in Wien. Wertschöpfende Tätigkeiten müssen überwiegend dort erbracht werden.",
-        "Reichen Sie den vollständigen Antrag vor Projektbeginn ein. Kosten sind erst nach Antragstellung und Projektstart anerkennbar. Maximale Projektlaufzeit zwei Jahre.",
-        "Nachvollziehbarer Digitalisierungsplan mit Prozessbezug erforderlich. Einzelmaßnahmen sind ausgeschlossen.",
-        "Keine internen Personalkosten, aktivierten Eigenleistungen, laufenden Betriebskosten, Standard-IT, reinen Ersatzinvestitionen oder Webseiten-Erstellung bzw. -Erneuerung. Rechnungen mit förderbaren Kosten unter 200 Euro netto sind ausgeschlossen. Bei Schulungen zählen nur Kurskosten.",
-        "Mindestens 10.000 Euro anerkannte Projektkosten. De-minimis- und Kumulierungsregeln beachten. Förderung abhängig vom verfügbaren Budget, ohne Rechtsanspruch.",
-        "Quartalsweise Juryentscheidung im Wettbewerb. Nächste Stichtage: 30. September und 31. Dezember 2026."
+        "Sie müssen als KMU seit mindestens einem Jahr eine Betriebsstätte in Wien haben und Ihre wertschöpfenden Tätigkeiten überwiegend dort erbringen. Es darf kein negativer Saldo bei der Stadtkasse bestehen. GesbR sowie zahlungsunfähige oder überschuldete Unternehmen sind ausgeschlossen.",
+        "Reichen Sie den vollständigen Antrag online vor Projektbeginn ein. Kosten sind erst nach Antragstellung und Projektstart anerkennbar. Die maximale Projektlaufzeit beträgt zwei Jahre.",
+        "Ihr Vorhaben muss auf einem nachvollziehbaren Digitalisierungsplan beruhen und betriebliche Prozesse verbessern. Einzelmaßnahmen sind ausgeschlossen.",
+        "Nicht förderbar sind interne Personalkosten, aktivierte Eigenleistungen, laufende Betriebskosten, Standard-IT, reine Ersatzinvestitionen und Webseiten-Erstellung oder -Erneuerung. Webshops als Einzelmaßnahme und reine Maschinenanschaffungen sind ausgeschlossen. Rechnungen mit förderbaren Kosten unter 200 Euro netto sind ausgeschlossen. Bei Schulungen zählen nur Kurskosten.",
+        "Mindestens 10.000 Euro anerkannte Projektkosten sind erforderlich. Kosten müssen projektbezogen, ortsüblich, selbst getragen und bei der Endabrechnung bezahlt sein. Grundsätzlich zählen Nettokosten, außer bei nachgewiesen fehlender Vorsteuerabzugsberechtigung. De-minimis- und Kumulierungsregeln gelten.",
+        "Die Jury bewertet quartalsweise im Wettbewerb. Der nächste Einreichstichtag ist der 31. Dezember 2026. Die Förderung hängt vom verfügbaren Budget ab und es besteht kein Rechtsanspruch. Endbericht und Endabrechnung sind spätestens drei Monate nach Projektabschluss online vorzulegen."
       ],
-      "cost_basis": "Anerkannte projektbezogene externe Entwicklungs-, Implementierungs- und Beratungskosten, Schulungskurskosten sowie notwendige aktivierbare Sachinvestitionen, Software und Lizenzen. Keine internen Personalkosten.",
-      "summary": "Interne Abläufe mit digitalen Lösungen und Schnittstellen verbessern.",
+      "cost_basis": "Anerkannte projektbezogene externe Entwicklungs-, Implementierungs- und Beratungskosten sowie Schulungskurskosten. Hinzu kommen notwendige aktivierbare Sachinvestitionen, Software und Lizenzen. Interne Personalkosten sind ausgeschlossen.",
+      "summary": "Sie verbessern interne Abläufe mit digitalen Lösungen und Schnittstellen auf Basis eines nachvollziehbaren Digitalisierungsplans.",
       "calculation_allowed": true,
       "relevance": "direct",
-      "relevance_reason": "Für individuelle Software, Schnittstellen und durchgängige digitale Arbeitsabläufe mit nachvollziehbarem Digitalisierungsplan.",
+      "relevance_reason": "Individuelle Software, Schnittstellen und automatisierte digitale Arbeitsabläufe sind unmittelbar passende Projektinhalte.",
       "confidence": "high",
       "uncertainty": [],
       "sources": [
@@ -283,21 +283,21 @@
         },
         {
           "fields": [
-            "funding_rate",
-            "max_funding",
-            "min_project_volume"
-          ],
-          "source": "https://wirtschaftsagentur.at/aktuelle-foerderungen-der-wirtschaftsagentur-wien/foerderung-digitalisierung/",
-          "quote": "Maximale Fördersumme pro Projekt:\n50.000 Euro pro Projekt\nFörderquote:\n50 %\nMindestprojektgröße:\n10.000 Euro"
-        },
-        {
-          "fields": [
             "status",
             "valid_from",
             "valid_until"
           ],
           "source": "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={f5274183-3f0f-4a3e-b4cc-9a19e1edbec6}",
           "quote": "Eine Antragstellung ist von 01.01.2024 – 31.12.2026 laufend möglich."
+        },
+        {
+          "fields": [
+            "funding_rate",
+            "max_funding",
+            "min_project_volume"
+          ],
+          "source": "https://wirtschaftsagentur.at/aktuelle-foerderungen-der-wirtschaftsagentur-wien/foerderung-digitalisierung/",
+          "quote": "Maximale Fördersumme pro Projekt:\n50.000 Euro pro Projekt\nFörderquote:\n50 %\nMindestprojektgröße:\n10.000 Euro"
         },
         {
           "fields": [
@@ -355,7 +355,7 @@
             "conditions"
           ],
           "source": "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={f5274183-3f0f-4a3e-b4cc-9a19e1edbec6}",
-          "quote": "aktivierte Eigenleistung\n● Kosten des laufenden Geschäftsbetriebs\n● Steuern, öffentliche Gebühren und Finanzierungskosten\n● Anschaffung von Grundstücken und Gebäuden\n● Rechnungen mit förderbaren Kosten unter EUR 200 netto\n● Anschaffung von Standard-Software und -Hardware sowie Webshops\nals Einzelmaßnahme\n● reine Ersatzinvestitionen"
+          "quote": "● aktivierte Eigenleistung\n● Kosten des laufenden Geschäftsbetriebs\n● Steuern, öffentliche Gebühren und Finanzierungskosten\n● Anschaffung von Grundstücken und Gebäuden\n● Rechnungen mit förderbaren Kosten unter EUR 200 netto\n● Anschaffung von Standard-Software und -Hardware sowie Webshops\nals Einzelmaßnahme\n● reine Ersatzinvestitionen"
         },
         {
           "fields": [
@@ -363,7 +363,7 @@
             "conditions"
           ],
           "source": "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={f5274183-3f0f-4a3e-b4cc-9a19e1edbec6}",
-          "quote": "Kosten für die Entwicklung und Implementierung digitaler Lösungen\n● Kosten für Schulungs- und Qualifizierungsmaßnahmen (förderbar sind\nnur die Kurskosten)\n● Beratungskosten im Zuge der Umsetzung und Implementierung des\nDigitalisierungsprojekts"
+          "quote": "Externe Dienstleistungen\n● Kosten für die Entwicklung und Implementierung digitaler Lösungen\n● Kosten für Schulungs- und Qualifizierungsmaßnahmen (förderbar sind\nnur die Kurskosten)\n● Beratungskosten im Zuge der Umsetzung und Implementierung des\nDigitalisierungsprojekts"
         },
         {
           "fields": [
@@ -371,7 +371,7 @@
             "eligible_topics"
           ],
           "source": "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={f5274183-3f0f-4a3e-b4cc-9a19e1edbec6}",
-          "quote": "aktivierbare Investitionen in materielle Anlagewerte, die zur Umset-\nzung des Digitalisierungsprojekts notwendige(n) Hardware, digitalen\nKommunikationseinrichtungen, Maschinen, Geräte, Anlagen und Sys-\nteme\n● Software und Lizenzen"
+          "quote": "● aktivierbare Investitionen in materielle Anlagewerte, die zur Umset-\nzung des Digitalisierungsprojekts notwendige(n) Hardware, digitalen\nKommunikationseinrichtungen, Maschinen, Geräte, Anlagen und Sys-\nteme\n● Software und Lizenzen"
         },
         {
           "fields": [
@@ -414,11 +414,46 @@
             "conditions"
           ],
           "source": "https://wirtschaftsagentur.at/aktuelle-foerderungen-der-wirtschaftsagentur-wien/foerderung-digitalisierung/",
-          "quote": "Einreichstichtage:\n30. September, 31. Dezember 2026"
+          "quote": "Einreichstichtage:\n31. Dezember 2026"
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={f5274183-3f0f-4a3e-b4cc-9a19e1edbec6}",
+          "quote": "Unmittelbar nach Abschluss des geförderten Projekts, längstens jedoch 3\nMonate nach Projektabschluss, ist online ein aussagekräftiger Endbericht\ninkl. Endabrechnung der tatsächlich angefallenen Projektkosten vorzule-\ngen."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={c61e17cd-c4c3-40a1-9a30-9506b988b838}",
+          "quote": "b) keinen negativen Saldo bei der Stadtkasse der Stadt Wien aufweisen."
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={c61e17cd-c4c3-40a1-9a30-9506b988b838}",
+          "quote": "a) Gesellschaften bürgerlichen Rechts (Ge sbR) aufgrund mangelnder Rechtsfähigkeit (selbst\ndann, wenn sie ein Unternehmen betreiben),\nb) Förderwerber*innen, die zahlungsunfähig oder überschuldet (§§ 66 und 67 IO) sind oder\ngegen die ein Insolvenzverfahren (§ 1 IO) eröffnet wurde,"
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={c61e17cd-c4c3-40a1-9a30-9506b988b838}",
+          "quote": "Projektkosten können nur dann als förderbar anerkannt werden, wenn sie\na) in ihren Positionen klar definiert sind,\nb) in unmittelbarem Projektzusammenhang stehen,\nc) sich im ortsüblichen Ausmaß bewegen,\nd) von den Förderwerber*innen selbst getragen werden,\ne) zum Zeitpunkt der Endabrechnung nachgewiesenermaßen tatsächlich angefallen und\nbezahlt sind,"
+        },
+        {
+          "fields": [
+            "conditions"
+          ],
+          "source": "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={c61e17cd-c4c3-40a1-9a30-9506b988b838}",
+          "quote": "h) den Nettokosten entsprechen, es sei denn, die Förderwerber*innen sind nachweislich nicht\nvorsteuerabzugsberechtigt."
         }
       ],
-      "verified_at": "2026-09-29T12:11:45.895Z",
-      "last_changed": "2026-09-29T12:52:45.240Z"
+      "verified_at": "2026-11-10T05:31:37.135Z",
+      "last_changed": "2026-11-10T05:31:37.135Z"
     },
     {
       "id": "burgenland-digital",

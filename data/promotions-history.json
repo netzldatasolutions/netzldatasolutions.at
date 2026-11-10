@@ -1121,5 +1121,47 @@
     "sources": [
       "https://www.ffg.at/sites/default/files/2026-09/DEP%20call%2011%20to%20be%20replaced.pdf"
     ]
+  },
+  {
+    "at": "2026-11-10T05:31:37.135Z",
+    "id": "wien-digitalisierung",
+    "summary": "Aktualisiert: Bedingungen, Programminformationen.",
+    "changes": {
+      "conditions": {
+        "from": [
+          "KMU aller Branchen mit mindestens einem Jahr Betriebsstätte in Wien. Wertschöpfende Tätigkeiten müssen überwiegend dort erbracht werden.",
+          "Reichen Sie den vollständigen Antrag vor Projektbeginn ein. Kosten sind erst nach Antragstellung und Projektstart anerkennbar. Maximale Projektlaufzeit zwei Jahre.",
+          "Nachvollziehbarer Digitalisierungsplan mit Prozessbezug erforderlich. Einzelmaßnahmen sind ausgeschlossen.",
+          "Keine internen Personalkosten, aktivierten Eigenleistungen, laufenden Betriebskosten, Standard-IT, reinen Ersatzinvestitionen oder Webseiten-Erstellung bzw. -Erneuerung. Rechnungen mit förderbaren Kosten unter 200 Euro netto sind ausgeschlossen. Bei Schulungen zählen nur Kurskosten.",
+          "Mindestens 10.000 Euro anerkannte Projektkosten. De-minimis- und Kumulierungsregeln beachten. Förderung abhängig vom verfügbaren Budget, ohne Rechtsanspruch.",
+          "Quartalsweise Juryentscheidung im Wettbewerb. Nächste Stichtage: 30. September und 31. Dezember 2026."
+        ],
+        "to": [
+          "Sie müssen als KMU seit mindestens einem Jahr eine Betriebsstätte in Wien haben und Ihre wertschöpfenden Tätigkeiten überwiegend dort erbringen. Es darf kein negativer Saldo bei der Stadtkasse bestehen. GesbR sowie zahlungsunfähige oder überschuldete Unternehmen sind ausgeschlossen.",
+          "Reichen Sie den vollständigen Antrag online vor Projektbeginn ein. Kosten sind erst nach Antragstellung und Projektstart anerkennbar. Die maximale Projektlaufzeit beträgt zwei Jahre.",
+          "Ihr Vorhaben muss auf einem nachvollziehbaren Digitalisierungsplan beruhen und betriebliche Prozesse verbessern. Einzelmaßnahmen sind ausgeschlossen.",
+          "Nicht förderbar sind interne Personalkosten, aktivierte Eigenleistungen, laufende Betriebskosten, Standard-IT, reine Ersatzinvestitionen und Webseiten-Erstellung oder -Erneuerung. Webshops als Einzelmaßnahme und reine Maschinenanschaffungen sind ausgeschlossen. Rechnungen mit förderbaren Kosten unter 200 Euro netto sind ausgeschlossen. Bei Schulungen zählen nur Kurskosten.",
+          "Mindestens 10.000 Euro anerkannte Projektkosten sind erforderlich. Kosten müssen projektbezogen, ortsüblich, selbst getragen und bei der Endabrechnung bezahlt sein. Grundsätzlich zählen Nettokosten, außer bei nachgewiesen fehlender Vorsteuerabzugsberechtigung. De-minimis- und Kumulierungsregeln gelten.",
+          "Die Jury bewertet quartalsweise im Wettbewerb. Der nächste Einreichstichtag ist der 31. Dezember 2026. Die Förderung hängt vom verfügbaren Budget ab und es besteht kein Rechtsanspruch. Endbericht und Endabrechnung sind spätestens drei Monate nach Projektabschluss online vorzulegen."
+        ]
+      },
+      "cost_basis": {
+        "from": "Anerkannte projektbezogene externe Entwicklungs-, Implementierungs- und Beratungskosten, Schulungskurskosten sowie notwendige aktivierbare Sachinvestitionen, Software und Lizenzen. Keine internen Personalkosten.",
+        "to": "Anerkannte projektbezogene externe Entwicklungs-, Implementierungs- und Beratungskosten sowie Schulungskurskosten. Hinzu kommen notwendige aktivierbare Sachinvestitionen, Software und Lizenzen. Interne Personalkosten sind ausgeschlossen."
+      },
+      "summary": {
+        "from": "Interne Abläufe mit digitalen Lösungen und Schnittstellen verbessern.",
+        "to": "Sie verbessern interne Abläufe mit digitalen Lösungen und Schnittstellen auf Basis eines nachvollziehbaren Digitalisierungsplans."
+      },
+      "relevance_reason": {
+        "from": "Für individuelle Software, Schnittstellen und durchgängige digitale Arbeitsabläufe mit nachvollziehbarem Digitalisierungsplan.",
+        "to": "Individuelle Software, Schnittstellen und automatisierte digitale Arbeitsabläufe sind unmittelbar passende Projektinhalte."
+      }
+    },
+    "sources": [
+      "https://wirtschaftsagentur.at/aktuelle-foerderungen-der-wirtschaftsagentur-wien/foerderung-digitalisierung/",
+      "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={f5274183-3f0f-4a3e-b4cc-9a19e1edbec6}",
+      "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={c61e17cd-c4c3-40a1-9a30-9506b988b838}"
+    ]
   }
 ]
