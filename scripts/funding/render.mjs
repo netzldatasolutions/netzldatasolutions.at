@@ -1,6 +1,13 @@
 import { STATUSES, REGIONS, TOPICS, escapeHtml as h, euro, dateText, effectiveStatus, estimate, selectRadar, rank } from '../../assets/js/funding-core.js';
 
 export const disclaimer = 'Die Angaben dienen als erste Orientierung. Förderbedingungen können sich ändern. Über die tatsächliche Förderfähigkeit entscheidet die jeweilige Förderstelle. Prüfen Sie die offiziellen Bedingungen vor Projektstart.';
+export function amountText(p) {
+  return p.funding_rate !== null ? `Bis zu ${p.funding_rate} % Förderung${p.max_funding !== null ? `, maximal ${euro(p.max_funding)}` : ''}` : p.max_funding !== null ? `Maximal ${euro(p.max_funding)}, Quote siehe Bedingungen` : 'Förderhöhe laut offiziellen Bedingungen';
+}
+export function renderTeaser(programs, now) {
+  if (!programs.length) return '<p>Derzeit ist kein offenes Programm bestätigt. Alle erfassten Förderungen finden Sie in der Übersicht.</p>';
+  return `<ul class="funding-teaser" aria-label="Ausgewählte Förderprogramme">${programs.map(p => { const status = effectiveStatus(p, now); return `<li><a href="/foerderungen#${h(p.id)}"><span class="funding-teaser-region">${p.regions.map(r => h(REGIONS[r])).join(', ')}</span><strong>${h(p.name)}</strong><span class="funding-teaser-amount">${h(amountText(p))}</span><span class="funding-status funding-status-${status}" data-funding-status="${h(p.id)}">${STATUSES[status]}</span><span class="funding-teaser-arrow" aria-hidden="true">→</span></a></li>`; }).join('')}</ul>`;
+}
 export function renderCarousel(programs, { id, label, compact = false, now } = {}) {
   if (!programs.length) return '<p>Derzeit ist kein offenes Programm bestätigt. Alle erfassten Förderungen finden Sie in der Übersicht.</p>';
   return `<div class="funding-carousel${compact ? ' funding-carousel-compact' : ''}" data-funding-carousel role="region" aria-roledescription="Karussell" aria-label="${h(label)}">
@@ -12,7 +19,7 @@ export function renderCard(p, { compact = false, now = new Date() } = {}) {
   const status = effectiveStatus(p, now);
   const period = `${p.valid_from ? `Ab ${dateText(p.valid_from)}` : 'Beginn nicht angegeben'}${p.valid_until ? ` bis ${dateText(p.valid_until)}` : ', Ende nicht angegeben'}`;
   const deadlineTime = p.valid_until?.includes('T') ? `, ${new Intl.DateTimeFormat('de-AT', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Vienna' }).format(new Date(p.valid_until))} Uhr` : '';
-  const amount = p.funding_rate !== null ? `Bis zu ${p.funding_rate} % Förderung${p.max_funding !== null ? `, maximal ${euro(p.max_funding)}` : ''}` : p.max_funding !== null ? `Maximal ${euro(p.max_funding)}, Quote siehe Bedingungen` : 'Förderhöhe laut offiziellen Bedingungen';
+  const amount = amountText(p);
   const exampleCosts = Math.max(15000, p.min_project_volume || 0);
   const example = ['open', 'upcoming'].includes(status) ? estimate(p, exampleCosts) : null;
   return `<article class="funding-card" id="${compact ? 'radar-' : ''}${h(p.id)}">
@@ -31,10 +38,10 @@ export function renderCard(p, { compact = false, now = new Date() } = {}) {
 }
 export function renderRadar(programs, now) {
   return `<section class="section funding-radar" id="foerderradar" aria-labelledby="funding-title"><div class="shell">
-    <div class="section-heading"><p class="eyebrow">Förderungen für Ihr Vorhaben</p><h2 id="funding-title">Förder<em>radar.</em></h2><p>Welche Unterstützung zu Ihrem Projekt passen könnte. Ausgewählte Programme für Digitalisierung, Daten und Automatisierung.</p></div>
-    ${renderCarousel(selectRadar(programs, now), { id: 'radar-programme', label: 'Ausgewählte Förderprogramme', compact: true, now })}
+    <div class="section-heading"><p class="eyebrow">Förderungen für Ihr Vorhaben</p><h2 id="funding-title">Förder<em>radar.</em></h2><p>Für Digitalisierung, Daten und Automatisierung gibt es laufend passende Programme. Eine Auswahl, regelmäßig anhand offizieller Quellen geprüft.</p></div>
+    ${renderTeaser(selectRadar(programs, now), now)}
     <div class="funding-actions"><a class="button button-dark" href="/foerderungen#projektcheck">Projektcheck starten <span aria-hidden="true">↗</span></a><a class="text-link" href="/foerderungen">Alle Förderungen ansehen →</a></div>
-    <p class="funding-note">Regelmäßige Prüfung anhand offizieller Quellen. ${disclaimer}</p>
+    <p class="funding-note">${disclaimer}</p>
   </div></section>`;
 }
 export function renderCheck() {

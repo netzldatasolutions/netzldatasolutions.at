@@ -342,23 +342,29 @@
     .map((link) => document.querySelector(link.getAttribute("href")))
     .filter(Boolean);
 
-  if ("IntersectionObserver" in window) {
-    const sectionObserver = new IntersectionObserver((entries) => {
-      const visible = entries
-        .filter((entry) => entry.isIntersecting)
-        .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
+  if (sections.length) {
+    let navFrame = 0;
 
-      if (!visible) return;
-
-      sectionLinks.forEach((link) => {
-        link.classList.toggle("is-active", link.getAttribute("href") === `#${visible.target.id}`);
+    // The active link belongs to the section that crosses a reading line in the upper third.
+    const updateActiveLink = () => {
+      navFrame = 0;
+      const line = window.innerHeight * 0.35;
+      const current = sections.find((section) => {
+        const box = section.getBoundingClientRect();
+        return box.top <= line && box.bottom > line;
       });
-    }, {
-      threshold: [0.2, 0.45],
-      rootMargin: "-20% 0px -60%"
-    });
+      sectionLinks.forEach((link) => {
+        link.classList.toggle("is-active", Boolean(current) && link.getAttribute("href") === `#${current.id}`);
+      });
+    };
 
-    sections.forEach((section) => sectionObserver.observe(section));
+    const queueActiveLink = () => {
+      if (!navFrame) navFrame = window.requestAnimationFrame(updateActiveLink);
+    };
+
+    window.addEventListener("scroll", queueActiveLink, { passive: true });
+    window.addEventListener("resize", queueActiveLink, { passive: true });
+    updateActiveLink();
   }
 
 
@@ -434,6 +440,18 @@
     document.fonts?.ready.then(queueCarouselUpdate);
     updateCarousel();
     practiceCarousel.setAttribute("data-ready", "");
+  }
+
+
+  const calculatorCta = document.querySelector("[data-calculator-cta]");
+  if (calculatorCta && messageField && people && frequency && minutes && annualHours) {
+    let calculatorText = "";
+    calculatorCta.addEventListener("click", () => {
+      const current = messageField.value.trim();
+      if (current && current !== calculatorText.trim()) return;
+      calculatorText = `Ich möchte einen Ablauf vereinfachen: ${people.value} beteiligte Personen, ${frequency.value} Durchläufe pro Monat, je rund ${minutes.value} Minuten. Das sind etwa ${annualHours.textContent} Stunden pro Jahr.\n\n`;
+      messageField.value = calculatorText;
+    });
   }
 
   const year = document.querySelector("#current-year");

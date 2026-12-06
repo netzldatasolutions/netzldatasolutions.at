@@ -1,0 +1,376 @@
+/* Startseite: ruhige Typografie, wenig Rahmen, eine Akzentfarbe. */
+
+.anchor-alias {
+  position: absolute;
+  top: 0;
+}
+
+.services,
+.about-us {
+  position: relative;
+}
+
+/* Einstieg */
+.intro {
+  padding: 168px 0 96px;
+  background:
+    radial-gradient(circle at 92% 0%, rgba(167, 223, 97, 0.16), transparent 30rem),
+    var(--paper);
+}
+
+.intro h1 {
+  margin: 0;
+  font-size: clamp(3.4rem, 9.4vw, 9rem);
+  font-weight: 600;
+  letter-spacing: -0.07em;
+  line-height: 0.92;
+}
+
+.intro h1 em {
+  display: block;
+  color: var(--brand);
+  font-style: normal;
+}
+
+.intro-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 48px;
+  align-items: start;
+  margin-top: 56px;
+  padding-top: 32px;
+  border-top: 1px solid var(--line);
+}
+
+.intro-lead {
+  max-width: 520px;
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: clamp(1.1rem, 1.6vw, 1.32rem);
+  line-height: 1.6;
+}
+
+.intro-side {
+  display: grid;
+  gap: 28px;
+  justify-items: start;
+}
+
+.intro-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 18px 28px;
+}
+
+.intro-person {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.intro-person img {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 20%;
+}
+
+.intro-person p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.84rem;
+  line-height: 1.45;
+}
+
+.intro-person strong {
+  display: block;
+  color: var(--ink);
+  font-size: 0.92rem;
+}
+
+/* Leistungen */
+.services {
+  padding: 120px 0;
+  color: var(--ink);
+  background: var(--white);
+}
+
+.services-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  column-gap: 48px;
+  align-items: end;
+  margin-bottom: 56px;
+}
+
+.services-head .eyebrow {
+  grid-column: 1 / -1;
+}
+
+.services-head h2,
+.about-us-copy h2 {
+  margin: 0;
+  font-size: clamp(2.4rem, 4.6vw, 4.4rem);
+  font-weight: 600;
+  letter-spacing: -0.06em;
+  line-height: 1;
+}
+
+.services-head > p:last-child {
+  margin: 0 0 6px;
+  color: var(--muted);
+  font-size: 1.02rem;
+  line-height: 1.7;
+}
+
+.services-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--ink);
+}
+
+.services-list > li {
+  padding: 28px 32px 8px 0;
+}
+
+.services-list > li + li {
+  padding-left: 32px;
+  border-left: 1px solid var(--line);
+}
+
+.services-number {
+  display: block;
+  margin-bottom: 22px;
+  color: var(--brand);
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.services-list h3 {
+  margin: 0 0 10px;
+  font-size: 1.36rem;
+  letter-spacing: -0.02em;
+}
+
+.services-list p {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+
+.services-list ul {
+  margin: 20px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.services-list ul li {
+  padding: 9px 0;
+  border-top: 1px solid var(--line);
+  font-size: 0.86rem;
+  font-weight: 700;
+}
+
+.services-principle {
+  max-width: 760px;
+  margin: 56px 0 0;
+  padding-left: 18px;
+  border-left: 3px solid var(--brand);
+  color: var(--ink-soft);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.services-principle strong {
+  color: var(--ink);
+}
+
+/* Aus der Praxis */
+.practice-more {
+  margin-top: 28px;
+}
+
+/* Rechner */
+.calculator-cta {
+  width: 100%;
+  margin-top: 18px;
+}
+
+.effort {
+  padding: 110px 0;
+}
+
+/* Über uns */
+.about-us {
+  padding: 120px 0;
+  background: var(--paper-deep);
+}
+
+.about-us-grid {
+  display: grid;
+  grid-template-columns: minmax(240px, 0.42fr) minmax(0, 1fr);
+  gap: clamp(40px, 7vw, 96px);
+  align-items: start;
+}
+
+.about-us-photo {
+  margin: 0;
+}
+
+.about-us-photo img {
+  display: block;
+  width: 100%;
+  max-height: 460px;
+  border-radius: 8px;
+  object-fit: cover;
+  object-position: center 18%;
+}
+
+.about-us-photo figcaption {
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 0.74rem;
+  line-height: 1.6;
+}
+
+.about-us-photo a {
+  color: var(--ink-soft);
+  border-bottom: 1px solid currentColor;
+}
+
+.about-us-copy h2 {
+  margin-bottom: 26px;
+}
+
+.about-us-copy > p {
+  max-width: 620px;
+  margin: 0 0 14px;
+  color: var(--ink-soft);
+  line-height: 1.7;
+}
+
+.about-us-copy .about-us-lead {
+  color: var(--ink);
+  font-size: 1.16rem;
+}
+
+.about-us-steps-title {
+  margin: 40px 0 0;
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  scroll-margin-top: 110px;
+}
+
+.about-us-steps {
+  margin: 16px 0 32px;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+}
+
+.about-us-steps li {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: 16px;
+  padding: 16px 0;
+  border-top: 1px solid var(--line);
+  counter-increment: step;
+}
+
+.about-us-steps li::before {
+  color: var(--brand);
+  font-size: 0.78rem;
+  font-weight: 800;
+  content: "0" counter(step);
+}
+
+.about-us-steps strong {
+  font-size: 0.98rem;
+}
+
+.about-us-steps span {
+  color: var(--ink-soft);
+  font-size: 0.92rem;
+  line-height: 1.55;
+}
+
+@media (max-width: 1080px) {
+  .services-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .services-list > li,
+  .services-list > li + li {
+    padding: 26px 0 8px;
+    border-left: 0;
+  }
+
+  .services-list > li + li {
+    border-top: 1px solid var(--line);
+  }
+}
+
+@media (max-width: 860px) {
+  .intro {
+    padding: 128px 0 72px;
+  }
+
+  .intro-row,
+  .services-head,
+  .about-us-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .intro-row {
+    gap: 32px;
+    margin-top: 40px;
+  }
+
+  .services-head > p:last-child {
+    margin-top: 16px;
+  }
+
+  .about-us-photo {
+    display: grid;
+    grid-template-columns: 112px minmax(0, 1fr);
+    gap: 16px;
+    align-items: center;
+  }
+
+  .about-us-photo img {
+    width: 112px;
+    height: 136px;
+  }
+
+  .about-us-photo figcaption {
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 760px) {
+  .services,
+  .about-us {
+    padding: 80px 0;
+  }
+
+  .intro-actions .button {
+    width: 100%;
+  }
+
+  .about-us-steps li {
+    grid-template-columns: 36px minmax(0, 1fr);
+    gap: 4px 12px;
+  }
+
+  .about-us-steps span {
+    grid-column: 2;
+  }
+}

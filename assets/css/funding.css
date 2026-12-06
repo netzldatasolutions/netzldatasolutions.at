@@ -76,3 +76,22 @@
   .funding-carousel-track { scroll-behavior: auto; }
   .funding-carousel[data-carousel-ready] .funding-carousel-viewport { transition: none; }
 }
+.funding-teaser { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--ink); }
+.funding-teaser li { border-bottom: 1px solid var(--line); }
+.funding-teaser a { display: grid; grid-template-columns: 150px minmax(0, 1.5fr) minmax(0, 1fr) 132px 20px; gap: 20px; align-items: center; padding: 22px 0; transition: background 0.2s ease, padding 0.2s ease; }
+@media (hover: hover) { .funding-teaser a:hover { padding-inline: 12px; background: rgba(255, 255, 255, 0.6); } }
+.funding-teaser a:focus-visible { padding-inline: 12px; background: rgba(255, 255, 255, 0.6); }
+.funding-teaser-region { color: var(--muted); font-size: 0.8rem; font-weight: 700; }
+.funding-teaser strong { font-size: 1.06rem; line-height: 1.3; }
+.funding-teaser-amount { color: var(--ink-soft); font-size: 0.9rem; }
+.funding-teaser-arrow { color: var(--brand); font-weight: 800; }
+.funding-teaser .funding-status { justify-self: start; }
+@media (max-width: 760px) {
+  .funding-teaser a { grid-template-columns: minmax(0, 1fr) auto; gap: 6px 14px; }
+  .funding-teaser-region { grid-column: 1 / -1; }
+  .funding-teaser strong { grid-column: 1; }
+  .funding-teaser .funding-status { grid-column: 2; grid-row: 2; align-self: start; }
+  .funding-teaser-amount { grid-column: 1; }
+  .funding-teaser-arrow { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .funding-teaser a { transition: none; } }

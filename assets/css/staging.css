@@ -6437,26 +6437,11 @@ input[type="range"]::-moz-range-thumb {
   grid-template-rows: auto auto 1fr auto auto;
   min-height: 300px;
   padding: 24px;
-  border: 1px solid rgba(20, 35, 31, 0.13);
-  border-top: 4px solid var(--practice-accent);
+  border: 1px solid rgba(20, 35, 31, 0.12);
   border-radius: 8px;
   background: var(--white);
-  box-shadow: 0 10px 24px rgba(20, 35, 31, 0.06);
 }
 
-.practice-invoices,
-.practice-assistant {
-  --practice-accent: #f2c66d;
-}
-
-.practice-bank,
-.practice-agents {
-  --practice-accent: #79aee8;
-}
-
-.practice-data {
-  --practice-accent: #df8d7a;
-}
 
 .practice-tag {
   margin: 0 0 20px;
@@ -6652,4 +6637,19 @@ input[type="range"]::-moz-range-thumb {
   .practice-control {
     transition: none;
   }
+}
+
+/* Footer: lesbare Größe, Datenschutz-Button wie die übrigen Links */
+.footer-bottom p,
+.footer-bottom a,
+.footer-bottom .privacy-settings {
+  font-size: 0.72rem;
+}
+
+.footer-bottom .privacy-settings {
+  color: var(--muted);
+}
+
+.footer-bottom .privacy-settings:hover {
+  color: var(--ink);
 }

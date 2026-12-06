@@ -206,3 +206,17 @@ test('autonomous content commit excludes unrelated staged work and handles new b
   await writeFile(join(repo,'index.html'),(await readFile(join(repo,'index.html'),'utf8'))+'\n<!-- deliberate edit -->');
   await assert.rejects(deploy({data:next,previous:next,history:[],commit:true,verify:false,repo,now,probeUrl:''}),/local changes/);
 });
+
+test('homepage radar is a compact teaser that links to the detail page', async () => {
+  const { renderRadar } = await import('../scripts/funding/render.mjs');
+  const data = JSON.parse(await readFile(new URL('../data/promotions.json', import.meta.url), 'utf8'));
+  const now = new Date('2026-12-06T12:00:00Z');
+  const html = renderRadar(data.programs, now);
+  const selected = selectRadar(data.programs, now);
+  assert.match(html, /class="funding-teaser"/);
+  assert.doesNotMatch(html, /<details|funding-card|Kostenbasis/);
+  for (const p of selected) {
+    assert.ok(html.includes(`href="/foerderungen#${p.id}"`));
+    assert.ok(html.includes(`data-funding-status="${p.id}"`));
+  }
+});

@@ -27,8 +27,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link href="assets/css/staging.css?v=20261206" rel="stylesheet">
-  <link href="/assets/css/funding.css" rel="stylesheet">
+  <link href="assets/css/staging.css?v=20261207" rel="stylesheet">
+  <link href="assets/css/home.css?v=20261207" rel="stylesheet">
+  <link href="/assets/css/funding.css?v=20261207" rel="stylesheet">
   <!-- funding:meta:start -->
 <meta name="funding-data" content="/assets/data/funding/122365303ba37a5d4377641872d3abc5f5ce1f2d926bc6bbe337c47d6afd64e4.json">
     <!-- funding:meta:end -->
@@ -64,11 +65,9 @@
         <span></span><span></span>
       </button>
       <nav class="site-nav" id="site-nav" aria-label="Hauptnavigation">
-        <a href="#wandel">Leistungen &amp; Beispiele</a>
-        <a href="#arbeitsweise">Arbeitsweise</a>
-        <a href="#ueber-uns">Über uns</a>
-        <a href="#ki">KI im Betrieb</a>
+        <a href="#leistungen">Leistungen</a>
         <a href="#praxis">Aus der Praxis</a>
+        <a href="#ueber-uns">Über uns</a>
         <a href="#foerderradar">Förderradar</a>
         <a class="nav-cta" href="#kontakt">Projekt besprechen <span aria-hidden="true">↗</span></a>
       </nav>
@@ -76,265 +75,56 @@
   </header>
 
   <main id="main">
-    <section class="hero" id="start">
-      <div class="hero-backdrop" aria-hidden="true"></div>
-      <div class="shell hero-grid">
-        <div class="hero-copy reveal">
-          <p class="eyebrow">Software &amp; Automatisierung für KMU</p>
-          <h1>Mehr Zeit für's <em>Wesentliche.</em></h1>
-          <p class="hero-lead">Wir vereinfachen, was im Arbeitsalltag Zeit kostet.</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#kontakt">Unverbindlich kennenlernen <span aria-hidden="true">↗</span></a>
-            <a class="text-link" href="#wandel">So kann das aussehen <span aria-hidden="true">↓</span></a>
-          </div>
-        </div>
-
-        <div class="workflow-visual reveal" role="img" aria-label="Vergleich: Ein Wochenbericht benötigt manuell fast zwei Stunden. Automatisiert ist er jeden Montag geprüft fertig.">
-          <div class="visual-label">Der Wochenbericht am Montagmorgen</div>
-          <div class="workflow-grid-lines" aria-hidden="true"></div>
-          <div class="morning-comparison">
-            <div class="manual-morning">
-              <div class="morning-head"><span>Ohne Automatisierung</span><strong>jeden Montag</strong></div>
-              <ol class="manual-tasks">
-                <li><span>CRM-Export laden</span><strong>20 Min.</strong></li>
-                <li><span>Zahlen kopieren und bereinigen</span><strong>45 Min.</strong></li>
-                <li><span>Formeln und Abweichungen prüfen</span><strong>30 Min.</strong></li>
-                <li><span>Bericht erstellen und versenden</span><strong>15 Min.</strong></li>
-              </ol>
-              <div class="manual-total"><span>Gebundene Arbeitszeit</span><strong>1 Std. 50 Min.</strong></div>
-            </div>
-
-            <div class="automation-switch" aria-hidden="true"><i>→</i></div>
-
-            <div class="automatic-morning">
-              <strong>Ihr Wochenbericht ist fertig.</strong>
-              <p>Daten aktualisiert, geprüft und automatisch versendet.</p>
-              <span class="status-ready">Erledigt, bevor der Arbeitstag beginnt</span>
-            </div>
-          </div>
-          <div class="workflow-outcomes" aria-hidden="true">
-            <span><del>Excel-Chaos</del><strong>Ein klarer Ablauf</strong></span>
-            <span><del>Bauchgefühl</del><strong>Aktuelle Zahlen</strong></span>
-            <span><del>Administration</del><strong>Zeit fürs Kerngeschäft</strong></span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section transformation scroll-sequence combined-story" id="wandel" data-scroll-sequence style="--sequence-count: 3">
-      <span class="section-anchor" id="leistungen" aria-hidden="true"></span>
-      <div class="shell sequence-shell">
-        <div class="mobile-story-intro">
-          <h2>Beispiele aus dem <em>Arbeitsalltag.</em></h2>
-        </div>
-        <div class="mobile-story-cards" aria-label="Kurze Beispiele für vereinfachte Abläufe">
-          <article>
-            <span>01</span>
-            <h3>Eigene Tools für Ihr Team</h3>
-            <p>Formulare, Freigaben, Aufgaben und Portale passend zu Ihrem Betrieb.</p>
-          </article>
-          <article>
-            <span>02</span>
-            <h3>Systeme arbeiten zusammen</h3>
-            <p>Schnittstellen verbinden bestehende Software, damit Daten nicht doppelt erfasst werden.</p>
-          </article>
-          <article>
-            <span>03</span>
-            <h3>Daten &amp; Reporting automatisieren</h3>
-            <p>Berichte, Dashboards und Kennzahlen aktualisieren sich aus den richtigen Quellen.</p>
-          </article>
-        </div>
-        <div class="sequence-stage">
-          <div class="sequence-heading">
-            <div class="sequence-title">
-              <h2>Drei Beispiele aus dem <em>Arbeitsalltag.</em></h2>
-            </div>
-          </div>
-
-          <div class="sequence-slides">
-            <article class="sequence-slide transformation-slide is-active" data-sequence-slide>
-              <div class="sequence-copy">
-                <p class="sequence-label">Ein Montag im Büro</p>
-                <h3>Der Monatsbericht wird automatisch erstellt.</h3>
-                <dl class="clear-comparison"><div><dt>Heute</dt><dd>Listen öffnen, Werte kopieren und Formeln kontrollieren.</dd></div><div><dt>Danach</dt><dd>Ein geprüfter Bericht steht pünktlich bereit.</dd></div></dl>
-              </div>
-              <div class="file-merge-visual" aria-label="Dateien aus Verkauf, Lager, Kosten, Zeiten und Planung werden automatisch importiert, geprüft und als fertiger Bericht ausgegeben.">
-                <div class="file-stack" aria-hidden="true"><span>Verkauf.xlsx</span><span>Lager.xlsx</span><span>Kosten.xlsx</span><span>Zeiten.xlsx</span><span>Planung.xlsx</span></div>
-                <div class="merge-line" aria-hidden="true"><i></i></div>
-                <div class="merge-result"><small>Automatischer Ablauf</small><strong>Importieren → prüfen → Bericht erstellen</strong><span>Monatsbericht bereit</span></div>
-              </div>
-            </article>
-
-            <article class="sequence-slide transformation-slide" data-sequence-slide aria-hidden="true">
-              <div class="sequence-copy">
-                <p class="sequence-label">Vor dem Kundentermin</p>
-                <h3>Aktuelle Zahlen auf einen Blick.</h3>
-                <dl class="clear-comparison"><div><dt>Heute</dt><dd>Export laden, Spalten bereinigen und Zahlen zusammensuchen.</dd></div><div><dt>Danach</dt><dd>Ein übersichtliches Dashboard ist jeden Morgen aktuell.</dd></div></dl>
-              </div>
-              <div class="dashboard-window" aria-label="Professionelles Vertriebsdashboard mit Umsatz, Aufträgen, Pipeline sowie mehreren Balken und Linien.">
-                <div class="dashboard-toolbar"><span>Vertriebsübersicht</span><strong>Heute, 07:00</strong></div>
-                <div class="dashboard-kpis"><div><small>Umsatz</small><strong>€ 284.600</strong><span>+12,4 %</span></div><div><small>Neue Aufträge</small><strong>47</strong><span>+8,1 %</span></div><div><small>Pipeline</small><strong>€ 612.000</strong><span>+16,8 %</span></div></div>
-                <div class="dashboard-chart-head"><strong>Entwicklung</strong><span><i class="legend-lime"></i>Umsatz <i class="legend-gold"></i>Aufträge</span></div>
-                <canvas class="dashboard-canvas" width="700" height="250" role="img" aria-label="Balken für das monatliche Volumen und zwei Linien für Umsatz und Aufträge.">Umsatz und Aufträge entwickeln sich positiv.</canvas>
-              </div>
-            </article>
-
-            <article class="sequence-slide transformation-slide request-slide" data-sequence-slide aria-hidden="true">
-              <div class="sequence-copy">
-                <p class="sequence-label">Eine Anfrage kommt herein</p>
-                <h3>Aus Anfragen werden klare Aufgaben.</h3>
-                <dl class="clear-comparison"><div><dt>Heute</dt><dd>E-Mails weiterleiten, Zuständigkeit klären und später nachfragen.</dd></div><div><dt>Danach</dt><dd>Die Anfrage wird erfasst, zugeordnet und mit Status im Team bearbeitet.</dd></div></dl>
-              </div>
-              <div class="request-flow" aria-label="Eine Anfrage aus E-Mail oder Formular wird erfasst, automatisch zugeordnet und als Aufgabe mit Status vorbereitet.">
-                <div><span>01</span><small>Eingang</small><strong>E-Mail oder Formular</strong></div><i aria-hidden="true">→</i><div><span>02</span><small>Workflow</small><strong>Thema, Frist und Zuständigkeit erkennen</strong></div><i aria-hidden="true">→</i><div class="request-ready"><span>03</span><small>Aufgabe</small><strong>Zugeordnet mit Status</strong></div>
-              </div>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="scope-strip" aria-labelledby="scope-title">
-      <div class="shell scope-inner reveal">
-        <div>
-          <p class="scope-kicker">Der gemeinsame Nenner</p>
-          <h2 id="scope-title">Lösungen für Abläufe, die <em>Zeit kosten</em></h2>
-          <p class="scope-lead">Vom Formular bis zur Schnittstelle: Wir bauen, was Ihren Alltag einfacher macht.</p>
-        </div>
-        <ul aria-label="Weitere Bereiche, in denen wir unterstützen">
-          <li>Interne Tools</li>
-          <li>Freigaben &amp; Workflows</li>
-          <li>Portale &amp; Formulare</li>
-          <li>Schnittstellen</li>
-          <li>Dokumente &amp; Datenerfassung</li>
-          <li>Reporting &amp; Kennzahlen</li>
-          <li>Kundenservice</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section effort" id="zeitcheck">
-      <div class="shell effort-grid">
-        <div class="section-heading compact-heading reveal">
-          <h2>Was kostet ein manueller Ablauf <em>wirklich?</em></h2>
-        </div>
-        <div class="effort-calculator reveal" aria-labelledby="calculator-title">
-          <div class="calculator-head"><p id="calculator-title">Beispielrechnung</p><span>unverbindliche Orientierung</span></div>
-          <div class="range-group">
-            <div class="range-label"><label for="people">Beteiligte Personen</label><output id="people-output" for="people">2</output></div>
-            <input id="people" type="range" min="1" max="15" value="2" step="1">
-            <div class="range-scale"><span>1</span><span>15</span></div>
-          </div>
-          <div class="range-group">
-            <div class="range-label"><label for="frequency">Durchläufe pro Monat</label><output id="frequency-output" for="frequency">10</output></div>
-            <input id="frequency" type="range" min="1" max="60" value="10" step="1">
-            <div class="range-scale"><span>1</span><span>60</span></div>
-          </div>
-          <div class="range-group">
-            <div class="range-label"><label for="minutes">Minuten pro Durchlauf</label><output id="minutes-output" for="minutes">25</output></div>
-            <input id="minutes" type="range" min="5" max="180" value="25" step="5">
-            <div class="range-scale"><span>5</span><span>180</span></div>
-          </div>
-          <div class="calculator-result" aria-live="polite">
-            <p>In diesem Ablauf stecken rund</p>
-            <strong><span id="annual-hours">100</span> Stunden</strong>
-            <p>Arbeitszeit pro Jahr.</p>
-          </div>
-          <p class="calculator-note">Nicht jeder Schritt lässt sich automatisieren – aber jeder gute Prozess lässt sich vereinfachen.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="section collaboration" id="arbeitsweise">
+    <section class="intro" id="start" aria-labelledby="intro-title">
       <div class="shell">
-        <div class="section-heading compact-heading reveal">
-          <h2>Klein anfangen. <em>Sauber</em> umsetzen.</h2>
-        </div>
-        <div class="steps reveal">
-          <article>
-            <div class="step-icon" aria-hidden="true"><img src="assets/icons/messages-square.svg" alt="" width="42" height="42"></div>
-            <h3>Zuhören &amp; verstehen</h3>
-            <p>Wir betrachten den echten Ablauf, die Daten und das Ziel.</p>
-          </article>
-          <article>
-            <div class="step-icon" aria-hidden="true"><img src="assets/icons/scan-search.svg" alt="" width="42" height="42"></div>
-            <h3>Den Hebel finden</h3>
-            <p>Wir wählen die kleinste Verbesserung mit spürbarem Nutzen.</p>
-          </article>
-          <article>
-            <div class="step-icon" aria-hidden="true"><img src="assets/icons/badge-check.svg" alt="" width="42" height="42"></div>
-            <h3>Nachhaltig umsetzen</h3>
-            <p>Verständlich dokumentiert, eingeführt und langfristig wartbar.</p>
-          </article>
+        <p class="eyebrow">Software, Automatisierung und KI für KMU</p>
+        <h1 id="intro-title">Mehr Zeit für's <em>Wesentliche.</em></h1>
+        <div class="intro-row">
+          <p class="intro-lead">Wir vereinfachen, was im Arbeitsalltag Zeit kostet. Mit eigenen Werkzeugen, verbundenen Systemen und KI dort, wo sie verlässlich hilft.</p>
+          <div class="intro-side">
+            <div class="intro-actions">
+              <a class="button button-primary" href="#kontakt">Unverbindlich kennenlernen <span aria-hidden="true">↗</span></a>
+              <a class="text-link" href="#praxis">Beispiele aus der Praxis <span aria-hidden="true">↓</span></a>
+            </div>
+            <div class="intro-person">
+              <img src="assets/img/profile.webp" alt="" width="56" height="56">
+              <p><strong>Daniel Netzl</strong>Gründer und Ihr persönlicher Ansprechpartner aus Niederösterreich</p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section about" id="ueber-uns">
-      <div class="shell about-grid">
-        <div class="about-image reveal">
-          <div class="portrait-frame">
-            <img src="assets/img/profile.webp" alt="Daniel Netzl, Gründer von Netzl Data Solutions" width="640" height="800" loading="lazy">
-          </div>
-          <p>Daniel Netzl — Gründer &amp; Data Solutions Engineer</p>
-          <p class="photo-credit">Foto: <a href="https://www.instagram.com/ideas.ofanna/" target="_blank" rel="noopener noreferrer">Anna Sebjanic (ANNAagentur)</a></p>
+    <section class="section services" id="leistungen" aria-labelledby="services-title">
+      <span class="anchor-alias" id="wandel" aria-hidden="true"></span>
+      <span class="anchor-alias" id="ki" aria-hidden="true"></span>
+      <div class="shell">
+        <div class="services-head reveal">
+          <p class="eyebrow"><span></span>Leistungen</p>
+          <h2 id="services-title">Was wir für Sie bauen.</h2>
+          <p>Klein anfangen, an vorhandene Systeme anschließen und im Alltag nutzen.</p>
         </div>
-        <div class="about-copy reveal">
-          <h2>Technologie, die im <em>Alltag</em> funktioniert.</h2>
-          <p class="about-lead">Hinter Netzl Data Solutions steht Daniel Netzl – MSc im Bereich Künstliche Intelligenz, mit Erfahrung aus Industrie und Technologieprojekten.</p>
-          <p>Direkte Zusammenarbeit, verständliche Lösungen und genau so viel Technik, wie Ihr Betrieb tatsächlich braucht.</p>
-          <a class="text-link" href="#kontakt">Direkt ins Gespräch kommen <span aria-hidden="true">↗</span></a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section ai-practice" id="ki">
-      <div class="shell ai-grid ai-overview-grid">
-        <div class="ai-copy ai-overview-copy reveal">
-          <p class="eyebrow">KI im Betrieb</p>
-          <h2>KI dort einsetzen, wo sie <em>wirklich hilft.</em></h2>
-          <p class="ai-intro"><strong>Nicht als Spielerei.</strong> Sondern für Prognosen, Dokumente, Entscheidungen und Abläufe, bei denen KI verlässlich vorbereitet, prüft oder Hinweise gibt.</p>
-          <div class="ai-principles" aria-label="Grundsätze für KI-Projekte">
-            <span>Konkreter Nutzen</span>
-            <span>Prüfbares Ergebnis</span>
-            <span>Menschliche Kontrolle</span>
-          </div>
-        </div>
-
-        <div class="ai-usecase-panel reveal" aria-label="KI-Anwendungsfälle für KMU">
-          <article class="ai-usecase ai-forecast">
-            <div class="ai-usecase-head"><span>Prognosen</span><strong>Planung</strong></div>
-            <h3>Bedarf, Umsatz oder Auslastung früher einschätzen.</h3>
-            <p>Historische Daten werden zu realistischen Vorschauen für Einkauf, Personal oder Vertrieb.</p>
-            <div class="ai-mini-forecast" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><b><span></span><span></span><span></span><span></span><span></span><span></span></b></div>
-          </article>
-
-          <article class="ai-usecase ai-documents">
-            <div class="ai-usecase-head"><span>Dokumente</span><strong>Wissen</strong></div>
-            <h3>Informationen schneller finden und prüfen.</h3>
-            <p>PDFs, E-Mails und interne Unterlagen auslesen, vergleichen und strukturiert erfassen.</p>
-            <div class="ai-mini-docs" aria-hidden="true"><i></i><i></i><i></i><span>geprüft</span></div>
-          </article>
-
-          <article class="ai-usecase ai-assistants">
-            <div class="ai-usecase-head"><span>Agenten</span><strong>Abläufe</strong></div>
-            <h3>Wiederkehrende Arbeit vorbereiten.</h3>
-            <p>Anfragen einordnen, Systeme prüfen, Aufgaben anlegen und bei Unsicherheit stoppen.</p>
-            <div class="ai-mini-route" aria-hidden="true"><span>E-Mail</span><i></i><span>Aufgabe</span></div>
-          </article>
-
-          <article class="ai-usecase ai-quality">
-            <div class="ai-usecase-head"><span>Qualität</span><strong>Entscheidungen</strong></div>
-            <h3>Auffälligkeiten sichtbar machen.</h3>
-            <p>Abweichungen, Risiken oder fehlende Angaben erkennen, bevor sie liegen bleiben.</p>
-            <div class="ai-mini-checks" aria-hidden="true"><span></span><span></span><span></span></div>
-          </article>
-
-          <div class="ai-standard">
-            <span>Unser Maßstab</span>
-            <strong>KI nur dort, wo das Ergebnis überprüfbar ist und im Alltag wirklich hilft.</strong>
-          </div>
-        </div>
+        <ol class="services-list reveal">
+          <li>
+            <span class="services-number">01</span>
+            <h3>Eigene Werkzeuge</h3>
+            <p>Formulare, Freigaben, Portale und interne Tools, die genau zu Ihrem Ablauf passen.</p>
+            <ul><li>Angebote und Rechnungen</li><li>Kunden- und Projektverwaltung</li><li>Freigaben im Team</li></ul>
+          </li>
+          <li>
+            <span class="services-number">02</span>
+            <h3>Systeme verbinden</h3>
+            <p>Schnittstellen zwischen vorhandener Software, damit nichts doppelt erfasst wird.</p>
+            <ul><li>Bankkonto und Buchhaltung</li><li>Webshop und Warenwirtschaft</li><li>E-Mail und Aufgaben</li></ul>
+          </li>
+          <li>
+            <span class="services-number">03</span>
+            <h3>Auswertungen und KI</h3>
+            <p>Berichte aus den richtigen Quellen und KI für Dokumente und Routinearbeit.</p>
+            <ul><li>Monatsberichte automatisch</li><li>Belege und PDFs auslesen</li><li>Fragen an die eigenen Daten</li></ul>
+          </li>
+        </ol>
+        <p class="services-principle reveal"><strong>KI mit Augenmaß.</strong> Wir setzen KI nur dort ein, wo das Ergebnis überprüfbar ist. Kritische Schritte bestätigt immer ein Mensch.</p>
       </div>
     </section>
 
@@ -418,73 +208,73 @@
           </div>
         </div>
 
-        <div class="practice-footer reveal">
-          <p><strong>Unser Grundsatz:</strong> KI bereitet vor, der Mensch entscheidet. Alles bleibt nachvollziehbar.</p>
-          <a class="button button-primary" href="/beispiele">Alle Beispiele ansehen <span aria-hidden="true">↗</span></a>
+        <div class="practice-more reveal">
+          <a class="text-link" href="/beispiele">Alle Beispiele im Detail ansehen <span aria-hidden="true">↗</span></a>
         </div>
       </div>
     </section>
 
-    <section class="product-strip" aria-labelledby="ticket-title">
-      <div class="shell product-strip-inner reveal">
-        <div class="product-copy">
-          <h2 id="ticket-title">Ihr eigener Ticketshop. Ohne Gebühr pro verkauftem Ticket.</h2>
-          <p>Einmal in Ihrem Branding eingerichtet, danach selbst verwaltet. Hosting, Wartung, Monitoring und Backups sind mit einer fixen Monatsrate abgedeckt.</p>
-          <div class="product-benefits" aria-label="Vorteile">
-            <span>Einmaliges Setup</span>
-            <span>Fixe Monatskosten</span>
-            <span>Keine Ticketgebühr</span>
-          </div>
+    <section class="section effort" id="zeitcheck">
+      <div class="shell effort-grid">
+        <div class="section-heading compact-heading reveal">
+          <h2>Was kostet ein manueller Ablauf <em>wirklich?</em></h2>
         </div>
-        <a class="button button-dark" href="https://tickets.netzldatasolutions.at/" target="_blank" rel="noopener noreferrer">Ticket-Hub ansehen <span aria-hidden="true">↗</span></a>
+        <div class="effort-calculator reveal" aria-labelledby="calculator-title">
+          <div class="calculator-head"><p id="calculator-title">Beispielrechnung</p><span>unverbindliche Orientierung</span></div>
+          <div class="range-group">
+            <div class="range-label"><label for="people">Beteiligte Personen</label><output id="people-output" for="people">2</output></div>
+            <input id="people" type="range" min="1" max="15" value="2" step="1">
+            <div class="range-scale"><span>1</span><span>15</span></div>
+          </div>
+          <div class="range-group">
+            <div class="range-label"><label for="frequency">Durchläufe pro Monat</label><output id="frequency-output" for="frequency">10</output></div>
+            <input id="frequency" type="range" min="1" max="60" value="10" step="1">
+            <div class="range-scale"><span>1</span><span>60</span></div>
+          </div>
+          <div class="range-group">
+            <div class="range-label"><label for="minutes">Minuten pro Durchlauf</label><output id="minutes-output" for="minutes">25</output></div>
+            <input id="minutes" type="range" min="5" max="180" value="25" step="5">
+            <div class="range-scale"><span>5</span><span>180</span></div>
+          </div>
+          <div class="calculator-result" aria-live="polite">
+            <p>In diesem Ablauf stecken rund</p>
+            <strong><span id="annual-hours">100</span> Stunden</strong>
+            <p>Arbeitszeit pro Jahr.</p>
+          </div>
+          <p class="calculator-note">Nicht jeder Schritt lässt sich automatisieren. Aber jeder gute Prozess lässt sich vereinfachen.</p>
+          <a class="button button-primary calculator-cta" href="#kontakt" data-calculator-cta>Diesen Ablauf besprechen <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about-us" id="ueber-uns" aria-labelledby="about-title">
+      <div class="shell about-us-grid">
+        <figure class="about-us-photo reveal">
+          <img src="assets/img/profile.webp" alt="Daniel Netzl, Gründer von Netzl Data Solutions" width="640" height="800" loading="lazy">
+          <figcaption>Daniel Netzl, Gründer und Data Solutions Engineer<br><span class="photo-credit">Foto: <a href="https://www.instagram.com/ideas.ofanna/" target="_blank" rel="noopener noreferrer">Anna Sebjanic (ANNAagentur)</a></span></figcaption>
+        </figure>
+        <div class="about-us-copy reveal">
+          <p class="eyebrow"><span></span>Über uns</p>
+          <h2 id="about-title">Technologie, die im Alltag funktioniert.</h2>
+          <p class="about-us-lead">Hinter Netzl Data Solutions steht Daniel Netzl, MSc im Bereich Künstliche Intelligenz, mit Erfahrung aus Industrie und Technologieprojekten.</p>
+          <p>Direkte Zusammenarbeit, verständliche Lösungen und genau so viel Technik, wie Ihr Betrieb tatsächlich braucht.</p>
+          <h3 class="about-us-steps-title" id="arbeitsweise">So arbeiten wir</h3>
+          <ol class="about-us-steps">
+            <li><strong>Zuhören und verstehen</strong><span>Wir betrachten den echten Ablauf, die Daten und das Ziel.</span></li>
+            <li><strong>Den Hebel finden</strong><span>Wir wählen die kleinste Verbesserung mit spürbarem Nutzen.</span></li>
+            <li><strong>Nachhaltig umsetzen</strong><span>Verständlich dokumentiert, eingeführt und langfristig wartbar.</span></li>
+          </ol>
+          <a class="text-link" href="#kontakt">Direkt ins Gespräch kommen <span aria-hidden="true">↗</span></a>
+        </div>
       </div>
     </section>
 
     <!-- funding:radar:start -->
 <section class="section funding-radar" id="foerderradar" aria-labelledby="funding-title"><div class="shell">
-    <div class="section-heading"><p class="eyebrow">Förderungen für Ihr Vorhaben</p><h2 id="funding-title">Förder<em>radar.</em></h2><p>Welche Unterstützung zu Ihrem Projekt passen könnte. Ausgewählte Programme für Digitalisierung, Daten und Automatisierung.</p></div>
-    <div class="funding-carousel funding-carousel-compact" data-funding-carousel role="region" aria-roledescription="Karussell" aria-label="Ausgewählte Förderprogramme">
-    <div class="funding-carousel-viewport"><div class="funding-carousel-track" id="radar-programme" tabindex="0" aria-label="Ausgewählte Förderprogramme, seitlich blättern"><article class="funding-card" id="radar-digi4wirtschaft-noe">
-    <div class="funding-card-top"><span class="funding-region">Niederösterreich</span><span class="funding-status funding-status-open" data-funding-status="digi4wirtschaft-noe">Offen</span></div>
-    <h3>digi4Wirtschaft – digi Investition</h3><p class="funding-provider">Land Niederösterreich</p>
-    <p class="funding-amount">Bis zu 20 % Förderung, maximal € 25.000</p>
-    <p>Sie verbinden bestehende digitale Daten und nutzen sie für betriebliche Abläufe, Auswertungen, KI oder Energiesteuerung.</p>
-    <dl class="funding-facts"><div><dt>Projektkosten</dt><dd>Ab € 5.000</dd></div><div><dt>Einreichung</dt><dd>Ab 01.10.2026 bis 31.12.2026</dd></div></dl>
-    <p class="funding-fit">Datenintegration, Schnittstellen, automatisierte Auswertungen und datenbasierte Energieoptimierung sind unmittelbar förderrelevante Projektinhalte.</p>
-    <p class="funding-condition">Sie müssen den Antrag mit Projektbeschreibung vor Projektbeginn und vor verbindlichen Bestellungen einreichen. Die Fachjury entscheidet im Rahmen des verfügbaren Budgets.</p>
-
-    <div class="funding-card-links"><a href="/foerderungen#digi4wirtschaft-noe">Bedingungen ansehen <span aria-hidden="true">↗</span></a><a href="https://www.noe.gv.at/noe/Wirtschaft-Tourismus-Technologie/Impulsprogramm_digi4Wirtschaft.html" rel="noopener noreferrer" target="_blank">Offizielle Quelle <span class="sr-only">(öffnet in neuem Tab)</span><span aria-hidden="true">↗</span></a></div>
-    <p class="funding-checked" data-funding-checked="digi4wirtschaft-noe">Zuletzt geprüft: 02.10.2026</p>
-
-  </article><article class="funding-card" id="radar-wien-digitalisierung">
-    <div class="funding-card-top"><span class="funding-region">Wien</span><span class="funding-status funding-status-open" data-funding-status="wien-digitalisierung">Offen</span></div>
-    <h3>Digitalisierung</h3><p class="funding-provider">Wirtschaftsagentur Wien</p>
-    <p class="funding-amount">Bis zu 50 % Förderung, maximal € 50.000</p>
-    <p>Sie verbessern interne Abläufe mit digitalen Lösungen und Schnittstellen auf Basis eines nachvollziehbaren Digitalisierungsplans.</p>
-    <dl class="funding-facts"><div><dt>Projektkosten</dt><dd>Ab € 10.000</dd></div><div><dt>Einreichung</dt><dd>Ab 01.01.2024 bis 31.12.2026</dd></div></dl>
-    <p class="funding-fit">Individuelle Software, Schnittstellen und automatisierte digitale Arbeitsabläufe sind unmittelbar passende Projektinhalte.</p>
-    <p class="funding-condition">Sie müssen als KMU seit mindestens einem Jahr eine Betriebsstätte in Wien haben und Ihre wertschöpfenden Tätigkeiten überwiegend dort erbringen. Es darf kein negativer Saldo bei der Stadtkasse bestehen. GesbR sowie zahlungsunfähige oder überschuldete Unternehmen sind ausgeschlossen.</p>
-    <p class="funding-example">Rechenbeispiel: € 15.000 anerkannte Kosten → bis zu € 7.500 Förderung.</p>
-    <div class="funding-card-links"><a href="/foerderungen#wien-digitalisierung">Bedingungen ansehen <span aria-hidden="true">↗</span></a><a href="https://wirtschaftsagentur.at/aktuelle-foerderungen-der-wirtschaftsagentur-wien/foerderung-digitalisierung/" rel="noopener noreferrer" target="_blank">Offizielle Quelle <span class="sr-only">(öffnet in neuem Tab)</span><span aria-hidden="true">↗</span></a></div>
-    <p class="funding-checked" data-funding-checked="wien-digitalisierung">Zuletzt geprüft: 10.11.2026</p>
-
-  </article><article class="funding-card" id="radar-digital-eccc-2027-deploy-cyber-11-ai4sme">
-    <div class="funding-card-top"><span class="funding-region">Österreichweit</span><span class="funding-status funding-status-open" data-funding-status="digital-eccc-2027-deploy-cyber-11-ai4sme">Offen</span></div>
-    <h3>Digital Europe – AI4SME 2027: KI-gestützte Cybersicherheit für KMU</h3><p class="funding-provider">European Cybersecurity Competence Centre (ECCC)</p>
-    <p class="funding-amount">Bis zu 75 % Förderung</p>
-    <p>Sie entwickeln und implementieren KI-gestützte Cybersicherheitssoftware für KMU, etwa für Risikoanalysen, automatisierte Warnungen und Vorfallmeldungen.</p>
-    <dl class="funding-facts"><div><dt>Projektkosten</dt><dd>Mindestbetrag nicht angegeben</dd></div><div><dt>Einreichung</dt><dd>Ab 01.09.2026 bis 14.01.2027, 17:00 Uhr</dd></div></dl>
-    <p class="funding-fit">Softwareentwicklung, Datenanalyse und Schnittstellen sind im Rahmen spezialisierter KI-Cybersicherheitsprojekte förderfähig. Die erwartete Projektgröße und die Beschränkung von Unteraufträgen begrenzen die Eignung für typische Kundenaufträge.</p>
-    <p class="funding-condition">Sie entwickeln, adaptieren und validieren KI-gestützte Cybersicherheitslösungen für KMU. Dazu gehören automatisierte Risikoanalysen, Schnittstellen, Bedrohungserkennung und Meldesysteme. Einzelanträge sind möglich.</p><p class="funding-cost-basis">Anerkannte Personalkosten, Unteraufträge, Reisekosten, Geräte sowie sonstige Waren und Dienstleistungen. Hinzu kommen intern verrechnete Leistungen und eine Gemeinkostenpauschale von 7 % auf die dafür zugelassenen direkten Kosten. Erstattet werden tatsächliche förderfähige Kosten sowie zulässige Einheitskosten und Pauschalen.</p>
-
-    <div class="funding-card-links"><a href="/foerderungen#digital-eccc-2027-deploy-cyber-11-ai4sme">Bedingungen ansehen <span aria-hidden="true">↗</span></a><a href="https://www.ffg.at/sites/default/files/2026-09/DEP%20call%2011%20to%20be%20replaced.pdf" rel="noopener noreferrer" target="_blank">Offizielle Quelle <span class="sr-only">(öffnet in neuem Tab)</span><span aria-hidden="true">↗</span></a></div>
-    <p class="funding-checked" data-funding-checked="digital-eccc-2027-deploy-cyber-11-ai4sme">Zuletzt geprüft: 13.10.2026</p>
-
-  </article></div></div>
-    <div class="funding-carousel-progress" aria-hidden="true" hidden><span></span></div>
-  </div>
+    <div class="section-heading"><p class="eyebrow">Förderungen für Ihr Vorhaben</p><h2 id="funding-title">Förder<em>radar.</em></h2><p>Für Digitalisierung, Daten und Automatisierung gibt es laufend passende Programme. Eine Auswahl, regelmäßig anhand offizieller Quellen geprüft.</p></div>
+    <ul class="funding-teaser" aria-label="Ausgewählte Förderprogramme"><li><a href="/foerderungen#digi4wirtschaft-noe"><span class="funding-teaser-region">Niederösterreich</span><strong>digi4Wirtschaft – digi Investition</strong><span class="funding-teaser-amount">Bis zu 20 % Förderung, maximal € 25.000</span><span class="funding-status funding-status-open" data-funding-status="digi4wirtschaft-noe">Offen</span><span class="funding-teaser-arrow" aria-hidden="true">→</span></a></li><li><a href="/foerderungen#wien-digitalisierung"><span class="funding-teaser-region">Wien</span><strong>Digitalisierung</strong><span class="funding-teaser-amount">Bis zu 50 % Förderung, maximal € 50.000</span><span class="funding-status funding-status-open" data-funding-status="wien-digitalisierung">Offen</span><span class="funding-teaser-arrow" aria-hidden="true">→</span></a></li><li><a href="/foerderungen#digital-eccc-2027-deploy-cyber-11-ai4sme"><span class="funding-teaser-region">Österreichweit</span><strong>Digital Europe – AI4SME 2027: KI-gestützte Cybersicherheit für KMU</strong><span class="funding-teaser-amount">Bis zu 75 % Förderung</span><span class="funding-status funding-status-open" data-funding-status="digital-eccc-2027-deploy-cyber-11-ai4sme">Offen</span><span class="funding-teaser-arrow" aria-hidden="true">→</span></a></li></ul>
     <div class="funding-actions"><a class="button button-dark" href="/foerderungen#projektcheck">Projektcheck starten <span aria-hidden="true">↗</span></a><a class="text-link" href="/foerderungen">Alle Förderungen ansehen →</a></div>
-    <p class="funding-note">Regelmäßige Prüfung anhand offizieller Quellen. Die Angaben dienen als erste Orientierung. Förderbedingungen können sich ändern. Über die tatsächliche Förderfähigkeit entscheidet die jeweilige Förderstelle. Prüfen Sie die offiziellen Bedingungen vor Projektstart.</p>
+    <p class="funding-note">Die Angaben dienen als erste Orientierung. Förderbedingungen können sich ändern. Über die tatsächliche Förderfähigkeit entscheidet die jeweilige Förderstelle. Prüfen Sie die offiziellen Bedingungen vor Projektstart.</p>
   </div></section>
     <!-- funding:radar:end -->
 
@@ -586,6 +376,8 @@
         <a href="/csv-konverter">CSV-Konverter</a>
         <a href="/bild-komprimator">Bild-Komprimator</a>
         <a href="/bild-konverter">Bild-Konverter</a>
+        <a href="/beispiele">Beispiele</a>
+        <a href="https://tickets.netzldatasolutions.at/">Ticket-Hub</a>
         <a href="/impressum">Impressum</a>
         <a href="/datenschutz">Datenschutz</a>
         <button class="privacy-settings" type="button" data-analytics-settings>Datenschutz-Einstellungen</button>
@@ -594,7 +386,7 @@
   </footer>
 
   <script src="/assets/js/analytics.js" defer></script>
-  <script src="assets/js/staging.js?v=20261206" defer></script>
+  <script src="assets/js/staging.js?v=20261207" defer></script>
   <script type="module" src="/assets/js/funding.js"></script>
 </body>
 </html>
