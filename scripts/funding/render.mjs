@@ -38,7 +38,7 @@ export function renderCard(p, { compact = false, now = new Date() } = {}) {
 }
 export function renderRadar(programs, now) {
   return `<section class="section funding-radar" id="foerderradar" aria-labelledby="funding-title"><div class="shell">
-    <div class="section-heading"><p class="eyebrow">Förderungen für Ihr Vorhaben</p><h2 id="funding-title">Förder<em>radar.</em></h2><p>Für Digitalisierung, Daten und Automatisierung gibt es laufend passende Programme. Eine Auswahl, regelmäßig anhand offizieller Quellen geprüft.</p></div>
+    <div class="section-heading"><p class="eyebrow">Förderungen für Ihr Vorhaben</p><h2 id="funding-title">Förder<em>radar.</em></h2><p>Aktuelle Programme für Digitalisierung, regelmäßig anhand offizieller Quellen geprüft.</p></div>
     ${renderTeaser(selectRadar(programs, now), now)}
     <div class="funding-actions"><a class="button button-dark" href="/foerderungen#projektcheck">Projektcheck starten <span aria-hidden="true">↗</span></a><a class="text-link" href="/foerderungen">Alle Förderungen ansehen →</a></div>
     <p class="funding-note">${disclaimer}</p>

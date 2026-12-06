@@ -1519,3 +1519,28 @@ html.image-converter-document,
     padding: 72px 0;
   }
 }
+
+.example-shot {
+  grid-column: 1 / -1;
+  margin: 0;
+  padding: 16px;
+  border-radius: 8px;
+  background: var(--paper);
+}
+
+.example-shot img {
+  display: block;
+  width: 100%;
+  max-width: 760px;
+  height: auto;
+  margin-inline: auto;
+  border-radius: 6px;
+  box-shadow: 0 8px 24px rgba(20, 35, 31, 0.08);
+}
+
+.example-shot figcaption {
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 0.74rem;
+  text-align: center;
+}
