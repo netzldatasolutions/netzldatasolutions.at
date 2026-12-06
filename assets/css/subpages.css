@@ -1309,3 +1309,213 @@ html.image-converter-document,
     animation-duration: 1.6s;
   }
 }
+
+/* Beispiele aus der Praxis */
+.examples {
+  padding: 40px 0 110px;
+}
+
+.example-toc {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 48px;
+}
+
+.example-toc a {
+  padding: 9px 13px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.62);
+  color: var(--ink-soft);
+  font-size: 0.74rem;
+  font-weight: 800;
+}
+
+.example-toc a:hover,
+.example-toc a:focus-visible {
+  border-color: var(--ink);
+  color: var(--ink);
+}
+
+.example-case {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: 48px;
+  padding: 40px;
+  scroll-margin-top: 110px;
+  border: 1px solid rgba(20, 35, 31, 0.12);
+  border-left: 4px solid var(--practice-accent, var(--lime));
+  border-radius: 8px;
+  background: var(--white);
+}
+
+.example-case + .example-case {
+  margin-top: 16px;
+}
+
+.example-head h2 {
+  margin: 0;
+  hyphens: auto;
+  overflow-wrap: break-word;
+  font-size: clamp(1.6rem, 2.6vw, 2.3rem);
+  font-weight: 650;
+  letter-spacing: -0.035em;
+  line-height: 1.08;
+}
+
+.example-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.example-tech li {
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: var(--paper);
+  color: var(--ink-soft);
+  font-size: 0.66rem;
+  font-weight: 800;
+}
+
+.example-steps {
+  display: grid;
+  gap: 18px;
+  margin: 0;
+}
+
+.example-steps div {
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+
+.example-steps dt {
+  margin-bottom: 6px;
+  color: var(--brand);
+  font-size: 0.66rem;
+  font-weight: 850;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.example-steps dd {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 0.92rem;
+  line-height: 1.65;
+}
+
+.example-human {
+  padding: 16px 18px;
+  border-top: 0;
+  border-radius: 8px;
+  background: var(--paper);
+}
+
+.example-steps .example-human {
+  padding-top: 16px;
+  border-top: 0;
+}
+
+.examples-more {
+  padding: 96px 0;
+  background: var(--paper-deep);
+}
+
+.examples-more-head h2 {
+  margin: 0 0 40px;
+  max-width: 760px;
+  font-size: clamp(2.2rem, 4.4vw, 4rem);
+  font-weight: 600;
+  letter-spacing: -0.06em;
+  line-height: 1;
+}
+
+.examples-more-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.examples-more-grid article {
+  padding: 24px;
+  border: 1px solid rgba(20, 35, 31, 0.12);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.76);
+}
+
+.examples-more-grid h3 {
+  margin: 0 0 10px;
+  font-size: 1.12rem;
+}
+
+.examples-more-grid p {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 0.84rem;
+  line-height: 1.6;
+}
+
+.examples-cta {
+  padding: 96px 0;
+  color: var(--white);
+  background: var(--ink);
+}
+
+.examples-cta-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+}
+
+.examples-cta h2 {
+  margin: 0 0 12px;
+  font-size: clamp(2.2rem, 4.4vw, 4rem);
+  font-weight: 600;
+  letter-spacing: -0.06em;
+  line-height: 1;
+}
+
+.examples-cta h2 em {
+  color: var(--lime);
+  font-style: normal;
+}
+
+.examples-cta p {
+  margin: 0;
+  max-width: 520px;
+  color: rgba(255, 255, 255, 0.76);
+  line-height: 1.6;
+}
+
+@media (max-width: 1080px) {
+  .example-case {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+
+  .examples-more-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 760px) {
+  .example-case {
+    padding: 24px 20px;
+  }
+
+  .example-toc {
+    margin-bottom: 32px;
+  }
+
+  .examples-more,
+  .examples-cta {
+    padding: 72px 0;
+  }
+}

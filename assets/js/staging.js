@@ -361,6 +361,81 @@
     sections.forEach((section) => sectionObserver.observe(section));
   }
 
+
+  const interestLinks = document.querySelectorAll("[data-interest]");
+  const messageField = document.querySelector("#message");
+  const prefillInterest = (topic) => {
+    if (!messageField || !topic || messageField.value.trim()) return;
+    messageField.value = `Ich interessiere mich für: ${topic}.\n\n`;
+  };
+
+  interestLinks.forEach((link) => {
+    link.addEventListener("click", () => prefillInterest(link.dataset.interest));
+  });
+
+  const requestedInterest = new URLSearchParams(window.location.search).get("interesse");
+  if (requestedInterest && /^[\p{L} ,&-]{3,60}$/u.test(requestedInterest)) {
+    prefillInterest(requestedInterest);
+  }
+
+
+  const practiceCarousel = document.querySelector("[data-practice-carousel]");
+  const practiceTrack = practiceCarousel?.querySelector(".practice-track");
+
+  if (practiceCarousel && practiceTrack) {
+    const controls = Array.from(practiceCarousel.querySelectorAll("[data-carousel-dir]"));
+    const thumb = practiceCarousel.querySelector(".practice-progress span");
+    let frame = 0;
+
+    const updateCarousel = () => {
+      frame = 0;
+      const maximum = Math.max(0, practiceTrack.scrollWidth - practiceTrack.clientWidth);
+      const left = Math.min(maximum, Math.max(0, practiceTrack.scrollLeft));
+      const share = practiceTrack.scrollWidth > 0 ? Math.min(100, (practiceTrack.clientWidth / practiceTrack.scrollWidth) * 100) : 100;
+      practiceCarousel.toggleAttribute("data-static", maximum <= 2);
+      controls.forEach((control) => {
+        const direction = Number(control.dataset.carouselDir);
+        control.disabled = direction < 0 ? left <= 2 : left >= maximum - 2;
+      });
+      if (thumb) {
+        thumb.style.width = `${share}%`;
+        thumb.style.left = maximum > 0 ? `${(left / maximum) * (100 - share)}%` : "0%";
+      }
+    };
+
+    const queueCarouselUpdate = () => {
+      if (!frame) frame = window.requestAnimationFrame(updateCarousel);
+    };
+
+    controls.forEach((control) => {
+      control.addEventListener("click", () => {
+        const card = practiceTrack.querySelector(".practice-card");
+        const gap = parseFloat(getComputedStyle(practiceTrack).columnGap) || 0;
+        const cardStep = card ? card.offsetWidth + gap : practiceTrack.clientWidth;
+        const perView = Math.max(1, Math.floor((practiceTrack.clientWidth + gap) / cardStep));
+        practiceTrack.scrollBy({
+          left: Number(control.dataset.carouselDir) * cardStep * perView,
+          behavior: reduceMotion ? "auto" : "smooth"
+        });
+      });
+    });
+
+    practiceTrack.addEventListener("focusin", (event) => {
+      const card = event.target.closest(".practice-card");
+      if (!card) return;
+      const trackBox = practiceTrack.getBoundingClientRect();
+      const cardBox = card.getBoundingClientRect();
+      if (cardBox.left < trackBox.left || cardBox.right > trackBox.right) {
+        practiceTrack.scrollBy({ left: cardBox.left - trackBox.left - 6, behavior: reduceMotion ? "auto" : "smooth" });
+      }
+    });
+    practiceTrack.addEventListener("scroll", queueCarouselUpdate, { passive: true });
+    window.addEventListener("resize", queueCarouselUpdate, { passive: true });
+    document.fonts?.ready.then(queueCarouselUpdate);
+    updateCarousel();
+    practiceCarousel.setAttribute("data-ready", "");
+  }
+
   const year = document.querySelector("#current-year");
   if (year) year.textContent = String(new Date().getFullYear());
 })();

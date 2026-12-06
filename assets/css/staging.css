@@ -6313,3 +6313,343 @@ input[type="range"]::-moz-range-thumb {
     animation: none;
   }
 }
+
+/* Aus der Praxis: interne Lösungen als Beispiele */
+.practice {
+  background: var(--paper);
+}
+
+.practice .section-heading {
+  margin-bottom: 52px;
+}
+
+.practice-carousel {
+  --practice-gap: 14px;
+  --practice-card-width: calc((100% - 2 * var(--practice-gap)) / 3);
+  min-width: 0;
+}
+
+.practice-track {
+  display: flex;
+  gap: var(--practice-gap);
+  min-width: 0;
+  margin: -6px -6px 0;
+  padding: 6px 6px 22px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: 6px;
+  overscroll-behavior-x: contain;
+  scrollbar-color: var(--brand) var(--paper-deep);
+  scrollbar-width: thin;
+}
+
+.practice-carousel[data-ready] .practice-track {
+  scrollbar-width: none;
+}
+
+.practice-carousel[data-ready] .practice-track::-webkit-scrollbar {
+  display: none;
+}
+
+.practice-track:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+  border-radius: 10px;
+}
+
+.practice-track > .practice-card {
+  flex: 0 0 var(--practice-card-width);
+  min-width: 0;
+  scroll-snap-align: start;
+}
+
+.practice-carousel-bar {
+  display: none;
+  align-items: center;
+  gap: 18px;
+  margin-top: 4px;
+}
+
+.practice-carousel[data-ready]:not([data-static]) .practice-carousel-bar {
+  display: flex;
+}
+
+.practice-progress {
+  position: relative;
+  flex: 1;
+  height: 4px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: var(--line);
+}
+
+.practice-progress span {
+  position: absolute;
+  inset-block: 0;
+  left: 0;
+  width: 50%;
+  border-radius: inherit;
+  background: var(--brand);
+}
+
+.practice-controls {
+  display: flex;
+  gap: 8px;
+}
+
+.practice-control {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  padding: 0;
+  border: 1px solid rgba(20, 35, 31, 0.18);
+  border-radius: 50%;
+  color: var(--ink);
+  background: var(--white);
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.practice-control:hover:not(:disabled) {
+  border-color: var(--ink);
+  color: var(--white);
+  background: var(--ink);
+}
+
+.practice-control:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 3px;
+}
+
+.practice-control:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.practice-card {
+  --practice-accent: var(--lime);
+  display: grid;
+  grid-template-rows: auto auto 1fr auto auto;
+  min-height: 300px;
+  padding: 24px;
+  border: 1px solid rgba(20, 35, 31, 0.13);
+  border-top: 4px solid var(--practice-accent);
+  border-radius: 8px;
+  background: var(--white);
+  box-shadow: 0 10px 24px rgba(20, 35, 31, 0.06);
+}
+
+.practice-invoices,
+.practice-assistant {
+  --practice-accent: #f2c66d;
+}
+
+.practice-bank,
+.practice-agents {
+  --practice-accent: #79aee8;
+}
+
+.practice-data {
+  --practice-accent: #df8d7a;
+}
+
+.practice-tag {
+  margin: 0 0 20px;
+  color: var(--brand);
+  font-size: 0.62rem;
+  font-weight: 850;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.practice-card h3 {
+  margin: 0;
+  font-size: clamp(1.12rem, 1.5vw, 1.36rem);
+  letter-spacing: -0.01em;
+  line-height: 1.22;
+}
+
+.practice-card > p:not(.practice-tag) {
+  margin: 12px 0 0;
+  color: var(--ink-soft);
+  font-size: 0.8rem;
+  line-height: 1.6;
+}
+
+.practice-mini {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-top: 22px;
+  padding: 12px;
+  border-radius: 8px;
+  background: var(--paper);
+  font-size: 0.64rem;
+  font-weight: 800;
+  color: var(--ink-soft);
+}
+
+.practice-mini > :where(span:not(.mini-arrow)) {
+  padding: 6px 9px;
+  border: 1px solid rgba(20, 35, 31, 0.12);
+  border-radius: 999px;
+  background: var(--white);
+  font-style: normal;
+}
+
+.practice-mini .mini-arrow {
+  color: var(--brand);
+}
+
+.practice-mini .mini-pill,
+.practice-mini .is-done {
+  border-color: transparent;
+  background: var(--practice-accent);
+  color: var(--ink);
+}
+
+.practice-mini .mini-file {
+  border-style: dashed;
+}
+
+.practice-mini-chat {
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.practice-mini-chat .mini-question {
+  align-self: flex-end;
+  border-radius: 14px 14px 4px 14px;
+  background: var(--ink);
+  color: var(--white);
+}
+
+.practice-mini-chat .mini-answer {
+  align-self: flex-start;
+  border-radius: 14px 14px 14px 4px;
+}
+
+.practice-mini-approval {
+  justify-content: space-between;
+}
+
+.practice-mini-approval .mini-button {
+  border-color: transparent;
+  background: var(--ink);
+  color: var(--white);
+}
+
+.practice-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  width: fit-content;
+  margin-top: 20px;
+  padding: 6px 0;
+  border-bottom: 1px solid currentColor;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.practice-link span {
+  transition: transform 0.25s ease;
+}
+
+.practice-link:hover span,
+.practice-link:focus-visible span {
+  transform: translateX(3px);
+}
+
+.practice-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  margin-top: 14px;
+  padding: 18px 20px;
+  border-radius: 8px;
+  color: var(--white);
+  background: var(--ink);
+}
+
+.practice-footer p {
+  margin: 0;
+  max-width: 620px;
+  font-size: 0.86rem;
+  line-height: 1.5;
+}
+
+.practice-footer strong {
+  color: var(--lime);
+}
+
+.practice-footer .button-primary {
+  color: var(--ink);
+  background: var(--lime);
+  box-shadow: none;
+}
+
+.practice-footer .button-primary:hover {
+  background: var(--lime-bright);
+}
+
+@media (max-width: 1080px) {
+  .practice-carousel {
+    --practice-card-width: calc((100% - var(--practice-gap)) / 2);
+  }
+}
+
+@media (max-width: 760px) {
+  .practice .section-heading {
+    margin-bottom: 36px;
+  }
+
+  .practice-carousel {
+    --practice-gap: 12px;
+    --practice-card-width: 86%;
+  }
+
+  .practice-card {
+    min-height: 0;
+    padding: 20px;
+  }
+
+  .practice-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 380px) {
+  .practice-carousel {
+    --practice-card-width: 90%;
+  }
+
+  .practice-card {
+    padding: 18px 16px;
+  }
+
+  .practice-mini {
+    gap: 4px;
+    padding: 10px 8px;
+    font-size: 0.6rem;
+  }
+
+  .practice-mini > :where(span:not(.mini-arrow)) {
+    padding: 5px 7px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .practice-link span,
+  .practice-control {
+    transition: none;
+  }
+}
