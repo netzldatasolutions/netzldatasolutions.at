@@ -456,4 +456,13 @@
 
   const year = document.querySelector("#current-year");
   if (year) year.textContent = String(new Date().getFullYear());
+
+  // Beispiele: Abschnitt öffnen, wenn ein Link direkt darauf zeigt
+  const openLinkedExample = () => {
+    const id = decodeURIComponent(location.hash.slice(1));
+    const details = id && document.getElementById(id)?.querySelector(":scope > .example-details");
+    if (details && !details.open) details.open = true;
+  };
+  openLinkedExample();
+  window.addEventListener("hashchange", openLinkedExample);
 })();

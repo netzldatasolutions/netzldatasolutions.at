@@ -21,7 +21,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link href="assets/css/staging.css?v=20261210" rel="stylesheet">
-  <link href="assets/css/subpages.css?v=20261209" rel="stylesheet">
+  <link href="assets/css/subpages.css?v=20261212" rel="stylesheet">
   <link href="/assets/css/analytics.css" rel="stylesheet">
   <script>document.documentElement.classList.add("js");</script>
 </head>
@@ -56,125 +56,139 @@
 
     <section class="section examples" id="beispiele" aria-label="Beispiele">
       <div class="shell">
-        <nav class="example-toc" aria-label="Beispiele auf dieser Seite">
-          <a href="#belege">Belege, die sich selbst erfassen</a>
-          <a href="#rechnungen">Rechnungen, die nicht vergessen werden</a>
-          <a href="#bankabgleich">Bankkonto und Belege im Abgleich</a>
-          <a href="#kreditkarte">Kreditkartenabrechnungen, sauber aufgeteilt</a>
-          <a href="#talk-to-your-data">Fragen an die eigenen Zahlen</a>
-          <a href="#ki-assistent">Ein Assistent, der vorher fragt</a>
-          <a href="#steuerunterlagen">Unterlagen für die Steuerberatung, vollständig</a>
-          <a href="#ki-team">Ein KI-Team, das Ideen prüft und Prototypen baut</a>
-        </nav>
         <article class="example-case practice-documents reveal" id="belege" aria-labelledby="belege-title">
-          <div class="example-head">
-            <p class="practice-tag">Dokumente &amp; KI</p>
-            <h2 id="belege-title">Belege, die sich selbst erfassen.</h2>
-            <ul class="example-tech" aria-label="Eingesetzte Technik"><li>PDF-Texterkennung</li><li>Sprachmodell mit festem Datenschema</li><li>Cloud-Ablage</li></ul>
-            <a class="practice-link" href="/?interesse=Belege%20automatisch%20erfassen#kontakt">Das für meinen Betrieb <span aria-hidden="true">→</span></a>
-          </div>
-          <dl class="example-steps">
-            <div><dt>Vorher</dt><dd>Jeder Beleg wird abgetippt und einsortiert.</dd></div>
-            <div><dt>Jetzt</dt><dd>Belege landen in einem Ordner. Die KI liest Lieferant, Beträge und Steuer aus und schlägt die Kategorie vor.</dd></div>
-            <div class="example-human"><dt>Bleibt beim Menschen</dt><dd>Sie bestätigen. Ohne KI greift eine regelbasierte Erkennung.</dd></div>
-          </dl>
-          <figure class="example-shot"><img src="assets/img/praxis/belege.webp" width="1400" height="354" alt="Ausschnitt aus der Belegübersicht, Beispieldaten" loading="lazy"><figcaption>Ausschnitt aus dem eigenen System, mit Beispieldaten.</figcaption></figure>
+          <details class="example-details" open>
+            <summary class="example-summary"><span class="practice-tag">Dokumente &amp; KI</span><h2 id="belege-title">Belege, die sich selbst erfassen.</h2><span class="example-toggle" aria-hidden="true"></span></summary>
+            <div class="example-body">
+              <div class="example-head">
+                <ul class="example-tech" aria-label="Eingesetzte Technik"><li>PDF-Texterkennung</li><li>Sprachmodell mit festem Datenschema</li><li>Cloud-Ablage</li></ul>
+                <a class="practice-link" href="/?interesse=Belege%20automatisch%20erfassen#kontakt">Das für meinen Betrieb <span aria-hidden="true">→</span></a>
+              </div>
+              <dl class="example-steps">
+                <div><dt>Vorher</dt><dd>Jeder Beleg wird abgetippt und einsortiert.</dd></div>
+                <div><dt>Jetzt</dt><dd>Belege landen in einem Ordner. Die KI liest Lieferant, Beträge und Steuer aus und schlägt die Kategorie vor.</dd></div>
+                <div class="example-human"><dt>Bleibt beim Menschen</dt><dd>Sie bestätigen. Ohne KI greift eine regelbasierte Erkennung.</dd></div>
+              </dl>
+              <figure class="example-shot"><img src="assets/img/praxis/belege.webp" width="1400" height="354" alt="Ausschnitt aus der Belegübersicht, Beispieldaten" loading="lazy"><figcaption>Ausschnitt aus dem eigenen System, mit Beispieldaten.</figcaption></figure>
+            </div>
+          </details>
         </article>
         <article class="example-case practice-invoices reveal" id="rechnungen" aria-labelledby="rechnungen-title">
-          <div class="example-head">
-            <p class="practice-tag">Automatisierung</p>
-            <h2 id="rechnungen-title">Rechnungen, die nicht vergessen werden.</h2>
-            <ul class="example-tech" aria-label="Eingesetzte Technik"><li>PDF-Erzeugung</li><li>E-Mail-Versand mit Zustellstatus</li><li>Serienrechnungen</li></ul>
-            <a class="practice-link" href="/?interesse=Rechnungen%20und%20Zahlungserinnerungen#kontakt">Das für meinen Betrieb <span aria-hidden="true">→</span></a>
-          </div>
-          <dl class="example-steps">
-            <div><dt>Vorher</dt><dd>Rechnungen in Excel, offene Posten im Kopf.</dd></div>
-            <div><dt>Jetzt</dt><dd>Angebot, Rechnung, Erinnerung und Serienrechnung an einem Ort. Offene Beträge bleiben sichtbar.</dd></div>
-            <div class="example-human"><dt>Bleibt beim Menschen</dt><dd>Einzelne Mails gehen erst nach Ihrer Freigabe hinaus.</dd></div>
-          </dl>
-          <figure class="example-shot"><img src="assets/img/praxis/rechnungen.webp" width="1400" height="420" alt="Ausschnitt aus der Rechnungsübersicht, Beispieldaten" loading="lazy"><figcaption>Ausschnitt aus dem eigenen System, mit Beispieldaten.</figcaption></figure>
+          <details class="example-details">
+            <summary class="example-summary"><span class="practice-tag">Automatisierung</span><h2 id="rechnungen-title">Rechnungen, die nicht vergessen werden.</h2><span class="example-toggle" aria-hidden="true"></span></summary>
+            <div class="example-body">
+              <div class="example-head">
+                <ul class="example-tech" aria-label="Eingesetzte Technik"><li>PDF-Erzeugung</li><li>E-Mail-Versand mit Zustellstatus</li><li>Serienrechnungen</li></ul>
+                <a class="practice-link" href="/?interesse=Rechnungen%20und%20Zahlungserinnerungen#kontakt">Das für meinen Betrieb <span aria-hidden="true">→</span></a>
+              </div>
+              <dl class="example-steps">
+                <div><dt>Vorher</dt><dd>Rechnungen in Excel, offene Posten im Kopf.</dd></div>
+                <div><dt>Jetzt</dt><dd>Angebot, Rechnung, Erinnerung und Serienrechnung an einem Ort. Offene Beträge bleiben sichtbar.</dd></div>
+                <div class="example-human"><dt>Bleibt beim Menschen</dt><dd>Einzelne Mails gehen erst nach Ihrer Freigabe hinaus.</dd></div>
+              </dl>
+              <figure class="example-shot"><img src="assets/img/praxis/rechnungen.webp" width="1400" height="420" alt="Ausschnitt aus der Rechnungsübersicht, Beispieldaten" loading="lazy"><figcaption>Ausschnitt aus dem eigenen System, mit Beispieldaten.</figcaption></figure>
+            </div>
+          </details>
         </article>
         <article class="example-case practice-bank reveal" id="bankabgleich" aria-labelledby="bankabgleich-title">
-          <div class="example-head">
-            <p class="practice-tag">Daten verbinden</p>
-            <h2 id="bankabgleich-title">Bankkonto und Belege im Abgleich.</h2>
-            <ul class="example-tech" aria-label="Eingesetzte Technik"><li>Open Banking (PSD2)</li><li>Geschützte interne Schnittstelle</li><li>Centgenaue Beträge</li></ul>
-            <a class="practice-link" href="/?interesse=Bankabgleich#kontakt">Das für meinen Betrieb <span aria-hidden="true">→</span></a>
-          </div>
-          <dl class="example-steps">
-            <div><dt>Vorher</dt><dd>Kontoauszug und Rechnungsliste Zeile für Zeile abhaken.</dd></div>
-            <div><dt>Jetzt</dt><dd>Kontobewegungen kommen automatisch. Das System schlägt passende Rechnungen und Belege vor und trennt privat von betrieblich.</dd></div>
-            <div class="example-human"><dt>Bleibt beim Menschen</dt><dd>Verknüpft wird erst nach Ihrer Bestätigung. Überweisungen löst das System nicht aus.</dd></div>
-          </dl>
-          <figure class="example-shot"><img src="assets/img/praxis/bank.webp" width="1400" height="818" alt="Ausschnitt aus dem Bankabgleich mit einem Zuordnungsvorschlag, Beispieldaten" loading="lazy"><figcaption>Ausschnitt aus dem eigenen System, mit Beispieldaten.</figcaption></figure>
+          <details class="example-details">
+            <summary class="example-summary"><span class="practice-tag">Daten verbinden</span><h2 id="bankabgleich-title">Bankkonto und Belege im Abgleich.</h2><span class="example-toggle" aria-hidden="true"></span></summary>
+            <div class="example-body">
+              <div class="example-head">
+                <ul class="example-tech" aria-label="Eingesetzte Technik"><li>Open Banking (PSD2)</li><li>Geschützte interne Schnittstelle</li><li>Centgenaue Beträge</li></ul>
+                <a class="practice-link" href="/?interesse=Bankabgleich#kontakt">Das für meinen Betrieb <span aria-hidden="true">→</span></a>
+              </div>
+              <dl class="example-steps">
+                <div><dt>Vorher</dt><dd>Kontoauszug und Rechnungsliste Zeile für Zeile abhaken.</dd></div>
+                <div><dt>Jetzt</dt><dd>Kontobewegungen kommen automatisch. Das System schlägt passende Rechnungen und Belege vor und trennt privat von betrieblich.</dd></div>
+                <div class="example-human"><dt>Bleibt beim Menschen</dt><dd>Verknüpft wird erst nach Ihrer Bestätigung. Überweisungen löst das System nicht aus.</dd></div>
+              </dl>
+              <figure class="example-shot"><img src="assets/img/praxis/bank.webp" width="1400" height="818" alt="Ausschnitt aus dem Bankabgleich mit einem Zuordnungsvorschlag, Beispieldaten" loading="lazy"><figcaption>Ausschnitt aus dem eigenen System, mit Beispieldaten.</figcaption></figure>
+            </div>
+          </details>
         </article>
         <article class="example-case practice-invoices reveal" id="kreditkarte" aria-labelledby="kreditkarte-title">
-          <div class="example-head">
-            <p class="practice-tag">Dokumente</p>
-            <h2 id="kreditkarte-title">Kreditkartenabrechnungen, sauber aufgeteilt.</h2>
-            <ul class="example-tech" aria-label="Eingesetzte Technik"><li>PDF-Auswertung</li><li>Kontrollsummen</li><li>Lernende Händlerregeln</li></ul>
-            <a class="practice-link" href="/?interesse=Kreditkartenabrechnungen%20aufteilen#kontakt">Das für meinen Betrieb <span aria-hidden="true">→</span></a>
-          </div>
-          <dl class="example-steps">
-            <div><dt>Vorher</dt><dd>Eine Sammelabbuchung verdeckt viele Einzelausgaben.</dd></div>
-            <div><dt>Jetzt</dt><dd>Die PDF-Abrechnung wird ausgelesen und nur übernommen, wenn alle Summen stimmen.</dd></div>
-            <div class="example-human"><dt>Bleibt beim Menschen</dt><dd>Unklare Abrechnungen werden abgelehnt statt geraten.</dd></div>
-          </dl>
+          <details class="example-details">
+            <summary class="example-summary"><span class="practice-tag">Dokumente</span><h2 id="kreditkarte-title">Kreditkartenabrechnungen, sauber aufgeteilt.</h2><span class="example-toggle" aria-hidden="true"></span></summary>
+            <div class="example-body">
+              <div class="example-head">
+                <ul class="example-tech" aria-label="Eingesetzte Technik"><li>PDF-Auswertung</li><li>Kontrollsummen</li><li>Lernende Händlerregeln</li></ul>
+                <a class="practice-link" href="/?interesse=Kreditkartenabrechnungen%20aufteilen#kontakt">Das für meinen Betrieb <span aria-hidden="true">→</span></a>
+              </div>
+              <dl class="example-steps">
+                <div><dt>Vorher</dt><dd>Eine Sammelabbuchung verdeckt viele Einzelausgaben.</dd></div>
+                <div><dt>Jetzt</dt><dd>Die PDF-Abrechnung wird ausgelesen und nur übernommen, wenn alle Summen stimmen.</dd></div>
+                <div class="example-human"><dt>Bleibt beim Menschen</dt><dd>Unklare Abrechnungen werden abgelehnt statt geraten.</dd></div>
+              </dl>
+            </div>
+          </details>
         </article>
         <article class="example-case practice-data reveal" id="talk-to-your-data" aria-labelledby="talk-to-your-data-title">
-          <div class="example-head">
-            <p class="practice-tag">Talk to your data</p>
-            <h2 id="talk-to-your-data-title">Fragen an die eigenen Zahlen.</h2>
-            <ul class="example-tech" aria-label="Eingesetzte Technik"><li>Model Context Protocol</li><li>Geschützte Anmeldung</li><li>Live-Daten statt Export</li></ul>
-            <a class="practice-link" href="/?interesse=Mit%20den%20eigenen%20Daten%20sprechen#kontakt">Das für meinen Betrieb <span aria-hidden="true">→</span></a>
-          </div>
-          <dl class="example-steps">
-            <div><dt>Vorher</dt><dd>Für eine Frage mehrere Listen öffnen.</dd></div>
-            <div><dt>Jetzt</dt><dd>Ein KI-Chat beantwortet Fragen wie „Welche Rechnungen sind überfällig?“ direkt aus den aktuellen Daten.</dd></div>
-            <div class="example-human"><dt>Bleibt beim Menschen</dt><dd>Zugang nur für berechtigte Personen. Änderungen werden protokolliert.</dd></div>
-          </dl>
-          <figure class="example-shot"><img src="assets/img/praxis/talk.webp" width="1400" height="1054" alt="Beispiel: Frage nach Verkäufen und Kunden, beantwortet mit Text und zwei Diagrammen, fiktive Daten" loading="lazy"><figcaption>Beispielhafte Darstellung mit fiktiven Daten.</figcaption></figure>
+          <details class="example-details">
+            <summary class="example-summary"><span class="practice-tag">Talk to your data</span><h2 id="talk-to-your-data-title">Fragen an die eigenen Zahlen.</h2><span class="example-toggle" aria-hidden="true"></span></summary>
+            <div class="example-body">
+              <div class="example-head">
+                <ul class="example-tech" aria-label="Eingesetzte Technik"><li>Model Context Protocol</li><li>Geschützte Anmeldung</li><li>Live-Daten statt Export</li></ul>
+                <a class="practice-link" href="/?interesse=Mit%20den%20eigenen%20Daten%20sprechen#kontakt">Das für meinen Betrieb <span aria-hidden="true">→</span></a>
+              </div>
+              <dl class="example-steps">
+                <div><dt>Vorher</dt><dd>Für eine Frage mehrere Listen öffnen.</dd></div>
+                <div><dt>Jetzt</dt><dd>Ein KI-Chat beantwortet Fragen wie „Welche Rechnungen sind überfällig?“ direkt aus den aktuellen Daten.</dd></div>
+                <div class="example-human"><dt>Bleibt beim Menschen</dt><dd>Zugang nur für berechtigte Personen. Änderungen werden protokolliert.</dd></div>
+              </dl>
+              <figure class="example-shot"><img src="assets/img/praxis/talk.webp" width="1400" height="1054" alt="Beispiel: Frage nach Verkäufen und Kunden, beantwortet mit Text und zwei Diagrammen, fiktive Daten" loading="lazy"><figcaption>Beispielhafte Darstellung mit fiktiven Daten.</figcaption></figure>
+            </div>
+          </details>
         </article>
         <article class="example-case practice-assistant reveal" id="ki-assistent" aria-labelledby="ki-assistent-title">
-          <div class="example-head">
-            <p class="practice-tag">KI-Assistent</p>
-            <h2 id="ki-assistent-title">Ein Assistent, der vorher fragt.</h2>
-            <ul class="example-tech" aria-label="Eingesetzte Technik"><li>Model Context Protocol</li><li>Versionsprüfung</li><li>Lückenloses Protokoll</li></ul>
-            <a class="practice-link" href="/?interesse=KI-Assistent%20mit%20Freigabe#kontakt">Das für meinen Betrieb <span aria-hidden="true">→</span></a>
-          </div>
-          <dl class="example-steps">
-            <div><dt>Vorher</dt><dd>Angebote und Antworten kosten Zeit, obwohl sie sich ähneln.</dd></div>
-            <div><dt>Jetzt</dt><dd>Die KI legt Kunden an, erstellt Angebote und bereitet Rechnungen und Antworten vor.</dd></div>
-            <div class="example-human"><dt>Bleibt beim Menschen</dt><dd>Mails entstehen als Entwurf. Test und Versand geben Sie frei.</dd></div>
-          </dl>
-          <figure class="example-shot"><img src="assets/img/praxis/freigabe.webp" width="1400" height="797" alt="Ausschnitt aus der Mail-Freigabe vor dem Versand, Beispieldaten" loading="lazy"><figcaption>Ausschnitt aus dem eigenen System, mit Beispieldaten.</figcaption></figure>
+          <details class="example-details">
+            <summary class="example-summary"><span class="practice-tag">KI-Assistent</span><h2 id="ki-assistent-title">Ein Assistent, der vorher fragt.</h2><span class="example-toggle" aria-hidden="true"></span></summary>
+            <div class="example-body">
+              <div class="example-head">
+                <ul class="example-tech" aria-label="Eingesetzte Technik"><li>Model Context Protocol</li><li>Versionsprüfung</li><li>Lückenloses Protokoll</li></ul>
+                <a class="practice-link" href="/?interesse=KI-Assistent%20mit%20Freigabe#kontakt">Das für meinen Betrieb <span aria-hidden="true">→</span></a>
+              </div>
+              <dl class="example-steps">
+                <div><dt>Vorher</dt><dd>Angebote und Antworten kosten Zeit, obwohl sie sich ähneln.</dd></div>
+                <div><dt>Jetzt</dt><dd>Die KI legt Kunden an, erstellt Angebote und bereitet Rechnungen und Antworten vor.</dd></div>
+                <div class="example-human"><dt>Bleibt beim Menschen</dt><dd>Mails entstehen als Entwurf. Test und Versand geben Sie frei.</dd></div>
+              </dl>
+              <figure class="example-shot"><img src="assets/img/praxis/freigabe.webp" width="1400" height="797" alt="Ausschnitt aus der Mail-Freigabe vor dem Versand, Beispieldaten" loading="lazy"><figcaption>Ausschnitt aus dem eigenen System, mit Beispieldaten.</figcaption></figure>
+            </div>
+          </details>
         </article>
         <article class="example-case practice-bank reveal" id="steuerunterlagen" aria-labelledby="steuerunterlagen-title">
-          <div class="example-head">
-            <p class="practice-tag">Ordnung &amp; Nachweise</p>
-            <h2 id="steuerunterlagen-title">Unterlagen für die Steuerberatung, vollständig.</h2>
-            <ul class="example-tech" aria-label="Eingesetzte Technik"><li>Prüfsummen</li><li>Unveränderbares Archiv</li><li>Exportpaket</li></ul>
-            <a class="practice-link" href="/?interesse=Unterlagen%20f%C3%BCr%20die%20Steuerberatung#kontakt">Das für meinen Betrieb <span aria-hidden="true">→</span></a>
-          </div>
-          <dl class="example-steps">
-            <div><dt>Vorher</dt><dd>Am Jahresende Belege suchen und hoffen, dass nichts fehlt.</dd></div>
-            <div><dt>Jetzt</dt><dd>Belege werden am Original geprüft und unveränderbar archiviert. Am Ende steht ein Paket für die Steuerberatung.</dd></div>
-            <div class="example-human"><dt>Bleibt beim Menschen</dt><dd>Keine Steuererklärung. Die fachliche Prüfung bleibt bei Ihnen und Ihrer Steuerberatung.</dd></div>
-          </dl>
+          <details class="example-details">
+            <summary class="example-summary"><span class="practice-tag">Ordnung &amp; Nachweise</span><h2 id="steuerunterlagen-title">Unterlagen für die Steuerberatung, vollständig.</h2><span class="example-toggle" aria-hidden="true"></span></summary>
+            <div class="example-body">
+              <div class="example-head">
+                <ul class="example-tech" aria-label="Eingesetzte Technik"><li>Prüfsummen</li><li>Unveränderbares Archiv</li><li>Exportpaket</li></ul>
+                <a class="practice-link" href="/?interesse=Unterlagen%20f%C3%BCr%20die%20Steuerberatung#kontakt">Das für meinen Betrieb <span aria-hidden="true">→</span></a>
+              </div>
+              <dl class="example-steps">
+                <div><dt>Vorher</dt><dd>Am Jahresende Belege suchen und hoffen, dass nichts fehlt.</dd></div>
+                <div><dt>Jetzt</dt><dd>Belege werden am Original geprüft und unveränderbar archiviert. Am Ende steht ein Paket für die Steuerberatung.</dd></div>
+                <div class="example-human"><dt>Bleibt beim Menschen</dt><dd>Keine Steuererklärung. Die fachliche Prüfung bleibt bei Ihnen und Ihrer Steuerberatung.</dd></div>
+              </dl>
+            </div>
+          </details>
         </article>
         <article class="example-case practice-agents reveal" id="ki-team" aria-labelledby="ki-team-title">
-          <div class="example-head">
-            <p class="practice-tag">KI-Agenten</p>
-            <h2 id="ki-team-title">Ein KI-Team, das Ideen prüft und Prototypen baut.</h2>
-            <ul class="example-tech" aria-label="Eingesetzte Technik"><li>KI-Agenten mit getrennten Rollen</li><li>Eigene Wissensbasis</li><li>Abgeschotteter Prototyp-Server</li></ul>
-            <a class="practice-link" href="/?interesse=KI-Agenten%20f%C3%BCr%20eigene%20Abl%C3%A4ufe#kontakt">Das für meinen Betrieb <span aria-hidden="true">→</span></a>
-          </div>
-          <dl class="example-steps">
-            <div><dt>Vorher</dt><dd>Ideen bleiben in Notizen hängen.</dd></div>
-            <div><dt>Jetzt</dt><dd>KI-Agenten prüfen Ideen und kritisieren sich gegenseitig. Auf Wunsch entsteht ein klickbarer Prototyp, der Minuten später online ist.</dd></div>
-            <div class="example-human"><dt>Bleibt beim Menschen</dt><dd>Die Agenten kontaktieren niemanden. Entschieden wird von einem Menschen.</dd></div>
-          </dl>
-          <figure class="example-shot"><img src="assets/img/praxis/ki-team.webp" width="1400" height="856" alt="Ablauf des KI-Teams: Ideen, Prüfung von Markt und Mitbewerb, Kritik mit Rückrunde, Entscheidung durch einen Menschen, Bauen und Testen in Runden, danach in Minuten online" loading="lazy"><figcaption>Vereinfachte Darstellung des Ablaufs.</figcaption></figure>
+          <details class="example-details">
+            <summary class="example-summary"><span class="practice-tag">KI-Agenten</span><h2 id="ki-team-title">Ein KI-Team, das Ideen prüft und Prototypen baut.</h2><span class="example-toggle" aria-hidden="true"></span></summary>
+            <div class="example-body">
+              <div class="example-head">
+                <ul class="example-tech" aria-label="Eingesetzte Technik"><li>KI-Agenten mit getrennten Rollen</li><li>Eigene Wissensbasis</li><li>Abgeschotteter Prototyp-Server</li></ul>
+                <a class="practice-link" href="/?interesse=KI-Agenten%20f%C3%BCr%20eigene%20Abl%C3%A4ufe#kontakt">Das für meinen Betrieb <span aria-hidden="true">→</span></a>
+              </div>
+              <dl class="example-steps">
+                <div><dt>Vorher</dt><dd>Ideen bleiben in Notizen hängen.</dd></div>
+                <div><dt>Jetzt</dt><dd>KI-Agenten prüfen Ideen und kritisieren sich gegenseitig. Auf Wunsch entsteht ein klickbarer Prototyp, der Minuten später online ist.</dd></div>
+                <div class="example-human"><dt>Bleibt beim Menschen</dt><dd>Die Agenten kontaktieren niemanden. Entschieden wird von einem Menschen.</dd></div>
+              </dl>
+              <figure class="example-shot"><img src="assets/img/praxis/ki-team.webp" width="1400" height="856" alt="Ablauf des KI-Teams: Ideen, Prüfung von Markt und Mitbewerb, Kritik mit Rückrunde, Entscheidung durch einen Menschen, Bauen und Testen in Runden, danach in Minuten online" loading="lazy"><figcaption>Vereinfachte Darstellung des Ablaufs.</figcaption></figure>
+            </div>
+          </details>
         </article>
       </div>
     </section>
@@ -216,6 +230,6 @@
   </footer>
 
   <script src="/assets/js/analytics.js" defer></script>
-  <script src="assets/js/staging.js?v=20261207" defer></script>
+  <script src="assets/js/staging.js?v=20261211" defer></script>
 </body>
 </html>
