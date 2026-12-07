@@ -1571,56 +1571,6 @@ input[type="range"]::-moz-range-thumb {
   line-height: 1.6;
 }
 
-.practice-mini {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 6px;
-  margin-top: 22px;
-  padding: 12px;
-  border-radius: 8px;
-  background: var(--paper);
-  font-size: 0.64rem;
-  font-weight: 800;
-  color: var(--ink-soft);
-}
-
-.practice-mini > :where(span:not(.mini-arrow)) {
-  padding: 6px 9px;
-  border: 1px solid rgba(20, 35, 31, 0.12);
-  border-radius: 999px;
-  background: var(--white);
-  font-style: normal;
-}
-
-.practice-mini .mini-arrow {
-  color: var(--brand);
-}
-
-.practice-mini .mini-pill,
-.practice-mini .is-done {
-  border-color: transparent;
-  background: var(--practice-accent);
-  color: var(--ink);
-}
-
-.practice-mini-chat {
-  flex-direction: column;
-  align-items: stretch;
-}
-
-.practice-mini-chat .mini-question {
-  align-self: flex-end;
-  border-radius: 14px 14px 4px 14px;
-  background: var(--ink);
-  color: var(--white);
-}
-
-.practice-mini-chat .mini-answer {
-  align-self: flex-start;
-  border-radius: 14px 14px 14px 4px;
-}
-
 .practice-link {
   display: inline-flex;
   align-items: center;
@@ -1671,16 +1621,6 @@ input[type="range"]::-moz-range-thumb {
 
   .practice-card {
     padding: 18px 16px;
-  }
-
-  .practice-mini {
-    gap: 4px;
-    padding: 10px 8px;
-    font-size: 0.6rem;
-  }
-
-  .practice-mini > :where(span:not(.mini-arrow)) {
-    padding: 5px 7px;
   }
 }
 
