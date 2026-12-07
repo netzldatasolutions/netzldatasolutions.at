@@ -25,7 +25,8 @@ The tone must be clear, grounded, practical, local, and personal. Avoid startup 
 - The current public main website is self-hosted by Nginx from this same repository root (verified 2026-09-29). `CNAME` and the `main` branch reflect the earlier GitHub Pages setup.
 - `https://tickets.netzldatasolutions.at/` is a separate self-hosted static site rooted at `/home/deploy/apps/netzldatasolutions.at/tickets`.
 - `https://staging.netzldatasolutions.at/tickets/` is the convenient preview path for the same Ticket-Hub files.
-- Do not publish, merge, alter DNS, install Nginx configuration, reload services, or request certificates unless the user explicitly asks. Agents normally do not have sudo access. Prepare exact commands for the user and verify them with read-only checks.
+- Agents may publish tested changes to this self-hosted site without asking for separate approval. Before publishing, inspect the live worktree, preserve unrelated changes, copy only the intended files, and verify the public result. Keep a recoverable copy of overwritten live files until verification succeeds. Report the published URL and checks.
+- Do not merge branches, alter DNS, install Nginx configuration, reload services, or request certificates unless the user explicitly asks. Agents normally do not have sudo access. Prepare exact commands for privileged changes and verify them with read-only checks.
 - This is not an OpenAI Sites-hosted project. Preserve the user's self-hosted architecture.
 
 ## Repository map
@@ -54,7 +55,7 @@ Use `scripts/funding/build.mjs --out DIRECTORY` to build a reviewable candidate.
 The authorized daily user-systemd workflow may verify official sources, discover
 programs, update funding data, test, publish to this Nginx root and commit its own
 changes without manual approval. See `docs/foerderradar.md` for operation and limits.
-Do not publish an ordinary local edit just because this automation has deployment permission.
+The authorization for ordinary tested site edits above is independent of this automation. Follow the same preflight and verification steps for either workflow.
 
 ## Page and script relationships
 
@@ -210,7 +211,7 @@ Also verify:
 - preview endpoints return successful HTTP responses;
 - user-visible German copy has no accidental placeholders or unclear claims.
 
-Do not perform screenshots, automated clicking, DOM inspection, or browser resizing unless the user explicitly requests browser UI testing. If requested, test both desktop and phone-sized layouts, with special attention to sticky scene boundaries and iPhone download behavior.
+Agents may perform screenshots, automated clicking, DOM inspection, and browser resizing to validate site changes without asking for separate approval. Check desktop and phone-sized layouts for relevant UI changes, including affected interactions and responsive behavior. Pay special attention to sticky scene boundaries and iPhone download behavior when those features are affected.
 
 ## Deployment handoff
 
