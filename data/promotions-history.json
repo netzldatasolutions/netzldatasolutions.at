@@ -1163,5 +1163,84 @@
       "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={f5274183-3f0f-4a3e-b4cc-9a19e1edbec6}",
       "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={c61e17cd-c4c3-40a1-9a30-9506b988b838}"
     ]
+  },
+  {
+    "at": "2026-12-08T05:31:16.733Z",
+    "id": "innovation-wien",
+    "summary": "Aktualisiert: Zielgruppe, Bedingungen, Programminformationen, Quellen.",
+    "changes": {
+      "company_sizes": {
+        "from": [
+          "epu",
+          "micro",
+          "small",
+          "medium"
+        ],
+        "to": [
+          "micro",
+          "small",
+          "medium"
+        ]
+      },
+      "conditions": {
+        "from": [
+          "Für KMU und Unternehmen in Gründung mit einer bestehenden oder geplanten Wiener Betriebsstätte, grundsätzlich aus allen Branchen. Als Gründer müssen Sie die Gründung in Wien spätestens sechs Monate nach Förderzusage nachweisen.",
+          "Entwickeln Sie kommerziell verwertbare neue oder deutlich verbesserte Produkte, Dienstleistungen oder Prozesse im Wesentlichen mit eigenem Entwicklungsaufwand in Wien und auf eigenes technisches und wirtschaftliches Risiko. Alleinstellungsmerkmale, Know-how-Aufbau und nachhaltige Wertschöpfung in Wien sind erforderlich. Klimaschutz und Diversität müssen in der Projektplanung beziehungsweise Umsetzung berücksichtigt werden.",
+          "Reichen Sie vor Projektbeginn und vor jeder zurechenbaren Bestellung, Lieferung, Leistung, Rechnung oder Zahlung ein. Maximale Projektlaufzeit: zwei Jahre. Verlängerungen nur in den geregelten Ausnahmefällen. Nächster verbleibender Einreichstichtag: 31. Dezember 2026.",
+          "Maximal 45 % für kleine und 35 % für mittlere Unternehmen. Mindestens 30.000 Euro anerkannte Projektkosten. Beihilferechtliche Grenzen nach De-minimis beziehungsweise AGVO sind einzuhalten. Investitions-, Sach-, Material- und Baukosten werden ausschließlich nach De-minimis oder gegebenenfalls AGVO Artikel 22 anerkannt.",
+          "Regulärer Förderhöchstbetrag: 300.000 Euro. Laut Rahmenrichtlinie erhöhen Boni die maximale Förderung: 5.000 Euro Gründungsbonus einmalig für Gründer beziehungsweise bei Antragstellung höchstens ein Jahr alte Unternehmen. 10.000 Euro Frauenbonus bei qualifizierter Projektleitung durch eine angestellte Mitarbeiterin, geschäftsführende Gesellschafterin oder Inhaberin. Bei Kooperationen muss diese dem Lead-Unternehmen angehören.",
+          "Auswahl im Wettbewerb mit Jurybewertung, nach verfügbaren Budgetmitteln und ohne Rechtsanspruch. Halbjährliche Fortschrittsberichte und Endabrechnung spätestens drei Monate nach Projektabschluss sind erforderlich. GesbR, zahlungsunfähige oder überschuldete Antragsteller und Antragsteller mit eröffnetem Insolvenzverfahren sind ausgeschlossen. Weitere beihilferechtliche Ausschlüsse gelten."
+        ],
+        "to": [
+          "Antragsberechtigt sind KMU und Unternehmen in Gründung mit einer bestehenden oder geplanten Betriebsstätte in Wien. Gründer*innen müssen die Wiener Gründung spätestens sechs Monate nach Förderzusage nachweisen.",
+          "Gefördert werden kommerziell verwertbare neue oder deutlich verbesserte Produkte, Dienstleistungen, Prozesse oder Verfahren. Das Vorhaben muss im Wesentlichen mit eigenem Entwicklungsaufwand in Wien und auf eigenes technisches und wirtschaftliches Risiko umgesetzt werden. Erforderlich sind Alleinstellungsmerkmale, Know-how-Aufbau und positive Markteffekte.",
+          "Der Antrag muss vor Projektbeginn und vor zurechenbaren Bestellungen, Lieferungen, Leistungen, Rechnungen oder Zahlungen eingereicht werden. Die maximale Projektlaufzeit beträgt zwei Jahre. Die Förderung wird im Wettbewerb und nach verfügbaren Budgetmitteln vergeben.",
+          "Die Förderquote beträgt maximal 45 % für kleine und 35 % für mittlere Unternehmen. Die Mindestprojektgröße beträgt 30.000 Euro. Die reguläre maximale Förderung beträgt 300.000 Euro. Gründungsbonus und Frauenbonus können die maximale Förderung erhöhen.",
+          "Förderbar sind direkt zurechenbare Personal- und externe Beratungs- und Entwicklungskosten sowie notwendige Investitionen, Software, Lizenzen und Sach- und Materialkosten. Investitions-, Sach- und Materialkosten sowie bauliche Maßnahmen werden nur nach De-minimis oder gegebenenfalls AGVO Artikel 22 anerkannt. Auf geförderte Personalkosten wird ein Gemeinkostenzuschlag von 20 % gewährt. Gemeinkosten dürfen nicht zusätzlich einzeln abgerechnet werden.",
+          "Nicht förderbar sind insbesondere laufende Betriebskosten, aktivierte Eigenleistungen, Steuern, Gebühren, Finanzierungskosten, Grundstücke und Gebäude, Maschinenstunden, Reise- und Bewirtungskosten, Messeauftritte, Marktvorbereitung und Marketing. Rechnungen mit förderbaren Kosten unter 200 Euro netto sind ausgeschlossen. Steuerberatungskosten sind ebenfalls ausgeschlossen.",
+          "Gesellschaften bürgerlichen Rechts sowie zahlungsunfähige oder überschuldete Antragsteller*innen und Antragsteller*innen mit eröffnetem Insolvenzverfahren sind ausgeschlossen. Die Beihilfegrenzen und Kumulierungsregeln nach De-minimis beziehungsweise AGVO sind einzuhalten. Halbjährliche Fortschrittsberichte und ein Endbericht samt Endabrechnung spätestens drei Monate nach Projektabschluss sind erforderlich."
+        ]
+      },
+      "cost_basis": {
+        "from": "Direkt zurechenbare Personal- und externe Beratungs- und Entwicklungskosten sowie projektbezogene Investitionen einschließlich Software und Lizenzen, Sach- und Materialkosten und erforderliche Umbauten für Maschinen und Anlagen. Auf geförderte Personalkosten kommen 20 % Gemeinkostenzuschlag. Gemeinkosten dürfen nicht zusätzlich einzeln abgerechnet werden. Grundsätzlich Nettokosten, außer bei nachgewiesen fehlender Vorsteuerabzugsberechtigung. Ausgeschlossen sind insbesondere aktivierte Eigenleistungen, laufender Betrieb, Rechnungen mit förderbaren Kosten unter 200 Euro netto, Steuern, Gebühren, Finanzierung, Grundstücke und Gebäude, Maschinenstunden, Reisen, Bewirtung, Messen, Marketing, Marktvorbereitung und Steuerberatung.",
+        "to": "Direkt zurechenbare Personal- und externe Beratungs- und Entwicklungskosten sowie notwendige Investitionen, Software, Lizenzen und Sach- und Materialkosten. Auf geförderte Personalkosten wird ein Gemeinkostenzuschlag von 20 % gewährt. Gemeinkosten dürfen nicht zusätzlich einzeln abgerechnet werden. Grundsätzlich werden Nettokosten anerkannt, außer bei nachgewiesener fehlender Vorsteuerabzugsberechtigung. Ausgeschlossen sind unter anderem laufende Betriebskosten, aktivierte Eigenleistungen, Rechnungen mit förderbaren Kosten unter 200 Euro netto, Reisen, Bewirtung, Messen, Marketing und Steuerberatung."
+      },
+      "summary": {
+        "from": "Entwickeln Sie innovative Software, digitale Dienstleistungen oder neue Prozesse mit wesentlichem eigenem Entwicklungsanteil in Wien.",
+        "to": "Entwickeln Sie neue oder deutlich verbesserte Software, digitale Dienstleistungen oder Prozesse mit eigenem Entwicklungsaufwand in Wien."
+      },
+      "relevance_reason": {
+        "from": "Externe Softwareentwicklung, Schnittstellen und automatisierte Datenverarbeitung als Teil eines Innovationsvorhabens. Das Unternehmen muss dieses im Wesentlichen mit eigenem Entwicklungsaufwand in Wien umsetzen. Eine vollständig ausgelagerte Standardimplementierung erfüllt diese Voraussetzung nicht.",
+        "to": "Die Förderung kann innovative Softwareentwicklung, Schnittstellen und automatisierte Datenverarbeitung als Teil eines kommerziell verwertbaren Entwicklungsprojekts abdecken. Erforderlich sind eigener Entwicklungsaufwand in Wien und ein relevantes technisches und wirtschaftliches Risiko."
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "uncertainty": {
+        "from": [
+          "Die Programmseite nennt maximal 300.000 Euro pro Vorhaben ohne ausdrückliche Abgrenzung der Boni. Hier wird dieser Betrag als regulärer Höchstbetrag geführt. Für die zusätzliche Wirkung der Boni wird der ausdrücklichen Regelung der Rahmenrichtlinie gefolgt."
+        ],
+        "to": []
+      },
+      "sources": {
+        "from": [
+          "https://wirtschaftsagentur.at/aktuelle-foerderungen-der-wirtschaftsagentur-wien/foerderung-innovation/",
+          "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={c5e061f0-2310-42d3-9f9e-8601b4946e7a}",
+          "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={c61e17cd-c4c3-40a1-9a30-9506b988b838}",
+          "https://wirtschaftsagentur.at/geschichten-aus-wien/talentir-eine-digitale-revolution-fuer-die-kreativwirtschaft-254/"
+        ],
+        "to": [
+          "https://wirtschaftsagentur.at/aktuelle-foerderungen-der-wirtschaftsagentur-wien/foerderung-innovation/",
+          "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={c5e061f0-2310-42d3-9f9e-8601b4946e7a}",
+          "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={c61e17cd-c4c3-40a1-9a30-9506b988b838}"
+        ]
+      }
+    },
+    "sources": [
+      "https://wirtschaftsagentur.at/aktuelle-foerderungen-der-wirtschaftsagentur-wien/foerderung-innovation/",
+      "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={c5e061f0-2310-42d3-9f9e-8601b4946e7a}",
+      "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={c61e17cd-c4c3-40a1-9a30-9506b988b838}"
+    ]
   }
 ]
