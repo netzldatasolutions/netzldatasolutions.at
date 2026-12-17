@@ -1387,12 +1387,12 @@
         "data"
       ],
       "conditions": [
-        "Antragsberechtigt sind KMU und Unternehmen in Gründung mit einer bestehenden oder geplanten Betriebsstätte in Wien. Gründer*innen müssen die Wiener Gründung spätestens sechs Monate nach Förderzusage nachweisen.",
-        "Gefördert werden kommerziell verwertbare neue oder deutlich verbesserte Produkte, Dienstleistungen, Prozesse oder Verfahren. Das Vorhaben muss im Wesentlichen mit eigenem Entwicklungsaufwand in Wien und auf eigenes technisches und wirtschaftliches Risiko umgesetzt werden. Erforderlich sind Alleinstellungsmerkmale, Know-how-Aufbau und positive Markteffekte.",
-        "Der Antrag muss vor Projektbeginn und vor zurechenbaren Bestellungen, Lieferungen, Leistungen, Rechnungen oder Zahlungen eingereicht werden. Die maximale Projektlaufzeit beträgt zwei Jahre. Die Förderung wird im Wettbewerb und nach verfügbaren Budgetmitteln vergeben.",
-        "Die Förderquote beträgt maximal 45 % für kleine und 35 % für mittlere Unternehmen. Die Mindestprojektgröße beträgt 30.000 Euro. Die reguläre maximale Förderung beträgt 300.000 Euro. Gründungsbonus und Frauenbonus können die maximale Förderung erhöhen.",
+        "Antragsberechtigt sind bestehende KMU und Unternehmen in Gründung mit einer bestehenden oder geplanten Betriebsstätte in Wien. Bei einer Gründung muss die Wiener Betriebsstätte spätestens sechs Monate nach Förderzusage nachgewiesen werden.",
+        "Gefördert werden kommerziell verwertbare neue oder deutlich verbesserte Produkte, Dienstleistungen, Prozesse oder Verfahren. Das Projekt muss im Wesentlichen mit eigenem Entwicklungsaufwand in der Wiener Betriebsstätte und auf eigenes technisches und wirtschaftliches Risiko umgesetzt werden. Erforderlich sind Alleinstellungsmerkmale, Know-how-Aufbau und positive Markteffekte.",
+        "Der Antrag muss vor Projektbeginn und vor zurechenbaren Bestellungen, Lieferungen, Leistungen, Rechnungen oder Zahlungen eingereicht werden. Die maximale Projektlaufzeit beträgt zwei Jahre. Die Förderung wird im Wettbewerb und nach Maßgabe der verfügbaren Budgetmittel vergeben.",
+        "Die Förderquote beträgt maximal 45 % für kleine und 35 % für mittlere Unternehmen. Die Mindestprojektgröße beträgt 30.000 Euro. Die maximale Förderung beträgt 300.000 Euro. Ein Gründungsbonus von 5.000 Euro und ein Frauenbonus von 10.000 Euro können die maximale Förderung erhöhen.",
         "Förderbar sind direkt zurechenbare Personal- und externe Beratungs- und Entwicklungskosten sowie notwendige Investitionen, Software, Lizenzen und Sach- und Materialkosten. Investitions-, Sach- und Materialkosten sowie bauliche Maßnahmen werden nur nach De-minimis oder gegebenenfalls AGVO Artikel 22 anerkannt. Auf geförderte Personalkosten wird ein Gemeinkostenzuschlag von 20 % gewährt. Gemeinkosten dürfen nicht zusätzlich einzeln abgerechnet werden.",
-        "Nicht förderbar sind insbesondere laufende Betriebskosten, aktivierte Eigenleistungen, Steuern, Gebühren, Finanzierungskosten, Grundstücke und Gebäude, Maschinenstunden, Reise- und Bewirtungskosten, Messeauftritte, Marktvorbereitung und Marketing. Rechnungen mit förderbaren Kosten unter 200 Euro netto sind ausgeschlossen. Steuerberatungskosten sind ebenfalls ausgeschlossen.",
+        "Nicht förderbar sind insbesondere laufende Betriebskosten, aktivierte Eigenleistungen, Steuern, Gebühren, Finanzierungskosten, Grundstücke und Gebäude, Maschinenstunden, Reise- und Bewirtungskosten, Messeauftritte, Marktvorbereitung und Marketing. Rechnungen mit förderbaren Kosten unter 200 Euro netto und Steuerberatungskosten sind ausgeschlossen.",
         "Gesellschaften bürgerlichen Rechts sowie zahlungsunfähige oder überschuldete Antragsteller*innen und Antragsteller*innen mit eröffnetem Insolvenzverfahren sind ausgeschlossen. Die Beihilfegrenzen und Kumulierungsregeln nach De-minimis beziehungsweise AGVO sind einzuhalten. Halbjährliche Fortschrittsberichte und ein Endbericht samt Endabrechnung spätestens drei Monate nach Projektabschluss sind erforderlich."
       ],
       "cost_basis": "Direkt zurechenbare Personal- und externe Beratungs- und Entwicklungskosten sowie notwendige Investitionen, Software, Lizenzen und Sach- und Materialkosten. Auf geförderte Personalkosten wird ein Gemeinkostenzuschlag von 20 % gewährt. Gemeinkosten dürfen nicht zusätzlich einzeln abgerechnet werden. Grundsätzlich werden Nettokosten anerkannt, außer bei nachgewiesener fehlender Vorsteuerabzugsberechtigung. Ausgeschlossen sind unter anderem laufende Betriebskosten, aktivierte Eigenleistungen, Rechnungen mit förderbaren Kosten unter 200 Euro netto, Reisen, Bewirtung, Messen, Marketing und Steuerberatung.",
@@ -1448,7 +1448,7 @@
             "conditions"
           ],
           "source": "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={c5e061f0-2310-42d3-9f9e-8601b4946e7a}",
-          "quote": "Mit dem Projekt darf nicht vor\nAntragstellung begonnen werden.\nDie Antragstellung muss auch vor einer dem Projekt zurechenbaren Bestel-\nlung, Lieferung, Leistung, Rechnungslegung und/oder Zahlung erfolgen."
+          "quote": "Die Antragstellung muss auch vor einer dem Projekt zurechenbaren Bestel-\nlung, Lieferung, Leistung, Rechnungslegung und/oder Zahlung erfolgen."
         },
         {
           "fields": [
@@ -1536,20 +1536,6 @@
             "conditions"
           ],
           "source": "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={c5e061f0-2310-42d3-9f9e-8601b4946e7a}",
-          "quote": "Es ist halbjährlich ein Fortschrittsbericht zu legen.\nEndbericht inkl. Endabrech-\nnung\n(siehe Punkt 9.5.3.)\nUnmittelbar nach Abschluss des geförderten Projekts, längstens jedoch 3\nMonate nach Projektabschluss, ist online ein aussagekräftiger Endbericht\ninkl. Endabrechnung der tatsächlich angefallenen Projektkosten vorzule-\ngen."
-        },
-        {
-          "fields": [
-            "conditions"
-          ],
-          "source": "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={c61e17cd-c4c3-40a1-9a30-9506b988b838}",
-          "quote": "Ein allfälliger Bonus erhöht die maximale Förderung."
-        },
-        {
-          "fields": [
-            "conditions"
-          ],
-          "source": "https://cockpit.wirtschaftsagentur.at/Kontext/Webservice/SecureFileAccess.aspx?fileguid={c5e061f0-2310-42d3-9f9e-8601b4946e7a}",
           "quote": "Ein Gründungsbonus kann ausschließlich an Unternehmensgründer*innen\nsowie Unternehmen, deren Gründung zum Tag der Antragstellung maximal\nein Jahr zurückliegt, vergeben werden. Der Gründungsbonus beträgt\nEUR 5.000"
         },
         {
@@ -1568,8 +1554,8 @@
           "quote": "Förderbare Kosten:\nKosten für Personal und externe Dienstleistungen, für die Anschaffung notwendiger Hardware, Maschinen, Geräte, für Software und Lizenzen und Sach- und Materialkosten."
         }
       ],
-      "verified_at": "2026-12-08T05:31:16.733Z",
-      "last_changed": "2026-12-08T05:31:16.733Z"
+      "verified_at": "2026-12-17T05:30:36.716Z",
+      "last_changed": "2026-12-17T05:30:36.716Z"
     },
     {
       "id": "digitale-transformation-mobilitaet-2026-park-ride",
