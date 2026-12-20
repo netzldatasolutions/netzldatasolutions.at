@@ -40,6 +40,7 @@ server {
 
     root /home/deploy/apps/netzldatasolutions.at;
     index index.html;
+    charset utf-8;
 
     access_log /var/log/nginx/netzldatasolutions.at.access.log;
     error_log  /var/log/nginx/netzldatasolutions.at.error.log;

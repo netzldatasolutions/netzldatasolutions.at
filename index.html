@@ -36,21 +36,232 @@
   <link href="/assets/css/analytics.css" rel="stylesheet">
   <script>document.documentElement.classList.add('js');</script>
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "ProfessionalService",
-    "name": "Netzl Data Solutions",
-    "url": "https://www.netzldatasolutions.at",
-    "telephone": "+4368181284922",
-    "email": "kontakt@netzldatasolutions.at",
-    "address": {
-      "@type": "PostalAddress",
-      "postalCode": "2464",
-      "addressLocality": "Göttlesbrunn",
-      "addressCountry": "AT"
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://www.netzldatasolutions.at/#organization",
+      "name": "Netzl Data Solutions",
+      "url": "https://www.netzldatasolutions.at/",
+      "logo": "https://www.netzldatasolutions.at/assets/img/logo.svg",
+      "image": "https://www.netzldatasolutions.at/assets/img/og-image.png",
+      "description": "Software, Automatisierung und KI für KMU in Österreich. Netzl Data Solutions baut eigene Werkzeuge für bestehende Abläufe, verbindet Systeme und setzt KI dort ein, wo sie Routinearbeit abnimmt. Kritische Schritte bestätigt immer ein Mensch.",
+      "slogan": "Mehr Zeit für's Wesentliche.",
+      "telephone": "+4368181284922",
+      "email": "kontakt@netzldatasolutions.at",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Landstraße 47",
+        "postalCode": "2464",
+        "addressLocality": "Göttlesbrunn",
+        "addressRegion": "Niederösterreich",
+        "addressCountry": "AT"
+      },
+      "areaServed": [
+        {
+          "@type": "AdministrativeArea",
+          "name": "Niederösterreich"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Wien"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Burgenland"
+        },
+        {
+          "@type": "Country",
+          "name": "Österreich"
+        }
+      ],
+      "founder": {
+        "@id": "https://www.netzldatasolutions.at/#daniel-netzl"
+      },
+      "knowsAbout": [
+        "Prozessautomatisierung",
+        "Digitalisierung von KMU",
+        "Künstliche Intelligenz",
+        "KI-Agenten",
+        "Datenanalyse",
+        "Dashboards und Reporting",
+        "Systemintegration",
+        "Belegerfassung",
+        "Bankabgleich",
+        "Förderungen für Digitalisierung"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Leistungen",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Individuelle Software für KMU",
+              "description": "Eigene Werkzeuge, die zum bestehenden Arbeitsablauf passen."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Automatisierung von Abläufen",
+              "description": "Wiederkehrende Aufgaben wie Rechnungen, Erinnerungen und Berichte laufen automatisch."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Systeme und Daten verbinden",
+              "description": "Bestehende Systeme werden verbunden statt ersetzt, zum Beispiel Bankkonto und Belege."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "KI-Assistenten und KI-Agenten",
+              "description": "KI bereitet Arbeit vor und beantwortet Fragen aus den eigenen Daten. Hinaus geht erst etwas nach Freigabe."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Dashboards und Datenanalyse",
+              "description": "Aktuelle Zahlen und Auswertungen statt manueller Listen."
+            }
+          }
+        ]
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/danielnetzl"
+      ]
     },
-    "areaServed": "Österreich"
-  }
+    {
+      "@type": "Person",
+      "@id": "https://www.netzldatasolutions.at/#daniel-netzl",
+      "name": "Daniel Netzl",
+      "honorificSuffix": "MSc",
+      "jobTitle": "Gründer und Data Solutions Engineer",
+      "image": "https://www.netzldatasolutions.at/assets/img/profile.webp",
+      "worksFor": {
+        "@id": "https://www.netzldatasolutions.at/#organization"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/danielnetzl"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.netzldatasolutions.at/#website",
+      "url": "https://www.netzldatasolutions.at/",
+      "name": "Netzl Data Solutions",
+      "inLanguage": "de-AT",
+      "publisher": {
+        "@id": "https://www.netzldatasolutions.at/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.netzldatasolutions.at/#faq",
+      "inLanguage": "de-AT",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Kostet das Erstgespräch etwas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nein. Das Erstgespräch ist unverbindlich. Wir klären Ziel, Ausgangslage und ob ein sinnvoller nächster Schritt existiert."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was kostet ein Projekt?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Das hängt vom Umfang ab und lässt sich nach dem Erstgespräch gut einschätzen. Bevor etwas beginnt, erhalten Sie ein Angebot. Oft starten wir mit einem kleinen, abgegrenzten Schritt, damit Aufwand und Nutzen überschaubar bleiben."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Übernehmen Sie auch kleine Themen oder nur größere Projekte?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Auch kleine Themen. Oft starten wir bewusst mit einem klar abgegrenzten Schritt, der sofort Zeit spart."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ab welcher Unternehmensgröße lohnt sich das?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Schon ab einer Person. Entscheidend ist nicht die Größe, sondern wie oft ein Ablauf wiederkehrt. Wer zehnmal im Monat 25 Minuten für dieselbe Aufgabe braucht, verbringt damit rund 50 Stunden im Jahr."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Gibt es Förderungen für Digitalisierungs- oder KI-Projekte?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja, in Österreich gibt es immer wieder passende Programme für KMU. Wenn ein Vorhaben grundsätzlich förderfähig wirkt, berücksichtigen wir das gerne früh im Gespräch. Wichtig ist meist, dass Förderungen vor Projektstart geprüft oder beantragt werden."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Müssen wir unsere bestehenden Systeme ersetzen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In der Regel nicht. Wir arbeiten mit vorhandenen Systemen und ergänzen sie gezielt, statt alles neu zu bauen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie technisch muss unser Team dafür sein?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Gar nicht. Die Lösungen sind so aufgebaut, dass sie ohne Spezialwissen nutzbar sind."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wo liegen unsere Daten?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In der EU. Auf Wunsch läuft die Lösung auch auf Ihrem eigenen Server. Wenn KI-Dienste zum Einsatz kommen, klären wir vorab gemeinsam, welche Daten wohin gehen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was ist ein KI-Agent und ist das sicher?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ein KI-Agent erledigt Aufgaben in mehreren Schritten selbst, etwa Informationen sammeln, Daten eintragen oder Antworten vorbereiten. Er darf nur das, was er für seine Aufgabe braucht, und jeder Schritt wird protokolliert. Kritisches wie ein Versand geht erst nach Ihrer Freigabe hinaus."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was passiert nach dem Start?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Wir bleiben Ihr Ansprechpartner. Auf Wunsch übernehmen wir Betrieb, Wartung und Anpassungen, damit die Lösung zuverlässig weiterläuft."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Remote oder vor Ort?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Beides. Vieles funktioniert remote, vor Ort nach Bedarf."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
 </head>
 <body>
@@ -276,6 +487,10 @@
             <p>Auch kleine Themen. Oft starten wir bewusst mit einem klar abgegrenzten Schritt, der sofort Zeit spart.</p>
           </details>
           <details>
+            <summary>Ab welcher Unternehmensgröße lohnt sich das?<span class="faq-chevron" aria-hidden="true"></span></summary>
+            <p>Schon ab einer Person. Entscheidend ist nicht die Größe, sondern wie oft ein Ablauf wiederkehrt. Wer zehnmal im Monat 25 Minuten für dieselbe Aufgabe braucht, verbringt damit rund 50 Stunden im Jahr.</p>
+          </details>
+          <details>
             <summary>Gibt es Förderungen für Digitalisierungs- oder KI-Projekte?<span class="faq-chevron" aria-hidden="true"></span></summary>
             <p>Ja, in Österreich gibt es immer wieder passende Programme für KMU. Wenn ein Vorhaben grundsätzlich förderfähig wirkt, berücksichtigen wir das gerne früh im Gespräch. Wichtig ist meist, dass Förderungen vor Projektstart geprüft oder beantragt werden.</p>
           </details>
@@ -290,6 +505,10 @@
           <details>
             <summary>Wo liegen unsere Daten?<span class="faq-chevron" aria-hidden="true"></span></summary>
             <p>In der EU. Auf Wunsch läuft die Lösung auch auf Ihrem eigenen Server. Wenn KI-Dienste zum Einsatz kommen, klären wir vorab gemeinsam, welche Daten wohin gehen.</p>
+          </details>
+          <details>
+            <summary>Was ist ein KI-Agent und ist das sicher?<span class="faq-chevron" aria-hidden="true"></span></summary>
+            <p>Ein KI-Agent erledigt Aufgaben in mehreren Schritten selbst, etwa Informationen sammeln, Daten eintragen oder Antworten vorbereiten. Er darf nur das, was er für seine Aufgabe braucht, und jeder Schritt wird protokolliert. Kritisches wie ein Versand geht erst nach Ihrer Freigabe hinaus.</p>
           </details>
           <details>
             <summary>Was passiert nach dem Start?<span class="faq-chevron" aria-hidden="true"></span></summary>

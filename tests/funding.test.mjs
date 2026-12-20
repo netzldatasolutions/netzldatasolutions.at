@@ -8,7 +8,7 @@ import { carouselStep, carouselLayout } from '../assets/js/funding-carousel.js';
 import { officialUrl, extract, normalize, run } from '../scripts/funding/sources.mjs';
 import { evaluateProgram, mergeProgram, historyEntry, newGuidelines } from '../scripts/check-funding.mjs';
 import { estimate, matchPrograms, effectiveStatus, selectRadar, boundary } from '../assets/js/funding-core.js';
-import { build, root, serialize } from '../scripts/funding/build.mjs';
+import { build, root, serialize, updateLastmod } from '../scripts/funding/build.mjs';
 import { deploy } from '../scripts/funding/publish.mjs';
 
 test('carousel navigation returns to the preceding stop despite fractional or elastic scroll offsets', () => {
@@ -219,4 +219,13 @@ test('homepage radar is a compact teaser that links to the detail page', async (
     assert.ok(html.includes(`href="/foerderungen#${p.id}"`));
     assert.ok(html.includes(`data-funding-status="${p.id}"`));
   }
+});
+
+test('sitemap lastmod is updated for radar pages and added when missing', () => {
+  const xml = '<urlset>\n  <url>\n    <loc>https://www.netzldatasolutions.at/</loc>\n    <lastmod>2026-01-01</lastmod>\n  </url>\n  <url>\n    <loc>https://www.netzldatasolutions.at/foerderungen</loc>\n  </url>\n  <url>\n    <loc>https://www.netzldatasolutions.at/beispiele</loc>\n    <lastmod>2026-01-01</lastmod>\n  </url>\n</urlset>';
+  const out = updateLastmod(xml, ['/', '/foerderungen'], '2026-12-20');
+  assert.ok(out.includes('/</loc>\n    <lastmod>2026-12-20</lastmod>'));
+  assert.ok(out.includes('/foerderungen</loc>\n    <lastmod>2026-12-20</lastmod>'));
+  assert.ok(out.includes('/beispiele</loc>\n    <lastmod>2026-01-01</lastmod>'));
+  assert.throws(() => updateLastmod(xml, ['/fehlt'], '2026-12-20'));
 });

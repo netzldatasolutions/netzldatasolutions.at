@@ -1,0 +1,37 @@
+# Netzl Data Solutions
+
+> Software, Automatisierung und KI für kleine und mittlere Unternehmen (KMU) in Österreich. Netzl Data Solutions aus Göttlesbrunn (Niederösterreich) baut eigene Werkzeuge für bestehende Abläufe, verbindet Systeme und setzt KI dort ein, wo sie Routinearbeit abnimmt. Kritische Schritte bestätigt immer ein Mensch.
+
+- Gründer und Ansprechpartner: Daniel Netzl, MSc in Künstlicher Intelligenz, mit Erfahrung aus Industrie und Technologieprojekten
+- Region: Niederösterreich, Wien, Burgenland und österreichweit, remote oder vor Ort
+- Daten: Hosting in der EU, auf Wunsch auf dem eigenen Server des Kunden
+- Arbeitsweise: Bestehende Systeme werden ergänzt statt ersetzt. Oft beginnt ein Projekt mit einem kleinen, klar abgegrenzten Schritt. Das Erstgespräch ist unverbindlich und kostenlos.
+- Kontakt: kontakt@netzldatasolutions.at, +43 681 812 849 22
+
+## Leistungen
+
+- Individuelle Software, die zum bestehenden Arbeitsablauf passt
+- Automatisierung wiederkehrender Abläufe, etwa Rechnungen, Zahlungserinnerungen und Berichte
+- Systeme und Daten verbinden, etwa Bankkonto, Belege und Buchhaltung
+- KI-Assistenten und KI-Agenten, die Arbeit vorbereiten und erst nach Freigabe handeln
+- Dashboards, Datenanalyse und Fragen an die eigenen Zahlen im Chat
+- Orientierung zu Förderungen für Digitalisierungs- und KI-Projekte
+
+## Seiten
+
+- [Startseite](https://www.netzldatasolutions.at/): Leistungen, Arbeitsweise, Beispielrechnung und häufige Fragen
+- [Beispiele aus der Praxis](https://www.netzldatasolutions.at/beispiele): Belegerfassung mit KI, Rechnungen und Mahnwesen, Bankabgleich, Kreditkartenabrechnungen, Fragen an die eigenen Daten, Vertriebsauswertung, KI-Assistent mit Freigabe, Unterlagen für die Steuerberatung und KI-Agenten für Prototypen
+- [Förderradar](https://www.netzldatasolutions.at/foerderungen): regelmäßig anhand offizieller Quellen geprüfte Förderprogramme für Digitalisierung, Automatisierung und Datenprojekte in Niederösterreich, Wien, Burgenland und Österreich, mit unverbindlichem Projektcheck
+- [Ticket-Hub](https://tickets.netzldatasolutions.at/): anpassbare Ticket-, Event- und Shoplösung mit einmaliger Einrichtung, fixen Monatskosten und ohne Gebühr pro Ticket
+
+## Kostenlose Browser-Werkzeuge
+
+- [QR-Code Generator](https://www.netzldatasolutions.at/qr-code-generator): QR-Codes erstellen und als PNG, JPG, SVG oder PDF herunterladen
+- [CSV-Konverter](https://www.netzldatasolutions.at/csv-konverter): CSV-Dateien von Komma auf Semikolon umstellen, ohne Textfelder mit eingebetteten Kommas zu zerstören
+- [Bild-Komprimator](https://www.netzldatasolutions.at/bild-komprimator): Bilder verkleinern und als JPEG, WebP, PNG oder SVG herunterladen
+- [Bild-Konverter](https://www.netzldatasolutions.at/bild-konverter): Bilder in JPEG, PNG, WebP, AVIF oder SVG umwandeln
+
+## Optional
+
+- [Impressum](https://www.netzldatasolutions.at/impressum)
+- [Datenschutz](https://www.netzldatasolutions.at/datenschutz)

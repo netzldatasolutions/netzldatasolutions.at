@@ -13,6 +13,15 @@ export function replaceBlock(html, name, value) {
   if (html.split(start).length !== 2 || html.split(end).length !== 2) throw new Error(`Missing or duplicate generated block ${name}`);
   return html.slice(0, html.indexOf(start) + start.length) + '\n' + value + '\n    ' + html.slice(html.indexOf(end));
 }
+export function updateLastmod(xml, paths, date) {
+  for (const path of paths) {
+    const loc = `<loc>https://www.netzldatasolutions.at${path}</loc>`;
+    if (xml.split(loc).length !== 2) throw new Error(`Missing or duplicate sitemap entry ${path}`);
+    const pattern = new RegExp(`(${loc.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\s*<lastmod>)[^<]*(</lastmod>)`);
+    xml = pattern.test(xml) ? xml.replace(pattern, `$1${date}$2`) : xml.replace(loc, `${loc}\n    <lastmod>${date}</lastmod>`);
+  }
+  return xml;
+}
 export async function build({ data, output, now = new Date(), repo = root }) {
   const config = JSON.parse(await readFile(join(repo, 'data/funding-sources.json'), 'utf8'));
   validateDataset(data, config.official_domains);
@@ -28,6 +37,10 @@ export async function build({ data, output, now = new Date(), repo = root }) {
   detail = detail.replace('{{FUNDING_META}}', head).replace('{{PROJECT_CHECK}}', renderCheck()).replace('{{PROGRAMS}}', renderListing(data.programs, now));
   const clean = html => html.replace(/[\t ]+$/gm, '');
   const files = new Map([['index.html', clean(index)], ['foerderungen.html', clean(detail)], [bundle.slice(1), serialize(publicData)]]);
+  // Crawlers use lastmod to revisit pages whose radar content changed.
+  let sitemap = null;
+  try { sitemap = await readFile(join(repo, 'sitemap.xml'), 'utf8'); } catch (e) { if (e.code !== 'ENOENT') throw e; }
+  if (sitemap !== null) files.set('sitemap.xml', updateLastmod(sitemap, ['/', '/foerderungen'], now.toISOString().slice(0, 10)));
   for (const [path, text] of files) {
     if (/\{\{(?:FUNDING|PROGRAMS|HISTORY|PROJECT)/.test(text)) throw new Error(`Unresolved template ${path}`);
     await mkdir(dirname(join(output, path)), { recursive: true });
