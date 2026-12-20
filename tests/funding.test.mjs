@@ -10,6 +10,7 @@ import { evaluateProgram, mergeProgram, historyEntry, newGuidelines } from '../s
 import { estimate, matchPrograms, effectiveStatus, selectRadar, boundary } from '../assets/js/funding-core.js';
 import { build, root, serialize, updateLastmod } from '../scripts/funding/build.mjs';
 import { deploy } from '../scripts/funding/publish.mjs';
+import { submitIndexNow, INDEXNOW_KEY } from '../scripts/indexnow.mjs';
 
 test('carousel navigation returns to the preceding stop despite fractional or elastic scroll offsets', () => {
   const stops = [0, 359, 718];
@@ -228,4 +229,14 @@ test('sitemap lastmod is updated for radar pages and added when missing', () => 
   assert.ok(out.includes('/foerderungen</loc>\n    <lastmod>2026-12-20</lastmod>'));
   assert.ok(out.includes('/beispiele</loc>\n    <lastmod>2026-01-01</lastmod>'));
   assert.throws(() => updateLastmod(xml, ['/fehlt'], '2026-12-20'));
+});
+
+test('IndexNow submits only own URLs with the public key location', async () => {
+  let sent;
+  const fetchImpl = async (url, options) => { sent = { url, body: JSON.parse(options.body) }; return { status: 202 }; };
+  const result = await submitIndexNow(['https://www.netzldatasolutions.at/', 'https://www.netzldatasolutions.at/', 'https://example.com/'], { fetchImpl });
+  assert.equal(result.submitted, 1);
+  assert.deepEqual(sent.body.urlList, ['https://www.netzldatasolutions.at/']);
+  assert.equal(sent.body.keyLocation, `https://www.netzldatasolutions.at/${INDEXNOW_KEY}.txt`);
+  await assert.rejects(submitIndexNow(['https://www.netzldatasolutions.at/'], { fetchImpl: async () => ({ status: 403 }) }), /HTTP 403/);
 });

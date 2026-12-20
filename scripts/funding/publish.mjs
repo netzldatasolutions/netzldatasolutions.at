@@ -3,6 +3,7 @@ import { join, dirname } from 'node:path';
 import { tmpdir } from 'node:os';
 import { run, hash } from './sources.mjs';
 import { build, root, serialize } from './build.mjs';
+import { submitIndexNow, SITE } from '../indexnow.mjs';
 
 export async function atomicWrite(path, text, mode = 0o644) {
   await mkdir(dirname(path), { recursive: true });
@@ -60,6 +61,11 @@ export async function deploy({ data, previous, history, commit = true, verify = 
         await run('git', ['restore', '--staged', '--', ...files], { cwd: repo });
         throw error;
       }
+    }
+    // Best effort only: the release is already live and committed, so a failed ping must not roll it back.
+    if (probeUrl) {
+      try { await submitIndexNow([`${SITE}/`, `${SITE}/foerderungen`]); }
+      catch (error) { console.warn(`IndexNow notification failed: ${error.message}`); }
     }
     return result;
   } catch (error) {
